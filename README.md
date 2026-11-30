@@ -3,6 +3,7 @@
 ### *Silent Antigravity Free Flight (1P & 3P), Dedicated Aerial Arsenal & Complete 5-Act Bilingual Campaign* — **282 Studio Voice Lines (`141 EN + 141 ES`) + 4 Custom SFX** · **38-Page Full-Color Graphic Novel (`EN & ES` · `PDF & CBZ`)** · **100% Base Game `2.x` (`0 ep1`)**
 
 [![License: MIT & Open Permissions](https://img.shields.io/badge/License-MIT%20%28100%25%20Open%20Permissions%29-brightgreen.svg)](LICENSE)
+[![Nexus Mods #40116](https://img.shields.io/badge/Nexus%20Mods-%2340116-da8e35.svg)](https://www.nexusmods.com/cyberpunk2077/mods/40116)
 [![YouTube 4K Official Trailer](https://img.shields.io/badge/YouTube-Official%204K%20Trailer-ff0000.svg)](https://youtu.be/ZGajwsbr6O8)
 [![Release v1.0.0](https://img.shields.io/badge/Release-v1.0.0%20Complete%20Edition-00c8ff.svg)](https://github.com/0utKast/cyberpunk2077-project-icarus/releases/tag/v1.0.0)
 [![Cyberpunk 2077 2.x](https://img.shields.io/badge/Cyberpunk%202077-2.x%20Base%20Game%20%280%20ep1%29-00f0ff.svg)](#installation--language-switching)
@@ -14,6 +15,7 @@
 </p>
 
 > **Navigation & Direct Downloads / Navegación y Descarga Directa (`v1.0.0`):**
+> - **Nexus Mods Page (`cyberpunk2077/mods/40116`):** [nexusmods.com/cyberpunk2077/mods/40116](https://www.nexusmods.com/cyberpunk2077/mods/40116)
 > - **Watch the Official 4K Trailer on YouTube:** [youtu.be/ZGajwsbr6O8](https://youtu.be/ZGajwsbr6O8)
 > - **Download Mod Package (`ProjectIcarus_v1.0.0.zip`):** [GitHub Release `v1.0.0`](https://github.com/0utKast/cyberpunk2077-project-icarus/releases/download/v1.0.0/ProjectIcarus_v1.0.0.zip) — *Unified Bilingual Edition (Full English & Spanish Voice-Over + Text Included)*
 > - **Download the Free 38-Page Full-Color Graphic Novel (All Languages & Formats):**

@@ -2,7 +2,9 @@
 [size=4][b]v1.0.0 — Complete 5-Act Bilingual Campaign & Silent Antigravity Free-Flight Expansion (EN & ES)[/b][/size]
 [size=3][i]True 3D Silent Antigravity Free Flight (1st & 3rd Person) • Custom 152-Bone Animations & Full Custom V Head in 3P • 5-Act Story Campaign • 282 Studio Voice Lines (141 EN + 141 ES) + 4 Custom SFX • 30 FPS JALI Lip-Sync • Valkyrie-9 (Eagle-4 4-Level Zoom & Aether Suppressor) + Typhoon-5 EMP Arm Cannon • Free 38-Page Full-Color Graphic Novel (PDF & CBZ) • Base Game 2.x Compatible (0 Phantom Liberty / 0 ep1) • 100% Open Permissions[/i][/size]
 
-[b][url=https://youtu.be/ZGajwsbr6O8]Official 4K Trailer on YouTube[/url]  •  [url=https://github.com/0utKast/cyberpunk2077-project-icarus]GitHub Repository (Source Code, Docs & All Graphic Novel Formats)[/url][/b][/center]
+[b][url=https://youtu.be/ZGajwsbr6O8]Official 4K Trailer on YouTube[/url]  •  [url=https://github.com/0utKast/cyberpunk2077-project-icarus]GitHub Repository (Source Code, Docs & All Graphic Novel Formats)[/url][/b]
+
+[youtube]ZGajwsbr6O8[/youtube][/center]
 
 [line]
 
@@ -77,6 +79,13 @@ Included as free optional downloads in the [b]Files[/b] tab (in both [b]English[
 
 [size=4][b]Voice Acting Transparency Note[/b][/size]
 To strictly respect copyright and CD Projekt RED's original voice cast, [b]zero vanilla game audio is extracted, sampled, or cloned[/b]. All 5 voiced characters ([b]Dr. Tomás Salgado[/b], [b]Dante Morales[/b], [b]Inés Navarro[/b], [b]Alt Cunningham[/b], and [b]Agent Vera Lindqvist[/b]) are voiced using [b]100% original synthetic voices[/b] crafted via ElevenLabs Voice Design / TTS and mastered with FFmpeg ([font=Courier New]141 EN + 141 ES + 4 SFX = 286[/font] audio files).
+
+[size=4][b]Quick Controls & FAQ[/b][/size]
+[list]
+[*][b]Flight Controls:[/b] Jump + hold [font=Courier New]A / Space[/font] to engage & ascend • Hold [font=Courier New]B / Ctrl[/font] to descend • Release both for gyro auto-hover • [font=Courier New]L3 / Shift + Forward[/font] for 3D cruise • Double-tap [font=Courier New]B / Ctrl[/font] to cut flight • [font=Courier New]D-Pad Right / V[/font] to cycle FPP / 3 TPP cameras.[/*]
+[*][b]Optional Graphic Novel Files:[/b] The 4 Graphic Novel ZIPs ([font=Courier New]EN/ES[/font], [font=Courier New]PDF/CBZ[/font]) are standalone reading downloads—do not install them via Vortex or Mod Organizer 2.[/*]
+[*][b]Clean Uninstall:[/b] Land safely, unequip [font=Courier New]Icarus Mk. I[/font] from your Nervous System slot, save your game, and remove the mod via your mod manager (or delete its folders under [font=Courier New]archive/pc/mod/[/font], [font=Courier New]bin/x64/plugins/cyber_engine_tweaks/mods/ProjectIcarus/[/font], and [font=Courier New]r6/[/font]).[/*]
+[/list]
 
 [line]
 

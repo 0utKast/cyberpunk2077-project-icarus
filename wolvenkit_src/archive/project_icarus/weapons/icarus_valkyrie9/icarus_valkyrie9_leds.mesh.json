@@ -1,0 +1,914 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.1.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-11-27T21:34:41.9088706Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "project_icarus\\weapons\\icarus_valkyrie9\\icarus_valkyrie9_leds.mesh"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 18712,
+    "RootChunk": {
+      "$type": "CMesh",
+      "appearances": [
+        {
+          "HandleId": "0",
+          "Data": {
+            "$type": "meshMeshAppearance",
+            "chunkMaterials": [
+              {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "led_sights1"
+              },
+              {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "led_side1"
+              },
+              {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "leds_front1"
+              }
+            ],
+            "name": {
+              "$type": "CName",
+              "$storage": "string",
+              "$value": "default"
+            },
+            "tags": []
+          }
+        }
+      ],
+      "boneNames": [
+        {
+          "$type": "CName",
+          "$storage": "string",
+          "$value": "barrel"
+        }
+      ],
+      "boneRigMatrices": [
+        {
+          "$type": "Matrix",
+          "W": {
+            "$type": "Vector4",
+            "W": 1,
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "X": {
+            "$type": "Vector4",
+            "W": 0,
+            "X": -1,
+            "Y": -1.22464685e-16,
+            "Z": 2.44929371e-16
+          },
+          "Y": {
+            "$type": "Vector4",
+            "W": 0,
+            "X": 2.44929371e-16,
+            "Y": -2.22044605e-16,
+            "Z": 1
+          },
+          "Z": {
+            "$type": "Vector4",
+            "W": 0,
+            "X": -1.22464685e-16,
+            "Y": 1,
+            "Z": 2.22044605e-16
+          }
+        }
+      ],
+      "boneVertexEpsilons": [
+        0.447656274
+      ],
+      "boundingBox": {
+        "$type": "Box",
+        "Max": {
+          "$type": "Vector4",
+          "W": 1,
+          "X": 0.0155736348,
+          "Y": 0.444217891,
+          "Z": 0.0556641743
+        },
+        "Min": {
+          "$type": "Vector4",
+          "W": 1,
+          "X": -0.0251507852,
+          "Y": 0.0702141449,
+          "Z": -0.0213510562
+        }
+      },
+      "castGlobalShadowsCachedInCook": 1,
+      "castLocalShadowsCachedInCook": 1,
+      "castsRayTracedShadowsFromOriginalGeometry": 1,
+      "consoleBias": 0,
+      "constrainAutoHideDistanceToTerrainHeightMap": 0,
+      "cookingPlatform": "PLATFORM_PC",
+      "externalMaterials": [],
+      "floatTrackNames": [],
+      "forceLoadAllAppearances": 0,
+      "geometryHash": "13641987747586453021",
+      "inplaceResources": [],
+      "isPlayerShadowMesh": 0,
+      "isShadowMesh": 0,
+      "localMaterialBuffer": {
+        "$type": "meshMeshMaterialBuffer",
+        "materials": [],
+        "rawData": null,
+        "rawDataHeaders": []
+      },
+      "localMaterialInstances": [],
+      "lodBoneMask": [
+        1
+      ],
+      "lodLevelInfo": [
+        0
+      ],
+      "materialEntries": [
+        {
+          "$type": "CMeshMaterialEntry",
+          "index": 0,
+          "isLocalInstance": 1,
+          "name": {
+            "$type": "CName",
+            "$storage": "string",
+            "$value": "led_sights1"
+          }
+        },
+        {
+          "$type": "CMeshMaterialEntry",
+          "index": 1,
+          "isLocalInstance": 1,
+          "name": {
+            "$type": "CName",
+            "$storage": "string",
+            "$value": "led_side1"
+          }
+        },
+        {
+          "$type": "CMeshMaterialEntry",
+          "index": 2,
+          "isLocalInstance": 1,
+          "name": {
+            "$type": "CName",
+            "$storage": "string",
+            "$value": "leds_front1"
+          }
+        }
+      ],
+      "objectType": "ROT_Weapon",
+      "parameters": [],
+      "preloadExternalMaterials": [],
+      "preloadLocalMaterialInstances": [
+        {
+          "HandleId": "1",
+          "Data": {
+            "$type": "CMaterialInstance",
+            "audioTag": {
+              "$type": "CName",
+              "$storage": "string",
+              "$value": "None"
+            },
+            "baseMaterial": {
+              "DepotPath": {
+                "$type": "ResourcePath",
+                "$storage": "string",
+                "$value": "engine\\materials\\metal_base.remt"
+              },
+              "Flags": "Default"
+            },
+            "cookingPlatform": "PLATFORM_None",
+            "enableMask": 0,
+            "metadata": null,
+            "resourceVersion": 4,
+            "values": [
+              {
+                "$type": "rRef:ITexture",
+                "BaseColor": {
+                  "DepotPath": {
+                    "$type": "ResourcePath",
+                    "$storage": "string",
+                    "$value": "engine\\textures\\editor\\white.xbm"
+                  },
+                  "Flags": "Default"
+                }
+              },
+              {
+                "$type": "Float",
+                "MetalnessScale": 0
+              },
+              {
+                "$type": "rRef:ITexture",
+                "Emissive": {
+                  "DepotPath": {
+                    "$type": "ResourcePath",
+                    "$storage": "string",
+                    "$value": "engine\\textures\\editor\\white.xbm"
+                  },
+                  "Flags": "Default"
+                }
+              },
+              {
+                "$type": "Float",
+                "EmissiveEV": 12.0
+              },
+              {
+                "$type": "Color",
+                "EmissiveColor": {
+                  "$type": "Color",
+                  "Alpha": 255,
+                  "Blue": 255,
+                  "Green": 240,
+                  "Red": 0
+                }
+              }
+            ]
+          }
+        },
+        {
+          "HandleId": "2",
+          "Data": {
+            "$type": "CMaterialInstance",
+            "audioTag": {
+              "$type": "CName",
+              "$storage": "string",
+              "$value": "None"
+            },
+            "baseMaterial": {
+              "DepotPath": {
+                "$type": "ResourcePath",
+                "$storage": "string",
+                "$value": "engine\\materials\\metal_base.remt"
+              },
+              "Flags": "Default"
+            },
+            "cookingPlatform": "PLATFORM_None",
+            "enableMask": 0,
+            "metadata": null,
+            "resourceVersion": 4,
+            "values": [
+              {
+                "$type": "rRef:ITexture",
+                "BaseColor": {
+                  "DepotPath": {
+                    "$type": "ResourcePath",
+                    "$storage": "string",
+                    "$value": "engine\\textures\\editor\\white.xbm"
+                  },
+                  "Flags": "Default"
+                }
+              },
+              {
+                "$type": "Float",
+                "MetalnessScale": 0
+              },
+              {
+                "$type": "rRef:ITexture",
+                "Emissive": {
+                  "DepotPath": {
+                    "$type": "ResourcePath",
+                    "$storage": "string",
+                    "$value": "engine\\textures\\editor\\white.xbm"
+                  },
+                  "Flags": "Default"
+                }
+              },
+              {
+                "$type": "Float",
+                "EmissiveEV": 12.0
+              },
+              {
+                "$type": "Color",
+                "EmissiveColor": {
+                  "$type": "Color",
+                  "Alpha": 255,
+                  "Blue": 255,
+                  "Green": 240,
+                  "Red": 0
+                }
+              }
+            ]
+          }
+        },
+        {
+          "HandleId": "3",
+          "Data": {
+            "$type": "CMaterialInstance",
+            "audioTag": {
+              "$type": "CName",
+              "$storage": "string",
+              "$value": "None"
+            },
+            "baseMaterial": {
+              "DepotPath": {
+                "$type": "ResourcePath",
+                "$storage": "string",
+                "$value": "engine\\materials\\metal_base.remt"
+              },
+              "Flags": "Default"
+            },
+            "cookingPlatform": "PLATFORM_None",
+            "enableMask": 0,
+            "metadata": null,
+            "resourceVersion": 4,
+            "values": [
+              {
+                "$type": "rRef:ITexture",
+                "BaseColor": {
+                  "DepotPath": {
+                    "$type": "ResourcePath",
+                    "$storage": "string",
+                    "$value": "engine\\textures\\editor\\white.xbm"
+                  },
+                  "Flags": "Default"
+                }
+              },
+              {
+                "$type": "Float",
+                "MetalnessScale": 0
+              },
+              {
+                "$type": "rRef:ITexture",
+                "Emissive": {
+                  "DepotPath": {
+                    "$type": "ResourcePath",
+                    "$storage": "string",
+                    "$value": "engine\\textures\\editor\\white.xbm"
+                  },
+                  "Flags": "Default"
+                }
+              },
+              {
+                "$type": "Float",
+                "EmissiveEV": 12.0
+              },
+              {
+                "$type": "Color",
+                "EmissiveColor": {
+                  "$type": "Color",
+                  "Alpha": 255,
+                  "Blue": 255,
+                  "Green": 240,
+                  "Red": 0
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "renderResourceBlob": {
+        "HandleId": "4",
+        "Data": {
+          "$type": "rendRenderMeshBlob",
+          "header": {
+            "$type": "rendRenderMeshBlobHeader",
+            "bonePositions": [
+              {
+                "$type": "Vector4",
+                "W": 1,
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              }
+            ],
+            "customData": [],
+            "customDataElemStride": 0,
+            "dataProcessing": 1,
+            "indexBufferOffset": 16384,
+            "indexBufferSize": 2328,
+            "opacityMicromaps": [],
+            "quantizationOffset": {
+              "$type": "Vector4",
+              "W": 1,
+              "X": -0.00478857569,
+              "Y": 0.257216007,
+              "Z": 0.0171565581
+            },
+            "quantizationScale": {
+              "$type": "Vector4",
+              "W": 0,
+              "X": 0.0203622095,
+              "Y": 0.187001869,
+              "Z": 0.0385076143
+            },
+            "renderChunkInfos": [
+              {
+                "$type": "rendChunk",
+                "baseRenderMask": 0,
+                "chunkIndices": {
+                  "$type": "rendIndexBufferChunk",
+                  "pe": "IBCT_IndexUShort",
+                  "teOffset": 0
+                },
+                "chunkVertices": {
+                  "$type": "rendVertexBufferChunk",
+                  "byteOffsets": {
+                    "Elements": [
+                      0,
+                      1744,
+                      2192,
+                      3072,
+                      0
+                    ]
+                  },
+                  "vertexLayout": {
+                    "$type": "GpuWrapApiVertexLayoutDesc",
+                    "elements": {
+                      "Elements": [
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 0,
+                          "streamType": "ST_PerVertex",
+                          "type": "PT_Short4N",
+                          "usage": "PS_Position",
+                          "usageIndex": 0
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 0,
+                          "streamType": "ST_PerVertex",
+                          "type": "PT_UByte4",
+                          "usage": "PS_SkinIndices",
+                          "usageIndex": 0
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 0,
+                          "streamType": "ST_PerVertex",
+                          "type": "PT_UByte4N",
+                          "usage": "PS_SkinWeights",
+                          "usageIndex": 0
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 1,
+                          "streamType": "ST_PerVertex",
+                          "type": "PT_Float16_2",
+                          "usage": "PS_TexCoord",
+                          "usageIndex": 0
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 2,
+                          "streamType": "ST_PerVertex",
+                          "type": "PT_Dec4",
+                          "usage": "PS_Normal",
+                          "usageIndex": 0
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 2,
+                          "streamType": "ST_PerVertex",
+                          "type": "PT_Dec4",
+                          "usage": "PS_Tangent",
+                          "usageIndex": 0
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 3,
+                          "streamType": "ST_PerVertex",
+                          "type": "PT_Color",
+                          "usage": "PS_Color",
+                          "usageIndex": 0
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 3,
+                          "streamType": "ST_PerVertex",
+                          "type": "PT_Float16_2",
+                          "usage": "PS_TexCoord",
+                          "usageIndex": 1
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 7,
+                          "streamType": "ST_PerInstance",
+                          "type": "PT_Float4",
+                          "usage": "PS_InstanceTransform",
+                          "usageIndex": 0
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 7,
+                          "streamType": "ST_PerInstance",
+                          "type": "PT_Float4",
+                          "usage": "PS_InstanceTransform",
+                          "usageIndex": 1
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 7,
+                          "streamType": "ST_PerInstance",
+                          "type": "PT_Float4",
+                          "usage": "PS_InstanceTransform",
+                          "usageIndex": 2
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 7,
+                          "streamType": "ST_PerInstance",
+                          "type": "PT_UInt4",
+                          "usage": "PS_InstanceSkinningData",
+                          "usageIndex": 0
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 0,
+                          "streamType": "ST_Invalid",
+                          "type": "PT_Invalid",
+                          "usage": "PS_Invalid",
+                          "usageIndex": 0
+                        }
+                      ]
+                    },
+                    "hash": 3830958184,
+                    "slotMask": 143,
+                    "slotStrides": {
+                      "Elements": [
+                        16,
+                        4,
+                        8,
+                        8,
+                        0,
+                        0,
+                        0,
+                        64
+                      ]
+                    }
+                  }
+                },
+                "lodMask": 1,
+                "materialId": [],
+                "mergedRenderMask": 0,
+                "numIndices": 288,
+                "numVertices": 109,
+                "renderMask": "MCF_RenderInScene, MCF_RenderInShadows",
+                "vertexFactory": 3
+              },
+              {
+                "$type": "rendChunk",
+                "baseRenderMask": 0,
+                "chunkIndices": {
+                  "$type": "rendIndexBufferChunk",
+                  "pe": "IBCT_IndexUShort",
+                  "teOffset": 576
+                },
+                "chunkVertices": {
+                  "$type": "rendVertexBufferChunk",
+                  "byteOffsets": {
+                    "Elements": [
+                      3952,
+                      6256,
+                      6832,
+                      7984,
+                      0
+                    ]
+                  },
+                  "vertexLayout": {
+                    "$type": "GpuWrapApiVertexLayoutDesc",
+                    "elements": {
+                      "Elements": [
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 0,
+                          "streamType": "ST_PerVertex",
+                          "type": "PT_Short4N",
+                          "usage": "PS_Position",
+                          "usageIndex": 0
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 0,
+                          "streamType": "ST_PerVertex",
+                          "type": "PT_UByte4",
+                          "usage": "PS_SkinIndices",
+                          "usageIndex": 0
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 0,
+                          "streamType": "ST_PerVertex",
+                          "type": "PT_UByte4N",
+                          "usage": "PS_SkinWeights",
+                          "usageIndex": 0
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 1,
+                          "streamType": "ST_PerVertex",
+                          "type": "PT_Float16_2",
+                          "usage": "PS_TexCoord",
+                          "usageIndex": 0
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 2,
+                          "streamType": "ST_PerVertex",
+                          "type": "PT_Dec4",
+                          "usage": "PS_Normal",
+                          "usageIndex": 0
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 2,
+                          "streamType": "ST_PerVertex",
+                          "type": "PT_Dec4",
+                          "usage": "PS_Tangent",
+                          "usageIndex": 0
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 3,
+                          "streamType": "ST_PerVertex",
+                          "type": "PT_Color",
+                          "usage": "PS_Color",
+                          "usageIndex": 0
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 3,
+                          "streamType": "ST_PerVertex",
+                          "type": "PT_Float16_2",
+                          "usage": "PS_TexCoord",
+                          "usageIndex": 1
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 7,
+                          "streamType": "ST_PerInstance",
+                          "type": "PT_Float4",
+                          "usage": "PS_InstanceTransform",
+                          "usageIndex": 0
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 7,
+                          "streamType": "ST_PerInstance",
+                          "type": "PT_Float4",
+                          "usage": "PS_InstanceTransform",
+                          "usageIndex": 1
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 7,
+                          "streamType": "ST_PerInstance",
+                          "type": "PT_Float4",
+                          "usage": "PS_InstanceTransform",
+                          "usageIndex": 2
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 7,
+                          "streamType": "ST_PerInstance",
+                          "type": "PT_UInt4",
+                          "usage": "PS_InstanceSkinningData",
+                          "usageIndex": 0
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 0,
+                          "streamType": "ST_Invalid",
+                          "type": "PT_Invalid",
+                          "usage": "PS_Invalid",
+                          "usageIndex": 0
+                        }
+                      ]
+                    },
+                    "hash": 3830958184,
+                    "slotMask": 143,
+                    "slotStrides": {
+                      "Elements": [
+                        16,
+                        4,
+                        8,
+                        8,
+                        0,
+                        0,
+                        0,
+                        64
+                      ]
+                    }
+                  }
+                },
+                "lodMask": 1,
+                "materialId": [],
+                "mergedRenderMask": 0,
+                "numIndices": 336,
+                "numVertices": 144,
+                "renderMask": "MCF_RenderInScene, MCF_RenderInShadows",
+                "vertexFactory": 3
+              },
+              {
+                "$type": "rendChunk",
+                "baseRenderMask": 0,
+                "chunkIndices": {
+                  "$type": "rendIndexBufferChunk",
+                  "pe": "IBCT_IndexUShort",
+                  "teOffset": 1248
+                },
+                "chunkVertices": {
+                  "$type": "rendVertexBufferChunk",
+                  "byteOffsets": {
+                    "Elements": [
+                      9136,
+                      12288,
+                      13088,
+                      14672,
+                      0
+                    ]
+                  },
+                  "vertexLayout": {
+                    "$type": "GpuWrapApiVertexLayoutDesc",
+                    "elements": {
+                      "Elements": [
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 0,
+                          "streamType": "ST_PerVertex",
+                          "type": "PT_Short4N",
+                          "usage": "PS_Position",
+                          "usageIndex": 0
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 0,
+                          "streamType": "ST_PerVertex",
+                          "type": "PT_UByte4",
+                          "usage": "PS_SkinIndices",
+                          "usageIndex": 0
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 0,
+                          "streamType": "ST_PerVertex",
+                          "type": "PT_UByte4N",
+                          "usage": "PS_SkinWeights",
+                          "usageIndex": 0
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 1,
+                          "streamType": "ST_PerVertex",
+                          "type": "PT_Float16_2",
+                          "usage": "PS_TexCoord",
+                          "usageIndex": 0
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 2,
+                          "streamType": "ST_PerVertex",
+                          "type": "PT_Dec4",
+                          "usage": "PS_Normal",
+                          "usageIndex": 0
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 2,
+                          "streamType": "ST_PerVertex",
+                          "type": "PT_Dec4",
+                          "usage": "PS_Tangent",
+                          "usageIndex": 0
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 3,
+                          "streamType": "ST_PerVertex",
+                          "type": "PT_Color",
+                          "usage": "PS_Color",
+                          "usageIndex": 0
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 3,
+                          "streamType": "ST_PerVertex",
+                          "type": "PT_Float16_2",
+                          "usage": "PS_TexCoord",
+                          "usageIndex": 1
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 7,
+                          "streamType": "ST_PerInstance",
+                          "type": "PT_Float4",
+                          "usage": "PS_InstanceTransform",
+                          "usageIndex": 0
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 7,
+                          "streamType": "ST_PerInstance",
+                          "type": "PT_Float4",
+                          "usage": "PS_InstanceTransform",
+                          "usageIndex": 1
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 7,
+                          "streamType": "ST_PerInstance",
+                          "type": "PT_Float4",
+                          "usage": "PS_InstanceTransform",
+                          "usageIndex": 2
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 7,
+                          "streamType": "ST_PerInstance",
+                          "type": "PT_UInt4",
+                          "usage": "PS_InstanceSkinningData",
+                          "usageIndex": 0
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 0,
+                          "streamType": "ST_Invalid",
+                          "type": "PT_Invalid",
+                          "usage": "PS_Invalid",
+                          "usageIndex": 0
+                        }
+                      ]
+                    },
+                    "hash": 3830958184,
+                    "slotMask": 143,
+                    "slotStrides": {
+                      "Elements": [
+                        16,
+                        4,
+                        8,
+                        8,
+                        0,
+                        0,
+                        0,
+                        64
+                      ]
+                    }
+                  }
+                },
+                "lodMask": 1,
+                "materialId": [],
+                "mergedRenderMask": 0,
+                "numIndices": 540,
+                "numVertices": 197,
+                "renderMask": "MCF_RenderInScene, MCF_RenderInShadows",
+                "vertexFactory": 3
+              }
+            ],
+            "renderChunks": [],
+            "renderLODs": [
+              0
+            ],
+            "speedTreeWind": [],
+            "topology": [
+              {
+                "$type": "rendTopologyData",
+                "data": [],
+                "dataStride": 0,
+                "metadata": [],
+                "metadataStride": 0
+              },
+              {
+                "$type": "rendTopologyData",
+                "data": [],
+                "dataStride": 0,
+                "metadata": [],
+                "metadataStride": 0
+              },
+              {
+                "$type": "rendTopologyData",
+                "data": [],
+                "dataStride": 0,
+                "metadata": [],
+                "metadataStride": 0
+              }
+            ],
+            "topologyData": [],
+            "topologyDataStride": 0,
+            "topologyMetadata": [],
+            "topologyMetadataStride": 0,
+            "version": 20,
+            "vertexBufferSize": 16248
+          },
+          "renderBuffer": {
+            "BufferId": "0",
+            "Flags": 7471104,
+            "Bytes": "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vKY9M4liEnWDss00cfZgbaXGKzrR1oFvheLcN0rOoXOVBv02Ss6hc1YOHTj/pZBsWBrrPHH2YG1nsos7/+24f0DePxxK0jZ/Vc7fI3GaCH9A3p8c/wm3f2DKvyOJOuZ9WLqvJdGyF3087o8fs1b1e2SC3ygSVxZ6WsovJBJXFnrAgS8qwk6EeffhLjApv3R24rkOMbNW9XsGei8r6CiDcr3x3TQ6TYR59PG+L9DERHbjDc8uSUETd/4tPjQq0VFvATYcO0lBE3c65i016CiDcjEiTTh0YfJ0IVatN43xQG1HIgs9dGHydGIGDTgq0VFvPs7LO42hCH9pzu8etNVGf46GzyV0PeZ9g1o/KY2hCH+niu8fKr0HfYea7yRJWeV7x16uLiq9B331tu4n6GD2edgmLi90PeZ9u/7uKTpNhHlThp4x6GD2eYQKjyzQxER2PXo+MklZ5Xt78q4t//2jezXi3i86TYR5JMa+MAAAAAAAAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAAAAAAAAAAAADW8s4xUhP9/AAAAAP8AAACYvYiMIIH/fwAAAAD/AAAAmL1GjF+B/38AAAAA/wAAAKvA0ItGgf9/AAAAAP8AAACYvemLGoP/fwAAAAD/AAAAmL0OjBCC/38AAAAA/wAAAKvAn4utgv9/AAAAAP8AAACYvdyLVIT/fwAAAAD/AAAAq8Cfi/yF/38AAAAA/wAAAJi96YuOhf9/AAAAAP8AAACrwI2LVIT/fwAAAAD/AAAAmL1GjEqH/38AAAAA/wAAAKvAcYyniP9/AAAAAP8AAACYvYiMiIf/fwAAAAD/AAAAq8AajFOI/38AAAAA/wAAAJi9DoyYhv9/AAAAAP8AAACrwNCLY4f/fwAAAAD/AAAAq8AajFaA/38AAAAA/wAAAJi9Roxfgf9/AAAAAP8AAACrwNCLRoH/fwAAAAD/AAAAmL3ci1SE/38AAAAA/wAAAKvAcYwBgP9/AAAAAP8AAACYvYiMIIH/fwAAAAD/AAAAq8DQi2OH/38AAAAA/wAAAJi9VJAag/9/AAAAAP8AAACrwG2QRoH/fwAAAAD/AAAAmL0vkBCC/38AAAAA/wAAAKvAn5Ctgv9/AAAAAP8AAACrwJ+Q/IX/fwAAAAD/AAAAmL1ikFSE/38AAAAA/wAAAJi9VJCOhf9/AAAAAP8AAACrwLCQVIT/fwAAAAD/AAAAmL33j1+B/38AAAAA/wAAAKvAzI8BgP9/AAAAAP8AAACYvbaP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AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAACiZ5H8ncv9/AAAAAP8AAAAjnv5/J3L/fwAAAAD/AAAA05nkf9Zw/38AAAAA/wAAAKab5H/fb/9/AAAAAP8AAADfweR/wHT/fwAAAAD/AAAAjr3+f29z/38AAAAA/wAAAAzA5H+3df9/AAAAAP8AAAAmlK1/5WX/fwAAAAD/AAAAPpdYf1xj/38AAAAA/wAAAHmVrX9KY/9/AAAAAP8AAACvlVh/bmb/fwAAAAD/AAAAkIFYf25m/38AAAAA/wAAAK6GrX/OZ/9/AAAAAP8AAAARg61/5WX/fwAAAAD/AAAA0YVYf65o/38AAAAA/wAAAHeL5H/6X/9/AAAAAP8AAACuhq1/xl7/fwAAAAD/AAAAdojkf2hg/38AAAAA/wAAAJyLrX8TXv9/AAAAAP8AAACOva1/83f/fwAAAAD/AAAAl8JYfwt4/38AAAAA/wAAANTBrX9Yd/9/AAAAAP8AAACOvVh/wXj/fwAAAAD/AAAAKLatf7F1/38AAAAA/wAAAIa4WH8LeP9/AAAAAP8AAABJua1/WHf/fwAAAAD/AAAA17RYfxh2/38AAAAA/wAAAL2WrX/kb/9/AAAAAP8AAAASlFh/J3L/fwAAAAD/AAAAmJWtfydy/38AAAAA/wAAAGyVWH99b/9/AAAAAP8AAADUwa1/hW//fwAAAAD/AAAAjr1Yfxxu/38AAAAA/wAAAI69rX/qbv9/AAAAAP8AAACXwlh/027/fwAAAAD/AAAAiqWtf+Rv/38AAAAA/wAAACyjWH+Lbf9/AAAAAP8AAABpoq1/PW7/fwAAAAD/AAAA26ZYf31v/38AAAAA/wAAANTBrX9Yd/9/AAAAAP8AAABGxlh/GHb/fwAAAAD/AAAA9cStf7F1/38AAAAA/wAAAJfCWH8LeP9/AAAAAP8AAACvlVh/SWD/fwAAAAD/AAAAJpStf65g/38AAAAA/wAAAD6XWH9cY/9/AAAAAP8AAACci61/gWj/fwAAAAD/AAAAroatf85n/38AAAAA/wAAAKCLWH+Aaf9/AAAAAP8AAABJua1/WHf/fwAAAAD/AAAAjr1Yf8F4/38AAAAA/wAAAI69rX/zd/9/AAAAAP8AAACYla1/J3L/fwAAAAD/AAAAbJVYf9B0/38AAAAA/wAAAL2WrX9pdP9/AAAAAP8AAAASlFh/J3L/fwAAAAD/AAAAKLatfyxx/38AAAAA/wAAAH2zWH9vc/9/AAAAAP8AAAADta1/b3P/fwAAAAD/AAAA17RYf8Vw/38AAAAA/wAAAI69rX/qbv9/AAAAAP8AAACGuFh/027/fwAAAAD/AAAASbmtf4Vv/38AAAAA/wAAAI69WH8cbv9/AAAAAP8AAADRhVh/Cl7/fwAAAAD/AAAAEYOtf65g/38AAAAA/wAAAJCBWH9JYP9/AAAAAP8AAABpoq1/PW7/fwAAAAD/AAAAI55Yf9Rs/38AAAAA/wAAACOerX+ibf9/AAAAAP8AAAD1xK1/sXX/fwAAAAD/AAAAn8dYf29z/38AAAAA/wAAABrGrX9vc/9/AAAAAP8AAAAmlK1/rmD/fwAAAAD/AAAAb5FYfwpe/38AAAAA/wAAAIqQrX/GXv9/AAAAAP8AAACvpq1/J3L/fwAAAAD/AAAA26ZYf31v/38AAAAA/wAAAIqlrX/kb/9/AAAAAP8AAAA0qFh/J3L/fwAAAAD/AAAAI56tf6t2/38AAAAA/wAAACyjWH/Ddv9/AAAAAP8AAABpoq1/EHb/fwAAAAD/AAAAI55Yf3l3/38AAAAA/wAAAL2WrX9pdP9/AAAAAP8AAAAbmVh/w3b/fwAAAAD/AAAA3ZmtfxB2/38AAAAA/wAAAGyVWH/QdP9/AAAAAP8AAABJua1/hW//fwAAAAD/AAAAKLatfyxx/38AAAAA/wAAAIa4WH/Tbv9/AAAAAP8AAACQgVh/SWD/fwAAAAD/AAAAv4Gtf0pj/38AAAAA/wAAAAGAWH9cY/9/AAAAAP8AAACci61/gWj/fwAAAAD/AAAAb5FYf65o/38AAAAA/wAAAIqQrX/OZ/9/AAAAAP8AAACgi1h/gGn/fwAAAAD/AAAAG5lYf4tt/38AAAAA/wAAAN2ZrX89bv9/AAAAAP8AAAAjnlh/1Gz/fwAAAAD/AAAARsZYf8Vw/38AAAAA/wAAAPXErX8scf9/AAAAAP8AAACfx1h/b3P/fwAAAAD/AAAAipCtf8Ze/38AAAAA/wAAAKCLWH83Xf9/AAAAAP8AAACci61/E17/fwAAAAD/AAAAb5FYfwpe/38AAAAA/wAAAGmirX8Qdv9/AAAAAP8AAADbplh/0HT/fwAAAAD/AAAAiqWtf2l0/38AAAAA/wAAAN2ZrX8Qdv9/AAAAAP8AAAAjnlh/eXf/fwAAAAD/AAAAJpStf+Vl/38AAAAA/wAAAG+RWH+uaP9/AAAAAP8AAAABgFh/XGP/fwAAAAD/AAAAEYOtf+Vl/38AAAAA/wAAAL+BrX9KY/9/AAAAAP8AAACQgVh/bmb/fwAAAAD/AAAAKLatf7F1/38AAAAA/wAAAH2zWH9vc/9/AAAAAP8AAADdma1/PW7/fwAAAAD/AAAAvZatf+Rv/38AAAAA/wAAAPXErX8scf9/AAAAAP8AAADUwa1/hW//fwAAAAD/AAAAisLkf29z/38AAAAA/wAAAIqlrX9pdP9/AAAAAP8AAAA0qFh/J3L/fwAAAAD/AAAAr6atfydy/38AAAAA/wAAAKCLWH83Xf9/AAAAAP8AAACuhq1/xl7/fwAAAAD/AAAAjr3kfxF2/38AAAAA/wAAAMKO5H9oYP9/AAAAAP8AAACKi/5/SmP/fwAAAAD/AAAAEJHkf6Bh/38AAAAA/wAAAAO1rX9vc/9/AAAAAP8AAAA+ueR/HnL/fwAAAAD/AAAAKLatfyxx/38AAAAA/wAAAJO45H9vc/9/AAAAAP8AAAAeo+R/J3L/fwAAAAD/AAAAdKLkf9Zw/38AAAAA/wAAAJyL5H+eZv9/AAAAAP8AAADCjuR/LGb/fwAAAAD/AAAAEJHkf/Rk/38AAAAA/wAAAHmVrX9KY/9/AAAAAP8AAADokeR/SmP/fwAAAAD/AAAAnIutfxNe/38AAAAA/wAAAMKO5H9oYP9/AAAAAP8AAACKkK1/xl7/fwAAAAD/AAAAd4vkf/pf/38AAAAA/wAAACOe5H+Eb/9/AAAAAP8AAAAohuR/oGH/fwAAAAD/AAAAv4Gtf0pj/38AAAAA/wAAAFCF5H9KY/9/AAAAAP8AAAC/ga1/SmP/fwAAAAD/AAAAKIbkf/Rk/38AAAAA/wAAAHaI5H8sZv9/AAAAAP8AAACci61/gWj/fwAAAAD/AAAAdojkfyxm/38AAAAA/wAAAJyL5H+eZv9/AAAAAP8AAAAjnuR/yXT/fwAAAAD/AAAAI56tf6t2/38AAAAA/wAAAKGg5H9vdP9/AAAAAP8AAAB0ouR/eHP/fwAAAAD/AAAAr6atfydy/38AAAAA/wAAAB6j5H8ncv9/AAAAAP8AAAChoOR/32//fwAAAAD/AAAAI56tf6Jt/38AAAAA/wAAACOe5H+Eb/9/AAAAAP8AAAAjnq1/om3/fwAAAAD/AAAAmJWtfydy/38AAAAA/wAAAL2WrX/kb/9/AAAAAP8AAAAomeR/J3L/fwAAAAD/AAAAmJWtfydy/38AAAAA/wAAANOZ5H94c/9/AAAAAP8AAACmm+R/b3T/fwAAAAD/AAAAI56tf6t2/38AAAAA/wAAAPXErX+xdf9/AAAAAP8AAAAaxq1/b3P/fwAAAAD/AAAAisLkf29z/38AAAAA/wAAABrGrX9vc/9/AAAAAP8AAADfweR/HnL/fwAAAAD/AAAADMDkfydx/38AAAAA/wAAAI69rX/qbv9/AAAAAP8AAACOveR/zHD/fwAAAAD/AAAAjr3kf8xw/38AAAAA/wAAABG75H8ncf9/AAAAAP8AAAADta1/b3P/fwAAAAD/AAAAPrnkf8B0/38AAAAA/wAAABG75H+3df9/AAAAAP8AAACOva1/83f/fwAAAAD/AAAAjr3kfxF2/38AAAAA/wAAAOiR5H9KY/9/AAAAAP8AAADokeR/SmP/fwAAAAD/AAAAI57kf8l0/38AAAAA/wAAAJO45H9vc/9/AAAAAP8AAABQheR/SmP/fwAAAAD/AAAAtjUqOfo37TcrN4E5cTh7OeY0GDcCONk38jRnOHEwFzZxKpgmgDLgMecktTXxONQ7VTbTOss43jrINcA7aTk+Nes6VTbPOfA2cTpoMjwzRzraJQg54TDFODcslTvbOKg6MzbNO542uzojObE7jTbEOuUroTsTM1U6JzbTO7g4hDCAO2QoNjpTMu04lCC+Oj42zzvpOMQ6qzjPO7414TDFODEm+zXcMHM22iUIOR82/h+NNvovcSqYJlkyRjpVNtM6uyl0O542uzo3LJU7PDNHOhMzVTo5JRA5zjDQOOUroTvLOqI4kTtPO0o6FjrWO+A4NjpTMtY7rDXKOiw2gDtkKNc78zXsOsg41zsHOcQ6qziHO1o7SDogOtwwczasK3Qs5DL6Mo02+i8cOZkk5Tg9MDU6jjLPO741vjo+Nn072yjTMikzwDVvJlI23TBXK9EszjDQOJ8lDTbMMIc2OSUQOco6LDbLOqI41jusNdc7BzljOmo6mTutO1kyRjr6JOk4XjCsOLspdDsdOb070ji5Ooc7WjvHNSElWzanMKwrdCzlOD0wpjvcKnE6aDIcOZkkUjbdMOo4KyK0OKcwzDCHNlcr0SxxMBc2+iTpOJk7rTvLON46YzpqOvE41DvbOKg6kTtPO9I4uTqNNsQ6WzanMLg4hDCgNZQ1tDinMH072yg1Oo4ypjvcKus6VTa6NSQ5jThSNAg45jcYN0c0SjoWOpA5TTjLOqI4NDkNOR05fzWBOfo2PzVHOW80Yzh2NMQ2gDLgMUo1GDVxOmgyjThSNOU4PTBpOT41LjkXOck5eThjOmo6YjlTOWM6ajp/OLw5/za5OVkyRjr/Nrk5PzVHOZo1rTXTMikzEzflNGM41zQ1Oo4yHTl/NYk5VjhIOiA6LjkXOUg6IDoTM1U6jTbEOrY1KjkTM1U69DRzOOM0MDfTMikz3DBzNuQy+jKgNZQ15DL6Mhk3yjRmOLk0NjpTMic5ajUnOWo1iznmNko6Fjp5OHI5Pzd9OTwzRzq6NSQ5SjUYNUo1GDWaNa01NDkNOWI5UzkAAAAAAAAAAAAAAAA0Vf9fH++5Bv/9/19b/4cIT1WvWUCLOAeaVf9UbCvXCa9WT2auDEsL//3/X4n8JwpkVv9qrgxLC9b6vmcKhbsHuQf8XzVlDQz3+v5fOrVJA3ojrG09ve4TgxS8betUNwWD+W5tjPxICij5vme+SDcHJS2cd2AcyQ3/bV9UptT1CYP5flK2NLQMoW3fVbgsJQr//X5QpQyVC//5fm+v4NoK5JK7eAC5jhl7+m5ttsC7DP+Ri3y3eP0UKPm+Z6L09ggakbt4SlBoD4P5bm1voCgMc5BLbt6gJgYo+T5Y4LJHAzaQ+19EJnoBB/n+X7ia2QJzkKtRB0uYBHv6jlI1RMgR/5FrQxjMlRv/+X5QL1xGFOSSO0dJrHcP1vo+WF4nhA7kkjtHqeawFXv6jlI+NxQMi5OrUZT24BN7+m5t3NCbCouTS25SEc8V1vq+Z9zQmwrkkrt4UhHPFYHnC1LviPgE1vo+WOVASAW5B/xfzF2pAP/5fm82vGkTg/lubWuQiAz/NRx7FewpG4P5bm01uLcR/5GLfBk0ihv/+X5vL5w5FAf5/l9Q6+oKc5BLbmjCPhAo+b5nMb87CzaQ+1+wgq0LKPk+WAh1xAc2kPtfRTFCDQf5/l8tKbYDc5CrUVbpgBX/+X5QsRS1ChqRO0cCPXEZg/mOUrg4hAz/kWtDuHzyFB7Jm0dPCcEUKPk+WLY0tAx72PtRTwnBFHv6jlKCd5QQ/5FrQys3UhT/+X5QwSe2Etb6vmcDjRsIyJP7X0PZrQ33+v5fJeEJBNb6Pli/rCgH4M6rR2DA5g15/o5SjvQ2Cvf6/l9PF9UKi5OrUWVCARDW+j5YMj9EC8iT+1+ujkIL//l+b8HXqRLkkrt4mm/ZDXv6bm2Xh9gM/5GLfOJXShso+b5nXdd7DhqRu3ioFq8Vg/lubT7HCwxzkEtukwLfE4P5jlLfKHQKKPk+WN8odAoakTtHVumAFXvY+1GBVREQB/n+X6UMlQtD+PtfPLFSC//5fm+94PoJ2TKMd/l47hZ7+m5tyMibC/81HHu0KB0TGpE7R5qT1g2D+Y5Sk2uHDP+Ra0Pku2Ubi5OrUd1sSQbW+j5YyoyYBsiT+1+0UboBef6OUj0UyBD/wctDIXiFGv/9flA5NAYT4M6rR0yURw97+m5tcv9YCouTS24Jn7cE1vq+Z0FLRweD+W5tf4tLEP+Ri3wm100U1vq+Z8jImwvZMox3Pb3uE0P4+1+08WUBKPm+ZyJVKAMH+f5fRWHmAoMUvG0JRfgDKPm+Z9GANwY2kPtft72lAYP5jlJzA1cKKPk+WEjHqAfW+j5YpvSoCHv6jlJ1RMcLylb/X6RAWgrW+r5n40JYA8iT+19GxpUB9/r+X7xaBgP/wctD0FDCE4P5flJ+cFQQ/1WvbKRAWgpacu9Vo0y3CP/9/1+d/OcIoHIvWqqcSAgH+f5fsRS1Ck9Vr1mx7BQLKPk+WLg4hAw0Vf9fx+AVCMpW/19Rt8UJr1avWUTvdAr/bZ9rrByaCVxyD2q8yNoJoHLPZbzI2gn3+v5fveD6Cbhy/1/huFkG//1+UGikBQ9acu9Vd3CHC3n+jlJwUCcM/21fVHQkBg3/VU9Tdtf1C11tL1q4LCUKB/n+X8RARQlEbf9f4TxmBgf5/l8fDUYEXW3PZaNMtwiibQ9qqpxICP/5fm9rXNoOom0Pan+UCAv/bZ9redy5DP9Vr2yAE6oM//l+b5dXGg9kVv9qa9fICa9WT2ZCb0cH9/r+X/3KpQXKVv9fGBtWBmRW/1RS72QL//l+UFkjZQv/VU9Tdtf1C//5flCRl7UOB/n+X/YiWgUo+T5YIlu4BTRV/19NP3oJB/n+X1Dr6gpPVU9mQgtrCppV/2pRD1sL//l+b1nbagvW+r5ntsC7DPf6/l+v4NoKylb/X8sQ2gf3+v5f8FiaBq9Wr1mb2EgJZFb/VHRwxwv/+X5QWsgVEP9VT1NqDBYO/1VPU6O4VQqaVf9UsewUCwf5/l/xpHUGT1VPZpgcdwmaVf9qcoToC//5fm9aMBoQ/1WvbGjoKQ64cv9frByaCbhy/1/huFkG/1WvbFlTWgo0Vf9fo7hVCkRt/1+1+OUIAAAAAAAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAA/////wAAAAD/////AAAAAP////8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAQAAACIAIQAAAAAAIQAjAAIAAAAjACQAJQAAACYAJQAkAAIADwAyAAwADQAPAA4ADQAMAAIANAAgAB0AHgAgAB8AHgAdAAIAKgAoACcAKAAqACkAKAAnAAIAMwAYAAUAGAAXABcAGAAVABYAFQAUABQAFQARAAIAEQAzABIAEQAQABAAEQATAAIAEwARAAUABAADAAMABAAGAAIAAwAGAAQABwAGAAYABwAIAAIABgAIAAcACQAIAAgACQAKAAIACAAKAAkACwAKAAoACwABAAIACgABAAIAGQAcABkAGgAcABsAGgAZAAIAHAAwADEAMAAcAC8AMAAxAAIAMAAuAC8ALgAwAAIALgAsACsALgAvACsALAAuAC0ALAArADcANgA1ADYAWwA1AFsAXAA1ADcANQBcAF0AXABbAEUAWwA2AEQARQA2AEYARQBEADcARAA2ADcAQABDAEAAQQBDAEIAQQBAADcAOwA/ADwAPQA/AD4APQA8ADcAOAA7ADgAOQA7ADoAOQA4AGsAUgA4AE8AUABSAFEAUABPAGsAVgBsAFMAVABWAFUAVABTAGsAWgBYAFcAWABaAFkAWABXAEkASABHAEcASABKAEcASgBeAF4ASgBfADcASgBIADcAXwBKAEkASwBIADcASABLAEwASwBJAEwATQBLADcASwBNAE4ATQBMADcAYABfAGAAYQBfAGIAYQBgADcAagBmADcAZwBqAGcAaABqAGkAaABnAGMAZABmAGUAZABjAAIAAQAAAAAAOgA5AEUAAQBHAEYAAQBFAC8ALgABAEAAPwAuAAEALgAwAD4ANAAuADAANABEADUANAAzADMANAA2ACwANAAwAC0ALAArACwAHgArAB4ALgAdAB4AHQAcABwAHQAfACUAHgAcACYAHgAlACgAJgAqACkAJgAoADEAKQAoADIAKQAxACQAGwAfABgAGwAkABgAGQAbABgAJABCABoAGQAYABgAQgBDAEMAQgBBABoAIwAnACAAIwAaACAAIQAjACIAIQAgAAUABAADAAMABAAGAAQAFAAGAAYAFAAKAAQAMAAUADcAMAAEADgAMAA3ABEABQATABIABQARABUAEgARABYAEgAVAAcACAAKAAkACAAHAAkAFwAIAAkABwA7AA8AFwAJAAkAOwAPAD0AOwA8AA8ADgAQAAsADgAPAAsADAAOAA0ADAALAEoASQBIAIIASACBAEoAjQCPAI4AjQBKAHcASgB2AIgAhwB2AHYASgB4AHgAgAB/AHgAfwBMAHgATABcAE0AXABMAFIAXABNAE0ATABLAEsATABOAFoATgBZAFkATgBbAFkAWwBdAF0AWwBeAE8AUABSAFEAUABPAF8AUQBPAFAAUQCDAFcAUQBfAIMAUQBXAIMAhQCEAFYAVwBYAFQAVwBWAFMAVABWAFUAVABTAGIAYQBgAGAAYQBjAGEAbABjAGMAbABmAGwAYQCLAIsAYQCKAIsAigCJAGsAYgBvAGkAYgBrAGgAaQBrAGoAaQBoAGYAZQBkAGQAZQBnAHYAZwBlAGQAZwBtAG0AZwBuAGcAdQBzAHUAdABzAHsAhgB2AHUAeAB7AHsAeACMAH0AfAB7AHsAfAB+AHEAbgBwAHAAbgByAHAAcgB5AHkAcgB6AAIAAQAAAKoAAgAAAKsAAgCqAAMAAQACAHoAAwACAHkAAwB6AHoAHgB5AHkAqAADAKkAqAB5AHkAHgBiABsAHAAeAB0AHAAbAAMAlgABAGMAYgBFAEUAYgBkAEUARABDAEMARAAkACMAJAAmACUAJAAjAKcApgCWACUApgCnAAEAlgCmACUAjACmAAEApgCMAE4AjAAlAE4AiwCMAAEAjACLAEwAiwBOAE4ATQBMAEwATQBPAAEAwgCvAFYArwCwALAArwCgAFYArgCvAK8ArgABADYArgBWAK4ArAABADYArACuAK0ArAA2ADYANQA0ADQANQA3AFYAVQBUAFQAVQBXAG8AcABVAFAAcABvAFIAUQBQAFAAUQBTAGwAbQBRAG4AbQBsAH4AfwBtAIAAfwB+AGwAogBuAGwAoACiAKEAoABsAKIAoAABAG4AogCjAKMAogABAG4AowCkAAEApQCjAKQAowClAAYABQAEALEABgAEALEABACyALIABAB9AAQABQB9ABUABgCxABUAgwAGAAYAgwAFABMAgwAVABUAFAATABMAFAAWAAUAwwCIALwAwwAFAIkAiACHAIcAiACKAIkAugCIAAUAiAC6AD4AugCJAD4AuQC6ALoAuQAFADwAuQA+AD4APQA8ADwAPQA/ABcAigC8ALsAigAXABcAvAAZABkAGAAXABcAGAAaABkAvAC9ABkAvQC+AL4AvQC/AAUAvQC8AAUAvwC9ADEAMgAYADMAMgAxADoAGgB4AHcAGgA6ADoAOQA4ADgAOQA7AFgAOwBaAFkAOwBYAAUAuAC2ALcAtgC4AHwAtgC3ALYAtQAFAHwAtQC2ALUAswAFAHsAtQB8AHsAswC1ALQAswB7AHwAIgB7AHsAIgBlAB8AIAAiACEAIAAfAGYAZQBIAEgAZQBnAEgARwBGAEYARwAoACkAKAAnACcAKAAqAAkACAAHAAcACAAKACwAKwAJAAkAKwAtAGAACgByAHEACgBgAEkASgArAAkAkQBJAEsASgBJAEkAkQCGAEkAhgBLAEsAhgCEAIYAhQCEAIYAwQCFAJAAjwCRAHEAjwCQAIUAwACPAHEAjgCPAIUAjwCOAGAAjgBxAGAAjQCOAIUAjgCNAF4AjQBgAGAAXwBeAF4AXwBhAJMAhQCVAJIAkwCVAJQAkwCSAIUAnwCeAJ0AngCfAC8AngCdAC8ALgAOAA4ALgAwAAsADAAOAA0ADAALAJ4AmwCFAA0AmwAMAAwAmwCcAA0AmQCbAJsAmQCFAJoAmQANAJgAlwCZAIUAxACXAEEAlwCYAJcAEQCFAEEAEQCXABEADwCFABEAEAAPABAAEQBBAA8AEAASABAAQQBAAEAAQQBCAEEAXABbAFsAXABdAIEAggBAAGoAggCBAGoAaQBoAGgAaQBrAHUAdABzAHMAdAB2AA=="
+          }
+        }
+      },
+      "resourceVersion": 3,
+      "saveDateTime": "1048576",
+      "surfaceAreaPerAxis": {
+        "$type": "Vector3",
+        "X": 2.56559324e-05,
+        "Y": 2.83329173e-05,
+        "Z": 2.0527481e-05
+      },
+      "useRayTracingShadowLODBias": 0
+    },
+    "EmbeddedFiles": []
+  }
+}

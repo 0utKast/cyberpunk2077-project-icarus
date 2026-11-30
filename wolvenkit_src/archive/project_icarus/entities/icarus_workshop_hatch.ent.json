@@ -1,0 +1,1355 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.1.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-11-17T11:30:08.0116152Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "project_icarus\\entities\\icarus_workshop_hatch.ent"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "entEntityTemplate",
+      "appearances": [],
+      "backendDataOverrides": [],
+      "bindingOverrides": [],
+      "compiledData": {
+        "BufferId": "0",
+        "Flags": 7471104,
+        "Type": "WolvenKit.RED4.Archive.Buffer.RedPackage, WolvenKit.RED4, Version=9.1.1.0, Culture=neutral, PublicKeyToken=null",
+        "Data": {
+          "Version": 4,
+          "Sections": 7,
+          "CruidIndex": 0,
+          "CruidDict": {
+            "0": "0",
+            "1": "9820000000000000101",
+            "2": "9820000000000000111",
+            "3": "9820000000000000112",
+            "4": "9820000000000001001",
+            "5": "9820000000000001002",
+            "6": "9820000000000001003"
+          },
+          "Chunks": [
+            {
+              "$type": "gameObject",
+              "accumulatedTimePasssed": 0,
+              "audioResourceName": {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "None"
+              },
+              "customCameraTarget": "ECCTV_All",
+              "displayDescription": {
+                "unk1": "0",
+                "value": ""
+              },
+              "displayName": {
+                "unk1": "0",
+                "value": ""
+              },
+              "e3ObjectRevealed": 0,
+              "forceDefeatReward": 0,
+              "forceRegisterInHudManager": 0,
+              "hasVisibilityForcedInAnimSystem": 0,
+              "hitInstigatorCooldownID": {
+                "$type": "gameDelayID"
+              },
+              "isDead": 0,
+              "isHighlightedInFocusMode": 0,
+              "isScannerDataDirty": 0,
+              "isTargetedWithSmartWeapon": 0,
+              "killRewardDisabled": 0,
+              "lastEngineTime": 0,
+              "lastHitInstigatorID": {
+                "$type": "entEntityID",
+                "hash": "0"
+              },
+              "markAsQuest": 0,
+              "persistentState": null,
+              "playerSocket": {
+                "$type": "gamePlayerSocket"
+              },
+              "prereqListeners": [],
+              "receivedDamageHistory": [],
+              "renderSceneLayerMask": "Default",
+              "scanningComponent": null,
+              "sourceShootComponent": null,
+              "squadMemberComponent": null,
+              "statusEffectComponent": null,
+              "statusEffectListeners": [],
+              "stimBroadcaster": null,
+              "tags": {
+                "$type": "redTagList",
+                "tags": []
+              },
+              "targetShootComponent": null,
+              "uiSlotComponent": null,
+              "visibilityCheckDistance": 16000,
+              "visionComponent": null,
+              "willDieSoon": 0,
+              "workspotMapper": null
+            },
+            {
+              "$type": "entColliderComponent",
+              "colliders": [
+                {
+                  "HandleId": "101",
+                  "Data": {
+                    "$type": "physicsColliderBox",
+                    "filterData": null,
+                    "halfExtents": {
+                      "$type": "Vector3",
+                      "X": 1.02,
+                      "Y": 1.02,
+                      "Z": 0.22
+                    },
+                    "isImported": 0,
+                    "isObstacle": 0,
+                    "isQueryShapeOnly": 0,
+                    "localToBody": {
+                      "$type": "Transform",
+                      "orientation": {
+                        "$type": "Quaternion",
+                        "i": 0,
+                        "j": 0,
+                        "k": 0,
+                        "r": 1
+                      },
+                      "position": {
+                        "$type": "Vector4",
+                        "W": 0,
+                        "X": 0,
+                        "Y": 0,
+                        "Z": 0
+                      }
+                    },
+                    "material": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "None"
+                    },
+                    "materialApperanceOverrides": [],
+                    "tag": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "None"
+                    },
+                    "volumeModifier": 1
+                  }
+                }
+              ],
+              "comOffset": {
+                "$type": "Transform",
+                "orientation": {
+                  "$type": "Quaternion",
+                  "i": 0,
+                  "j": 0,
+                  "k": 0,
+                  "r": 1
+                },
+                "position": {
+                  "$type": "Vector4",
+                  "W": 0,
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                }
+              },
+              "dynamicTrafficSetting": {
+                "$type": "TrafficGenDynamicTrafficSetting",
+                "impact": "Ignored"
+              },
+              "filterData": {
+                "HandleId": "201",
+                "Data": {
+                  "$type": "physicsFilterData",
+                  "customFilterData": null,
+                  "preset": {
+                    "$type": "CName",
+                    "$storage": "string",
+                    "$value": "World Static"
+                  },
+                  "queryFilter": {
+                    "$type": "physicsQueryFilter",
+                    "mask1": "0",
+                    "mask2": "143769604"
+                  },
+                  "simulationFilter": {
+                    "$type": "physicsSimulationFilter",
+                    "mask1": "376836",
+                    "mask2": "5070"
+                  }
+                }
+              },
+              "id": "9820000000000000101",
+              "inertia": {
+                "$type": "Vector3",
+                "X": 1,
+                "Y": 1,
+                "Z": 1
+              },
+              "isEnabled": 1,
+              "isReplicable": 0,
+              "localTransform": {
+                "$type": "WorldTransform",
+                "Orientation": {
+                  "$type": "Quaternion",
+                  "i": 0,
+                  "j": 0,
+                  "k": 0,
+                  "r": 1
+                },
+                "Position": {
+                  "$type": "WorldPosition",
+                  "x": {
+                    "$type": "FixedPoint",
+                    "Bits": 0
+                  },
+                  "y": {
+                    "$type": "FixedPoint",
+                    "Bits": 0
+                  },
+                  "z": {
+                    "$type": "FixedPoint",
+                    "Bits": 28836
+                  }
+                }
+              },
+              "mass": 16000,
+              "massOverride": -1,
+              "name": {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "icarus_hatch_floor_col"
+              },
+              "parentTransform": null,
+              "simulationType": "Kinematic",
+              "startInactive": 0,
+              "useCCD": 0,
+              "volume": 0
+            },
+            {
+              "$type": "entLightComponent",
+              "allowDistantLight": 1,
+              "areaRectSideA": 1,
+              "areaRectSideB": 1,
+              "areaShape": "ALS_Capsule",
+              "areaTwoSided": 1,
+              "attenuation": "LA_InverseSquare",
+              "autoHideDistance": 95.0,
+              "capsuleLength": 1,
+              "clampAttenuation": 1,
+              "color": {
+                "$type": "Color",
+                "Alpha": 255,
+                "Blue": 255,
+                "Green": 220,
+                "Red": 55
+              },
+              "colorGroupSaturation": 100,
+              "contactShadows": "CSR_None",
+              "directional": 0,
+              "enableContactShadows": 0,
+              "enableLocalShadows": 0,
+              "enableLocalShadowsForceStaticsOnly": 0,
+              "enableShadowAngleControl": 0,
+              "envColorGroup": "ECG_Default",
+              "EV": 0,
+              "flicker": {
+                "$type": "rendSLightFlickering",
+                "flickerPeriod": 0.200000003,
+                "flickerStrength": 0,
+                "positionOffset": 0
+              },
+              "forceLODLevel": -1,
+              "group": "LG_Group0",
+              "id": "9820000000000000111",
+              "iesProfile": {
+                "DepotPath": {
+                  "$type": "ResourcePath",
+                  "$storage": "uint64",
+                  "$value": "0"
+                },
+                "Flags": "Soft"
+              },
+              "initialTransform": null,
+              "innerAngle": 260,
+              "intensity": 55,
+              "isEnabled": 1,
+              "isReplicable": 0,
+              "lightChannel": "LC_Channel1, LC_Channel2, LC_Channel3, LC_Channel4, LC_Channel5, LC_Channel6, LC_Channel7, LC_Channel8, LC_ChannelWorld",
+              "localTransform": {
+                "$type": "WorldTransform",
+                "Orientation": {
+                  "$type": "Quaternion",
+                  "i": 0.0,
+                  "j": 0.0,
+                  "k": 0.0,
+                  "r": 1.0
+                },
+                "Position": {
+                  "$type": "WorldPosition",
+                  "x": {
+                    "$type": "FixedPoint",
+                    "Bits": 0
+                  },
+                  "y": {
+                    "$type": "FixedPoint",
+                    "Bits": 94372
+                  },
+                  "z": {
+                    "$type": "FixedPoint",
+                    "Bits": 89129
+                  }
+                }
+              },
+              "name": {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "icarus_hatch_led_cyan"
+              },
+              "noSpecular": 0,
+              "outerAngle": 340,
+              "parentTransform": null,
+              "pathTracingLightUsage": "PTLU_Everywhere",
+              "pathTracingOverrideScaleGI": 1,
+              "placedEditorData": null,
+              "portalAngleCutoff": 0,
+              "radius": 2.6,
+              "rayTracedShadowsPlatform": "RLSP_All",
+              "rayTracingContactShadowRange": -1,
+              "rayTracingIntensityScale": 1,
+              "rayTracingLightSourceRadius": -1,
+              "renderSceneLayerMask": "Default",
+              "roughnessBias": 0,
+              "rtxdiShadowStartingDistance": -1,
+              "scaleEnvProbes": 100,
+              "scaleGI": 100,
+              "scaleVolFog": 100,
+              "sceneDiffuse": 1,
+              "sceneSpecular": 0,
+              "sceneSpecularScale": 100,
+              "shadowAngle": -1,
+              "shadowFadeDistance": 10,
+              "shadowFadeRange": 5,
+              "shadowRadius": -1,
+              "shadowSoftnessMode": "LSSM_Default",
+              "softness": 2,
+              "sourceRadius": 0.0500000007,
+              "spotCapsule": 0,
+              "temperature": -1,
+              "type": "LT_Point",
+              "unit": "LU_Lumen",
+              "useInEnvProbes": 0,
+              "useInFog": 0,
+              "useInGI": 0,
+              "useInParticles": 1,
+              "useInTransparents": 1
+            },
+            {
+              "$type": "entLightComponent",
+              "allowDistantLight": 1,
+              "areaRectSideA": 1,
+              "areaRectSideB": 1,
+              "areaShape": "ALS_Capsule",
+              "areaTwoSided": 1,
+              "attenuation": "LA_InverseSquare",
+              "autoHideDistance": 95.0,
+              "capsuleLength": 1,
+              "clampAttenuation": 1,
+              "color": {
+                "$type": "Color",
+                "Alpha": 255,
+                "Blue": 115,
+                "Green": 190,
+                "Red": 255
+              },
+              "colorGroupSaturation": 100,
+              "contactShadows": "CSR_None",
+              "directional": 0,
+              "enableContactShadows": 0,
+              "enableLocalShadows": 0,
+              "enableLocalShadowsForceStaticsOnly": 0,
+              "enableShadowAngleControl": 0,
+              "envColorGroup": "ECG_Default",
+              "EV": 0,
+              "flicker": {
+                "$type": "rendSLightFlickering",
+                "flickerPeriod": 0.200000003,
+                "flickerStrength": 0,
+                "positionOffset": 0
+              },
+              "forceLODLevel": -1,
+              "group": "LG_Group0",
+              "id": "9820000000000000112",
+              "iesProfile": {
+                "DepotPath": {
+                  "$type": "ResourcePath",
+                  "$storage": "uint64",
+                  "$value": "0"
+                },
+                "Flags": "Soft"
+              },
+              "initialTransform": null,
+              "innerAngle": 260,
+              "intensity": 65,
+              "isEnabled": 1,
+              "isReplicable": 0,
+              "lightChannel": "LC_Channel1, LC_Channel2, LC_Channel3, LC_Channel4, LC_Channel5, LC_Channel6, LC_Channel7, LC_Channel8, LC_ChannelWorld",
+              "localTransform": {
+                "$type": "WorldTransform",
+                "Orientation": {
+                  "$type": "Quaternion",
+                  "i": 0.0,
+                  "j": 0.0,
+                  "k": 0.0,
+                  "r": 1.0
+                },
+                "Position": {
+                  "$type": "WorldPosition",
+                  "x": {
+                    "$type": "FixedPoint",
+                    "Bits": 0
+                  },
+                  "y": {
+                    "$type": "FixedPoint",
+                    "Bits": 0
+                  },
+                  "z": {
+                    "$type": "FixedPoint",
+                    "Bits": 163840
+                  }
+                }
+              },
+              "name": {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "icarus_hatch_warm_glow"
+              },
+              "noSpecular": 0,
+              "outerAngle": 340,
+              "parentTransform": null,
+              "pathTracingLightUsage": "PTLU_Everywhere",
+              "pathTracingOverrideScaleGI": 1,
+              "placedEditorData": null,
+              "portalAngleCutoff": 0,
+              "radius": 3.6,
+              "rayTracedShadowsPlatform": "RLSP_All",
+              "rayTracingContactShadowRange": -1,
+              "rayTracingIntensityScale": 1,
+              "rayTracingLightSourceRadius": -1,
+              "renderSceneLayerMask": "Default",
+              "roughnessBias": 0,
+              "rtxdiShadowStartingDistance": -1,
+              "scaleEnvProbes": 100,
+              "scaleGI": 100,
+              "scaleVolFog": 100,
+              "sceneDiffuse": 1,
+              "sceneSpecular": 0,
+              "sceneSpecularScale": 100,
+              "shadowAngle": -1,
+              "shadowFadeDistance": 10,
+              "shadowFadeRange": 5,
+              "shadowRadius": -1,
+              "shadowSoftnessMode": "LSSM_Default",
+              "softness": 2,
+              "sourceRadius": 0.0500000007,
+              "spotCapsule": 0,
+              "temperature": -1,
+              "type": "LT_Point",
+              "unit": "LU_Lumen",
+              "useInEnvProbes": 0,
+              "useInFog": 0,
+              "useInGI": 0,
+              "useInParticles": 1,
+              "useInTransparents": 1
+            },
+            {
+              "$type": "entMeshComponent",
+              "autoHideDistance": 0,
+              "castLocalShadows": "Always",
+              "castRayTracedGlobalShadows": "Always",
+              "castRayTracedLocalShadows": "Default",
+              "castShadows": "Always",
+              "chunkMask": "9223372036854775807",
+              "forcedLodDistance": "Default",
+              "forceLODLevel": -1,
+              "id": "9820000000000001001",
+              "isEnabled": 1,
+              "isReplicable": 0,
+              "localTransform": {
+                "$type": "WorldTransform",
+                "Orientation": {
+                  "$type": "Quaternion",
+                  "i": 0.0,
+                  "j": 0.0,
+                  "k": 0.0,
+                  "r": 1.0
+                },
+                "Position": {
+                  "$type": "WorldPosition",
+                  "x": {
+                    "$type": "FixedPoint",
+                    "Bits": 0
+                  },
+                  "y": {
+                    "$type": "FixedPoint",
+                    "Bits": 0
+                  },
+                  "z": {
+                    "$type": "FixedPoint",
+                    "Bits": -6554
+                  }
+                }
+              },
+              "LODMode": "AlwaysVisible",
+              "mesh": {
+                "DepotPath": {
+                  "$type": "ResourcePath",
+                  "$storage": "string",
+                  "$value": "base\\environment\\decoration\\electronics\\devices\\hatch_neomilitary\\hatch_neomilitary_a.mesh"
+                },
+                "Flags": "Default"
+              },
+              "meshAppearance": {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "default"
+              },
+              "motionBlurScale": 1,
+              "name": {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "icarus_hatch_collar"
+              },
+              "navigationImpact": {
+                "$type": "NavGenNavigationSetting",
+                "navmeshImpact": "Ignored"
+              },
+              "numInstances": 0,
+              "objectTypeID": "ROT_Static",
+              "order": 0,
+              "overrideMeshNavigationImpact": 1,
+              "parentTransform": null,
+              "renderingPlane": "RPl_Scene",
+              "renderSceneLayerMask": "Default",
+              "version": 0,
+              "visualScale": {
+                "$type": "Vector3",
+                "X": 0.95,
+                "Y": 0.95,
+                "Z": 0.88
+              }
+            },
+            {
+              "$type": "entMeshComponent",
+              "autoHideDistance": 0,
+              "castLocalShadows": "Always",
+              "castRayTracedGlobalShadows": "Always",
+              "castRayTracedLocalShadows": "Default",
+              "castShadows": "Always",
+              "chunkMask": "9223372036854775807",
+              "forcedLodDistance": "Default",
+              "forceLODLevel": -1,
+              "id": "9820000000000001002",
+              "isEnabled": 1,
+              "isReplicable": 0,
+              "localTransform": {
+                "$type": "WorldTransform",
+                "Orientation": {
+                  "$type": "Quaternion",
+                  "i": 0.0,
+                  "j": 0.0,
+                  "k": 0.0,
+                  "r": 1.0
+                },
+                "Position": {
+                  "$type": "WorldPosition",
+                  "x": {
+                    "$type": "FixedPoint",
+                    "Bits": 0
+                  },
+                  "y": {
+                    "$type": "FixedPoint",
+                    "Bits": 0
+                  },
+                  "z": {
+                    "$type": "FixedPoint",
+                    "Bits": 52429
+                  }
+                }
+              },
+              "LODMode": "AlwaysVisible",
+              "mesh": {
+                "DepotPath": {
+                  "$type": "ResourcePath",
+                  "$storage": "string",
+                  "$value": "base\\environment\\decoration\\electronics\\devices\\hatch_neomilitary\\hatch_neomilitary_b_hatch.mesh"
+                },
+                "Flags": "Default"
+              },
+              "meshAppearance": {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "default"
+              },
+              "motionBlurScale": 1,
+              "name": {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "icarus_hatch_lid"
+              },
+              "navigationImpact": {
+                "$type": "NavGenNavigationSetting",
+                "navmeshImpact": "Ignored"
+              },
+              "numInstances": 0,
+              "objectTypeID": "ROT_Static",
+              "order": 0,
+              "overrideMeshNavigationImpact": 1,
+              "parentTransform": null,
+              "renderingPlane": "RPl_Scene",
+              "renderSceneLayerMask": "Default",
+              "version": 0,
+              "visualScale": {
+                "$type": "Vector3",
+                "X": 0.95,
+                "Y": 0.95,
+                "Z": 1.0
+              }
+            },
+            {
+              "$type": "entMeshComponent",
+              "autoHideDistance": 0,
+              "castLocalShadows": "Always",
+              "castRayTracedGlobalShadows": "Always",
+              "castRayTracedLocalShadows": "Default",
+              "castShadows": "Always",
+              "chunkMask": "9223372036854775807",
+              "forcedLodDistance": "Default",
+              "forceLODLevel": -1,
+              "id": "9820000000000001003",
+              "isEnabled": 1,
+              "isReplicable": 0,
+              "localTransform": {
+                "$type": "WorldTransform",
+                "Orientation": {
+                  "$type": "Quaternion",
+                  "i": 0.0,
+                  "j": 0.0,
+                  "k": 0.0,
+                  "r": 1.0
+                },
+                "Position": {
+                  "$type": "WorldPosition",
+                  "x": {
+                    "$type": "FixedPoint",
+                    "Bits": 125829
+                  },
+                  "y": {
+                    "$type": "FixedPoint",
+                    "Bits": 68157
+                  },
+                  "z": {
+                    "$type": "FixedPoint",
+                    "Bits": 47186
+                  }
+                }
+              },
+              "LODMode": "AlwaysVisible",
+              "mesh": {
+                "DepotPath": {
+                  "$type": "ResourcePath",
+                  "$storage": "string",
+                  "$value": "base\\environment\\decoration\\electronics\\devices\\circuit_device\\hardware_control_panel_a.mesh"
+                },
+                "Flags": "Default"
+              },
+              "meshAppearance": {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "default"
+              },
+              "motionBlurScale": 1,
+              "name": {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "icarus_hatch_keypad"
+              },
+              "navigationImpact": {
+                "$type": "NavGenNavigationSetting",
+                "navmeshImpact": "Ignored"
+              },
+              "numInstances": 0,
+              "objectTypeID": "ROT_Static",
+              "order": 0,
+              "overrideMeshNavigationImpact": 1,
+              "parentTransform": null,
+              "renderingPlane": "RPl_Scene",
+              "renderSceneLayerMask": "Default",
+              "version": 0,
+              "visualScale": {
+                "$type": "Vector3",
+                "X": 0.45,
+                "Y": 0.45,
+                "Z": 0.45
+              }
+            }
+          ]
+        }
+      },
+      "compiledEntityLODFlags": 0,
+      "componentResolveSettings": [],
+      "components": [
+        {
+          "$type": "entColliderComponent",
+          "colliders": [
+            {
+              "HandleRefId": "101"
+            }
+          ],
+          "comOffset": {
+            "$type": "Transform",
+            "orientation": {
+              "$type": "Quaternion",
+              "i": 0,
+              "j": 0,
+              "k": 0,
+              "r": 1
+            },
+            "position": {
+              "$type": "Vector4",
+              "W": 0,
+              "X": 0,
+              "Y": 0,
+              "Z": 0
+            }
+          },
+          "dynamicTrafficSetting": {
+            "$type": "TrafficGenDynamicTrafficSetting",
+            "impact": "Ignored"
+          },
+          "filterData": {
+            "HandleRefId": "201"
+          },
+          "id": "9820000000000000101",
+          "inertia": {
+            "$type": "Vector3",
+            "X": 1,
+            "Y": 1,
+            "Z": 1
+          },
+          "isEnabled": 1,
+          "isReplicable": 0,
+          "localTransform": {
+            "$type": "WorldTransform",
+            "Orientation": {
+              "$type": "Quaternion",
+              "i": 0,
+              "j": 0,
+              "k": 0,
+              "r": 1
+            },
+            "Position": {
+              "$type": "WorldPosition",
+              "x": {
+                "$type": "FixedPoint",
+                "Bits": 0
+              },
+              "y": {
+                "$type": "FixedPoint",
+                "Bits": 0
+              },
+              "z": {
+                "$type": "FixedPoint",
+                "Bits": 28836
+              }
+            }
+          },
+          "mass": 16000,
+          "massOverride": -1,
+          "name": {
+            "$type": "CName",
+            "$storage": "string",
+            "$value": "icarus_hatch_floor_col"
+          },
+          "parentTransform": null,
+          "simulationType": "Kinematic",
+          "startInactive": 0,
+          "useCCD": 0,
+          "volume": 0
+        },
+        {
+          "$type": "entLightComponent",
+          "allowDistantLight": 1,
+          "areaRectSideA": 1,
+          "areaRectSideB": 1,
+          "areaShape": "ALS_Capsule",
+          "areaTwoSided": 1,
+          "attenuation": "LA_InverseSquare",
+          "autoHideDistance": 95.0,
+          "capsuleLength": 1,
+          "clampAttenuation": 1,
+          "color": {
+            "$type": "Color",
+            "Alpha": 255,
+            "Blue": 255,
+            "Green": 220,
+            "Red": 55
+          },
+          "colorGroupSaturation": 100,
+          "contactShadows": "CSR_None",
+          "directional": 0,
+          "enableContactShadows": 0,
+          "enableLocalShadows": 0,
+          "enableLocalShadowsForceStaticsOnly": 0,
+          "enableShadowAngleControl": 0,
+          "envColorGroup": "ECG_Default",
+          "EV": 0,
+          "flicker": {
+            "$type": "rendSLightFlickering",
+            "flickerPeriod": 0.200000003,
+            "flickerStrength": 0,
+            "positionOffset": 0
+          },
+          "forceLODLevel": -1,
+          "group": "LG_Group0",
+          "id": "9820000000000000111",
+          "iesProfile": {
+            "DepotPath": {
+              "$type": "ResourcePath",
+              "$storage": "uint64",
+              "$value": "0"
+            },
+            "Flags": "Soft"
+          },
+          "initialTransform": null,
+          "innerAngle": 260,
+          "intensity": 55,
+          "isEnabled": 1,
+          "isReplicable": 0,
+          "lightChannel": "LC_Channel1, LC_Channel2, LC_Channel3, LC_Channel4, LC_Channel5, LC_Channel6, LC_Channel7, LC_Channel8, LC_ChannelWorld",
+          "localTransform": {
+            "$type": "WorldTransform",
+            "Orientation": {
+              "$type": "Quaternion",
+              "i": 0.0,
+              "j": 0.0,
+              "k": 0.0,
+              "r": 1.0
+            },
+            "Position": {
+              "$type": "WorldPosition",
+              "x": {
+                "$type": "FixedPoint",
+                "Bits": 0
+              },
+              "y": {
+                "$type": "FixedPoint",
+                "Bits": 94372
+              },
+              "z": {
+                "$type": "FixedPoint",
+                "Bits": 89129
+              }
+            }
+          },
+          "name": {
+            "$type": "CName",
+            "$storage": "string",
+            "$value": "icarus_hatch_led_cyan"
+          },
+          "noSpecular": 0,
+          "outerAngle": 340,
+          "parentTransform": null,
+          "pathTracingLightUsage": "PTLU_Everywhere",
+          "pathTracingOverrideScaleGI": 1,
+          "placedEditorData": null,
+          "portalAngleCutoff": 0,
+          "radius": 2.6,
+          "rayTracedShadowsPlatform": "RLSP_All",
+          "rayTracingContactShadowRange": -1,
+          "rayTracingIntensityScale": 1,
+          "rayTracingLightSourceRadius": -1,
+          "renderSceneLayerMask": "Default",
+          "roughnessBias": 0,
+          "rtxdiShadowStartingDistance": -1,
+          "scaleEnvProbes": 100,
+          "scaleGI": 100,
+          "scaleVolFog": 100,
+          "sceneDiffuse": 1,
+          "sceneSpecular": 0,
+          "sceneSpecularScale": 100,
+          "shadowAngle": -1,
+          "shadowFadeDistance": 10,
+          "shadowFadeRange": 5,
+          "shadowRadius": -1,
+          "shadowSoftnessMode": "LSSM_Default",
+          "softness": 2,
+          "sourceRadius": 0.0500000007,
+          "spotCapsule": 0,
+          "temperature": -1,
+          "type": "LT_Point",
+          "unit": "LU_Lumen",
+          "useInEnvProbes": 0,
+          "useInFog": 0,
+          "useInGI": 0,
+          "useInParticles": 1,
+          "useInTransparents": 1
+        },
+        {
+          "$type": "entLightComponent",
+          "allowDistantLight": 1,
+          "areaRectSideA": 1,
+          "areaRectSideB": 1,
+          "areaShape": "ALS_Capsule",
+          "areaTwoSided": 1,
+          "attenuation": "LA_InverseSquare",
+          "autoHideDistance": 95.0,
+          "capsuleLength": 1,
+          "clampAttenuation": 1,
+          "color": {
+            "$type": "Color",
+            "Alpha": 255,
+            "Blue": 115,
+            "Green": 190,
+            "Red": 255
+          },
+          "colorGroupSaturation": 100,
+          "contactShadows": "CSR_None",
+          "directional": 0,
+          "enableContactShadows": 0,
+          "enableLocalShadows": 0,
+          "enableLocalShadowsForceStaticsOnly": 0,
+          "enableShadowAngleControl": 0,
+          "envColorGroup": "ECG_Default",
+          "EV": 0,
+          "flicker": {
+            "$type": "rendSLightFlickering",
+            "flickerPeriod": 0.200000003,
+            "flickerStrength": 0,
+            "positionOffset": 0
+          },
+          "forceLODLevel": -1,
+          "group": "LG_Group0",
+          "id": "9820000000000000112",
+          "iesProfile": {
+            "DepotPath": {
+              "$type": "ResourcePath",
+              "$storage": "uint64",
+              "$value": "0"
+            },
+            "Flags": "Soft"
+          },
+          "initialTransform": null,
+          "innerAngle": 260,
+          "intensity": 65,
+          "isEnabled": 1,
+          "isReplicable": 0,
+          "lightChannel": "LC_Channel1, LC_Channel2, LC_Channel3, LC_Channel4, LC_Channel5, LC_Channel6, LC_Channel7, LC_Channel8, LC_ChannelWorld",
+          "localTransform": {
+            "$type": "WorldTransform",
+            "Orientation": {
+              "$type": "Quaternion",
+              "i": 0.0,
+              "j": 0.0,
+              "k": 0.0,
+              "r": 1.0
+            },
+            "Position": {
+              "$type": "WorldPosition",
+              "x": {
+                "$type": "FixedPoint",
+                "Bits": 0
+              },
+              "y": {
+                "$type": "FixedPoint",
+                "Bits": 0
+              },
+              "z": {
+                "$type": "FixedPoint",
+                "Bits": 163840
+              }
+            }
+          },
+          "name": {
+            "$type": "CName",
+            "$storage": "string",
+            "$value": "icarus_hatch_warm_glow"
+          },
+          "noSpecular": 0,
+          "outerAngle": 340,
+          "parentTransform": null,
+          "pathTracingLightUsage": "PTLU_Everywhere",
+          "pathTracingOverrideScaleGI": 1,
+          "placedEditorData": null,
+          "portalAngleCutoff": 0,
+          "radius": 3.6,
+          "rayTracedShadowsPlatform": "RLSP_All",
+          "rayTracingContactShadowRange": -1,
+          "rayTracingIntensityScale": 1,
+          "rayTracingLightSourceRadius": -1,
+          "renderSceneLayerMask": "Default",
+          "roughnessBias": 0,
+          "rtxdiShadowStartingDistance": -1,
+          "scaleEnvProbes": 100,
+          "scaleGI": 100,
+          "scaleVolFog": 100,
+          "sceneDiffuse": 1,
+          "sceneSpecular": 0,
+          "sceneSpecularScale": 100,
+          "shadowAngle": -1,
+          "shadowFadeDistance": 10,
+          "shadowFadeRange": 5,
+          "shadowRadius": -1,
+          "shadowSoftnessMode": "LSSM_Default",
+          "softness": 2,
+          "sourceRadius": 0.0500000007,
+          "spotCapsule": 0,
+          "temperature": -1,
+          "type": "LT_Point",
+          "unit": "LU_Lumen",
+          "useInEnvProbes": 0,
+          "useInFog": 0,
+          "useInGI": 0,
+          "useInParticles": 1,
+          "useInTransparents": 1
+        },
+        {
+          "$type": "entMeshComponent",
+          "autoHideDistance": 0,
+          "castLocalShadows": "Always",
+          "castRayTracedGlobalShadows": "Always",
+          "castRayTracedLocalShadows": "Default",
+          "castShadows": "Always",
+          "chunkMask": "9223372036854775807",
+          "forcedLodDistance": "Default",
+          "forceLODLevel": -1,
+          "id": "9820000000000001001",
+          "isEnabled": 1,
+          "isReplicable": 0,
+          "localTransform": {
+            "$type": "WorldTransform",
+            "Orientation": {
+              "$type": "Quaternion",
+              "i": 0.0,
+              "j": 0.0,
+              "k": 0.0,
+              "r": 1.0
+            },
+            "Position": {
+              "$type": "WorldPosition",
+              "x": {
+                "$type": "FixedPoint",
+                "Bits": 0
+              },
+              "y": {
+                "$type": "FixedPoint",
+                "Bits": 0
+              },
+              "z": {
+                "$type": "FixedPoint",
+                "Bits": -6554
+              }
+            }
+          },
+          "LODMode": "AlwaysVisible",
+          "mesh": {
+            "DepotPath": {
+              "$type": "ResourcePath",
+              "$storage": "string",
+              "$value": "base\\environment\\decoration\\electronics\\devices\\hatch_neomilitary\\hatch_neomilitary_a.mesh"
+            },
+            "Flags": "Default"
+          },
+          "meshAppearance": {
+            "$type": "CName",
+            "$storage": "string",
+            "$value": "default"
+          },
+          "motionBlurScale": 1,
+          "name": {
+            "$type": "CName",
+            "$storage": "string",
+            "$value": "icarus_hatch_collar"
+          },
+          "navigationImpact": {
+            "$type": "NavGenNavigationSetting",
+            "navmeshImpact": "Ignored"
+          },
+          "numInstances": 0,
+          "objectTypeID": "ROT_Static",
+          "order": 0,
+          "overrideMeshNavigationImpact": 1,
+          "parentTransform": null,
+          "renderingPlane": "RPl_Scene",
+          "renderSceneLayerMask": "Default",
+          "version": 0,
+          "visualScale": {
+            "$type": "Vector3",
+            "X": 0.95,
+            "Y": 0.95,
+            "Z": 0.88
+          }
+        },
+        {
+          "$type": "entMeshComponent",
+          "autoHideDistance": 0,
+          "castLocalShadows": "Always",
+          "castRayTracedGlobalShadows": "Always",
+          "castRayTracedLocalShadows": "Default",
+          "castShadows": "Always",
+          "chunkMask": "9223372036854775807",
+          "forcedLodDistance": "Default",
+          "forceLODLevel": -1,
+          "id": "9820000000000001002",
+          "isEnabled": 1,
+          "isReplicable": 0,
+          "localTransform": {
+            "$type": "WorldTransform",
+            "Orientation": {
+              "$type": "Quaternion",
+              "i": 0.0,
+              "j": 0.0,
+              "k": 0.0,
+              "r": 1.0
+            },
+            "Position": {
+              "$type": "WorldPosition",
+              "x": {
+                "$type": "FixedPoint",
+                "Bits": 0
+              },
+              "y": {
+                "$type": "FixedPoint",
+                "Bits": 0
+              },
+              "z": {
+                "$type": "FixedPoint",
+                "Bits": 52429
+              }
+            }
+          },
+          "LODMode": "AlwaysVisible",
+          "mesh": {
+            "DepotPath": {
+              "$type": "ResourcePath",
+              "$storage": "string",
+              "$value": "base\\environment\\decoration\\electronics\\devices\\hatch_neomilitary\\hatch_neomilitary_b_hatch.mesh"
+            },
+            "Flags": "Default"
+          },
+          "meshAppearance": {
+            "$type": "CName",
+            "$storage": "string",
+            "$value": "default"
+          },
+          "motionBlurScale": 1,
+          "name": {
+            "$type": "CName",
+            "$storage": "string",
+            "$value": "icarus_hatch_lid"
+          },
+          "navigationImpact": {
+            "$type": "NavGenNavigationSetting",
+            "navmeshImpact": "Ignored"
+          },
+          "numInstances": 0,
+          "objectTypeID": "ROT_Static",
+          "order": 0,
+          "overrideMeshNavigationImpact": 1,
+          "parentTransform": null,
+          "renderingPlane": "RPl_Scene",
+          "renderSceneLayerMask": "Default",
+          "version": 0,
+          "visualScale": {
+            "$type": "Vector3",
+            "X": 0.95,
+            "Y": 0.95,
+            "Z": 1.0
+          }
+        },
+        {
+          "$type": "entMeshComponent",
+          "autoHideDistance": 0,
+          "castLocalShadows": "Always",
+          "castRayTracedGlobalShadows": "Always",
+          "castRayTracedLocalShadows": "Default",
+          "castShadows": "Always",
+          "chunkMask": "9223372036854775807",
+          "forcedLodDistance": "Default",
+          "forceLODLevel": -1,
+          "id": "9820000000000001003",
+          "isEnabled": 1,
+          "isReplicable": 0,
+          "localTransform": {
+            "$type": "WorldTransform",
+            "Orientation": {
+              "$type": "Quaternion",
+              "i": 0.0,
+              "j": 0.0,
+              "k": 0.0,
+              "r": 1.0
+            },
+            "Position": {
+              "$type": "WorldPosition",
+              "x": {
+                "$type": "FixedPoint",
+                "Bits": 125829
+              },
+              "y": {
+                "$type": "FixedPoint",
+                "Bits": 68157
+              },
+              "z": {
+                "$type": "FixedPoint",
+                "Bits": 47186
+              }
+            }
+          },
+          "LODMode": "AlwaysVisible",
+          "mesh": {
+            "DepotPath": {
+              "$type": "ResourcePath",
+              "$storage": "string",
+              "$value": "base\\environment\\decoration\\electronics\\devices\\circuit_device\\hardware_control_panel_a.mesh"
+            },
+            "Flags": "Default"
+          },
+          "meshAppearance": {
+            "$type": "CName",
+            "$storage": "string",
+            "$value": "default"
+          },
+          "motionBlurScale": 1,
+          "name": {
+            "$type": "CName",
+            "$storage": "string",
+            "$value": "icarus_hatch_keypad"
+          },
+          "navigationImpact": {
+            "$type": "NavGenNavigationSetting",
+            "navmeshImpact": "Ignored"
+          },
+          "numInstances": 0,
+          "objectTypeID": "ROT_Static",
+          "order": 0,
+          "overrideMeshNavigationImpact": 1,
+          "parentTransform": null,
+          "renderingPlane": "RPl_Scene",
+          "renderSceneLayerMask": "Default",
+          "version": 0,
+          "visualScale": {
+            "$type": "Vector3",
+            "X": 0.45,
+            "Y": 0.45,
+            "Z": 0.45
+          }
+        }
+      ],
+      "cookingPlatform": "PLATFORM_PC",
+      "defaultAppearance": {
+        "$type": "CName",
+        "$storage": "string",
+        "$value": "default"
+      },
+      "entity": {
+        "HandleId": "999",
+        "Data": {
+          "$type": "gameObject",
+          "accumulatedTimePasssed": 0,
+          "audioResourceName": {
+            "$type": "CName",
+            "$storage": "string",
+            "$value": "None"
+          },
+          "customCameraTarget": "ECCTV_All",
+          "displayDescription": {
+            "unk1": "0",
+            "value": ""
+          },
+          "displayName": {
+            "unk1": "0",
+            "value": ""
+          },
+          "e3ObjectRevealed": 0,
+          "forceDefeatReward": 0,
+          "forceRegisterInHudManager": 0,
+          "hasVisibilityForcedInAnimSystem": 0,
+          "hitInstigatorCooldownID": {
+            "$type": "gameDelayID"
+          },
+          "isDead": 0,
+          "isHighlightedInFocusMode": 0,
+          "isScannerDataDirty": 0,
+          "isTargetedWithSmartWeapon": 0,
+          "killRewardDisabled": 0,
+          "lastEngineTime": 0,
+          "lastHitInstigatorID": {
+            "$type": "entEntityID",
+            "hash": "0"
+          },
+          "markAsQuest": 0,
+          "persistentState": null,
+          "playerSocket": {
+            "$type": "gamePlayerSocket"
+          },
+          "prereqListeners": [],
+          "receivedDamageHistory": [],
+          "renderSceneLayerMask": "Default",
+          "scanningComponent": null,
+          "sourceShootComponent": null,
+          "squadMemberComponent": null,
+          "statusEffectComponent": null,
+          "statusEffectListeners": [],
+          "stimBroadcaster": null,
+          "tags": {
+            "$type": "redTagList",
+            "tags": []
+          },
+          "targetShootComponent": null,
+          "uiSlotComponent": null,
+          "visibilityCheckDistance": 16000,
+          "visionComponent": null,
+          "willDieSoon": 0,
+          "workspotMapper": null
+        }
+      },
+      "includeInstanceBuffer": null,
+      "includes": [],
+      "inplaceResources": [],
+      "localData": null,
+      "resolvedDependencies": [
+        {
+          "DepotPath": {
+            "$type": "ResourcePath",
+            "$storage": "string",
+            "$value": "base\\environment\\decoration\\electronics\\devices\\circuit_device\\hardware_control_panel_a.mesh"
+          },
+          "Flags": "Soft"
+        },
+        {
+          "DepotPath": {
+            "$type": "ResourcePath",
+            "$storage": "string",
+            "$value": "base\\environment\\decoration\\electronics\\devices\\hatch_neomilitary\\hatch_neomilitary_a.mesh"
+          },
+          "Flags": "Soft"
+        },
+        {
+          "DepotPath": {
+            "$type": "ResourcePath",
+            "$storage": "string",
+            "$value": "base\\environment\\decoration\\electronics\\devices\\hatch_neomilitary\\hatch_neomilitary_b_hatch.mesh"
+          },
+          "Flags": "Soft"
+        }
+      ],
+      "visualTagsSchema": null
+    },
+    "EmbeddedFiles": []
+  }
+}

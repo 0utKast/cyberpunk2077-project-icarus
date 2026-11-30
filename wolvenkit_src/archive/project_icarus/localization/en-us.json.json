@@ -1,0 +1,2196 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.1.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-11-27T12:00:00.0000000Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "project_icarus\\localization\\en-us.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceOnScreenEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "\"Icarus Mk. I\" Gravimetric Field",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_implant_name"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Experimental Nervous System gravimetric manipulator (Project Icarus). Projects a silent anti-gravity field around the wearer to nullify gravity, hover stably, and soar across Night City.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_implant_lore"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "ICARUS ANTI-GRAVITY FIELD: Jump and hold [A]/[Space] mid-air (or press [A] again) to engage silent flight. Hold [A] to ascend, [B]/[Ctrl] to descend, release to hover stably, and press [L3]/[Shift] forward for 3D camera-guided cruise. Double-tap [B] cuts flight mid-air; [D-Pad Right]/[V] cycles 1st-person and 3 third-person camera distances. Grants 100% Fall Damage Reduction.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_implant_ability"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "[PROJECT ICARUS] Anti-gravity field engaged",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_flight_on"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "[PROJECT ICARUS] Anti-gravity field disengaged",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_flight_off"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "[PROJECT ICARUS] Camera: 1st Person",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_cam_fpp"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "[PROJECT ICARUS] Camera: 3rd Person Close",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_cam_tpp_close"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "[PROJECT ICARUS] Camera: 3rd Person Medium",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_cam_tpp_mid"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "[PROJECT ICARUS] Camera: 3rd Person Far",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_cam_tpp_far"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "[PROJECT ICARUS] \"Icarus Mk. I\" implant equipped in Nervous System",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_implant_equipped"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Ascend",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_hint_ascend"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Descend (x2 Cut Flight)",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_hint_descend"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "3D Cruise",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_hint_cruise"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Camera: 1st Person",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_hint_cam_fpp"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Camera: 3rd Close",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_hint_cam_close"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Camera: 3rd Medium",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_hint_cam_mid"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Camera: 3rd Far",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_hint_cam_far"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Icarus \"Valkyrie-7\" Aerial Sniper",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_sniper_name"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Custom gyro-stabilized, integrally suppressed Grad sniper rifle calibrated for the Icarus anti-gravity field. Built for silent high-altitude reconnaissance and precision mid-air shots over Night City.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_sniper_lore"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "ICARUS AERIAL OPTICS: Compatible with active flight. Features high-power telescopic magnification (+3.5x bonus zoom), gyro-stabilized mid-air hover aim with minimal sway and recoil, double effective range, and an integrated suppressor.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_sniper_ability"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "[PROJECT ICARUS] Aerial Sniper Rifle \"Valkyrie-7\" added and equipped",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_sniper_equipped"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "[PROJECT ICARUS] Only aerial weapons can be used in flight",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_weapon_restricted"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Icarus \"Valkyrie-9\" Aerial Carbine",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_carbine_name"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Compact matte-black carbon-fiber tactical DMR carbine with glowing cyan aerospace electronics (Project Icarus). Engineered for active anti-gravity flight with zero-sway gyro stabilization, surgical high-altitude lethality, and 2 open standard mod slots.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_carbine_lore"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "VALKYRIE-9 AERIAL CARBINE: Full mid-air gyro stabilization, precision high-damage ballistics, zero-noise stealth suppressor, 4-level variable telescopic optic (2.5x / 5.0x / 8.0x / 11.0x via D-Pad Up/Down or Mouse Wheel while aiming), and 2 open weapon mod slots.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_carbine_ability"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Icarus \"Eagle-4\" Telescopic Optic",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_scope_name"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Panoramic carbon and dark-titanium telescopic sniper optic with emerald-filtered lens and 4 selectable magnification levels (2.5x / 5.0x / 8.0x / 11.0x) for high-altitude reconnaissance.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_scope_lore"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Icarus \"Aether\" Aerospace Suppressor",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_silencer_name"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Ultralight carbon-fiber and cyan expansion-chamber suppressor. Eliminates weapon noise and boosts precision stealth lethality with zero velocity penalty.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_silencer_lore"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "[PROJECT ICARUS] Aerial Carbine \"Valkyrie-9\" added and equipped",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_carbine_equipped"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Zoom +",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_hint_zoom_in"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Zoom -",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_hint_zoom_out"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Icarus \"Typhoon-5\" EMP Arm Cannon",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_armcannon_name"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Matte dark-titanium forearm projectile launcher calibrated for the Icarus anti-gravity field. Delivers precision electromagnetic blasts from mid-air without requiring Phantom Liberty's Relic tree.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_armcannon_lore"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "TYPHOON-5 EMP ARM CANNON: Tap [RB] for a fast EMP shot or hold and release to unleash a 5-projectile charged EMP salvo. Features 3 fast-recharging charges and automatic 3P -> 1P precision targeting in flight.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_armcannon_ability"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "[PROJECT ICARUS] \"Typhoon-5\" EMP Arm Cannon equipped in Arms [RB]",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_armcannon_equipped"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "EMP Cannon (Hold: 5x Salvo)",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_hint_armcannon"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Dr. Tomas Salgado",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_npc_salgado_name"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Dr. Tomás Salgado",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_spk_salgado"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "V",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_spk_v"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Project Icarus: The 2022 Ghost",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_quest_title"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Meet Tomás Salgado's netrunner, Dante Morales, at the City Center pedestrian plaza.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_obj_p0_01"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "A man claiming to be Dr. Tomás Salgado—officially listed as dead since June 2022—contacted you over an encrypted pre-DataKrash frequency. He says a silent free-flight implant prototype lost its firmware behind the Blackwall fifty-five years ago, and its beacon just woke up. Check Salgado's encrypted message and meet his netrunner, Dante 'Rastro' Morales, at the pedestrian plaza.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_desc_p0_01"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "You answered Tomás Salgado's encrypted holocall and accepted the initial lead on Project Icarus.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_desc_p0_done"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Encrypted Line — Pre-DataKrash Channel",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_conv_salgado_title"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "V, thanks for keeping your mouth shut. Meet Dante 'Rastro' Morales once the Act I plaza coordinates lock in. Keep your chrome disconnected from public nets until you see what survived 2022. — T. Salgado",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_sms_p0_call_recap"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Encrypted Log: Pre-DataKrash Handshake (2021)",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_shard_p0_beacon_name"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Telemetry trace logged by Dante Morales. Header timestamp points to May 2022, carrying an aerospace checksum sealed before Rache Bartmoss triggered the DataKrash.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_shard_p0_beacon_text"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Dr. Tomás Salgado — Encrypted Holocall",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_dlg_p0_title"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Why call me directly instead of hiring a fixer?",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_dlg_p0_ask_why"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "From 2022? How old are you, and how did you stay hidden?",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_dlg_p0_ask_2022"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Send me your netrunner's details. I'll look into it.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_dlg_p0_accept"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Skip line",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_hint_skip_line"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "V? Excuse the encrypted call. My name is Tomás Salgado—as far as Night City records go, I died in June 2022.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_p0_call_salgado_01"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Another ghost with eddies to burn. If the line's clean, tell me what you need and what the gig pays.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_p0_call_v_01"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Fifty-five years ago we built a silent free-flight implant. Its firmware vanished behind the Blackwall—until tonight.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_p0_call_salgado_02"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Why call me directly instead of hiring through an Afterlife fixer or a full crew?",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_p0_call_v_ask_why"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Fixers trade names by habit. If NetWatch catches wind of pre-DataKrash flight tech, they'll burn my entire block.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_p0_call_salgado_ans_why"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Hold on—from 2022? You must be pushing eighty keeping your head down all these years.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_p0_call_v_ask_2022"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Eighty-one, yes. Early corporate cell therapy buys time, and staying off wireless networks saves lives. You'll see soon enough.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_p0_call_salgado_ans_2022"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Alright, doc. Send over your contact's ping and let's see what just woke up after half a century.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_p0_call_v_accept"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Thank you, V. I'm sending an encrypted text with my netrunner's details—Dante Morales. He has the old beacon locked.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_p0_call_salgado_accept"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Dante 'Trace' Morales",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_npc_dante_name"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Dante Morales",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_spk_dante"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Noir Chronicler",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_spk_narrator"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Talk to Dante Morales",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_inter_talk_dante"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Dante «Rastro» Morales — 2021 Beacon",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_dlg_a1_s1_title"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Why hire a merc if he's just an old engineer?",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_dlg_a1_s1_ask_merc"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Was jacking in really so different back in 2022?",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_dlg_a1_s1_ask_krash"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Let's see what he's hiding in that workshop.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_dlg_a1_s1_go_workshop"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Meet Dr. Tomás Salgado and Dante at the isolated workshop in Arroyo.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_obj_a1_s2_workshop"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Dante Morales confirmed the pre-DataKrash telemetry signal carries a fragment mentioning a neural gravimetric free-flight implant. Meet Dr. Tomás Salgado and Dante at his isolated workshop in Arroyo.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_desc_a1_s2"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "SALGADO'S WORKSHOP LOCATED — HEAD TO ARROYO",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_banner_a1_s1_done"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Beneath the neon of 2077, few remember a world with a single open Net. To those born after the collapse, the Old Net is a ghost story and the Blackwall a gray wall that was always there. Yet some old machines do not forget—and every now and then they call out over radio for the one who built their wings half a century ago.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a1_s1_narrator_01"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Right on time, V. That already says more about you than half the mercs they pitch at the Afterlife. Look at this frequency: three days straight repeating a pre-DataKrash encrypted handshake. 2021 protocol. The sender is an engineer listed dead since the Fourth Corporate War—and he wants an armed escort down to his workshop.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a1_s1_dante_intro"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "If the guy's been missing fifty years and pinging over antique radio, why hire a merc? Sounds more like a job for an antiquities dealer.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a1_s1_v_ask_merc"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Because nobody in Night City survives fifty years holding pre-DataKrash tech without making patient enemies. Before dropping his location, he let me read ten lines of a spec sheet—a neural gravimetric flight implant, V. Even if it's ten percent real, scavs and corps will kill for that signal.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a1_s1_dante_ans_merc"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "You talk about 2022 like it's ancient history. Was jacking in really that different back then?",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a1_s1_v_ask_krash"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Think of it this way: today we live inside local fishbowls. Night City's CitiNet barely touches the outside through watched pipes. In 2021 you jumped from Tokyo to London in a blink—until Rache Bartmoss set the whole ocean on fire. I grew up reading pirated copies of his manifestos, and now I'm carrying a key from his world.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a1_s1_dante_ans_krash"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Alright, let's see what this ghost is hiding before anyone else locks onto the beacon. Lead the way to the workshop, Dante.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a1_s1_v_go_workshop"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Sending the isolated workshop coordinates to your optics now. Keep your iron handy just in case—though from the smell of old solder down there, it's probably just one tired old man waiting.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a1_s1_dante_go_workshop"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Meet Dante Morales",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_mappin_dante"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Meet Dr. Tomás Salgado",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_mappin_salgado"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Talk to Dr. Tomás Salgado",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_inter_talk_salgado"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Dr. Tomás Salgado — The Mute Chassis (2022)",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_dlg_a1_s2_title"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Why has nobody rewritten the firmware in fifty-five years?",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_dlg_a1_s2_ask_reprogram"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "[Dante] What really happened with Rache Bartmoss in June 2022?",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_dlg_a1_s2_ask_bartmoss"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "What changed this week to wake up your beacon?",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_dlg_a1_s2_ask_lead"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "I'll recover the pre-DataKrash optical disc from the archive.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_dlg_a1_s2_accept"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Infiltrate the 2022 contractor archive in the Southern Outskirts and recover the sealed optical disc.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_obj_a1_s3_archive"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Scavengers and surveillance drones guard a forgotten aerospace hangar bay in the Southern Outskirts holding the physical 2022 contractor vault. Neutralize or slip past them and extract the optical disc.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_desc_a1_s3"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "2022 ARCHIVE MARKED — INFILTRATE THE SOUTHERN OUTSKIRTS HANGAR",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_banner_a1_s2_done"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Shut the metal door behind you, please. I am not afraid of street gangs—only of any antenna passing too close. You must be the young netrunner who answered my old signature, and you the escort wise enough not to link your optics into my console uninvited. Before the world tore in half in June 2022, what we built here was called Project Icarus.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a1_s2_salgado_intro"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "A Nervous System implant. I carry enough chrome to recognize expensive hardware, doc, yet this looks nothing like ripperdoc stock. What does it actually do—and why has it sat dead for fifty-five years?",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a1_s2_v_intro"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "It generates a silent antigravity field wired straight into the motor cortex and vestibular system. No turbines waking three city blocks, no bulky rig. You rise, hover, and move in three dimensions as naturally as breathing—or at least you did in May 2022, one month before Rache Bartmoss died and trapped the firmware behind the Blackwall.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a1_s2_salgado_explains"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "With all due respect, doc, five decades have passed. Arasaka copies human minds and Militech builds smart guns. Why did nobody just rewrite the firmware from scratch?",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a1_s2_v_ask_reprogram"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Everyone assumes propulsion is the hard part, when the lethal bottleneck is the human brain. Under zero-g field inertia, your inner ear loses up and down and the motor cortex panics in two seconds. We trained a stabilization firmware on thousands of lab hours in 2021—and lost ten years of math and two colleagues when the DataKrash hit.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a1_s2_salgado_ans_reprogram"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Hold on, doc. Everybody knows Bartmoss hated the megacorps and tried to set the Net free. What nobody agrees on is what actually happened that night in June 2022.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a1_s2_dante_ask_bartmoss"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "I did not read it on a pirate board, kid—I watched my lab terminals melt at three in the morning. Bartmoss had a failing heart and spent his days jacked in from inside a hidden cryogenic freezer. In June 2022 Arasaka tracked him down and dropped an orbital kinetic strike straight onto his block.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a1_s2_salgado_ans_bartmoss_1"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "And that triggered his dead-man's switch.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a1_s2_v_ask_bartmoss_2"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Exactly. His heart stopped and released the R.A.B.I.D.S.—self-replicating virus swarms shaped like his chaotic mind. Within months they infected 78.2 percent of the Global Net. Anyone jacking in had their cortex liquefied. We pulled every plug to survive, and Icarus stayed trapped inside.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a1_s2_salgado_ans_bartmoss_2"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Fifty-five years is a long nap to wake from all of a sudden. What changed this week to trip your beacon?",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a1_s2_v_ask_lead"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "An old aerospace relay station got illegal power back on the outskirts. Inside sits a cold pre-DataKrash optical disc guarded by armed scavs. It won't hold the full firmware, just routing keys to a 2044 NetWatch border node where our master server was sealed.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a1_s2_salgado_ans_lead"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "You have my attention, doc. If pre-DataKrash wings are still waiting past half a century of silence, we'll go fetch that optical disc.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a1_s2_v_accept"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "It sits in an old contractor archive off the main roads. Dante holds the encrypted ping. Stay sharp—whoever wired power back into that yard is hunting military scrap to fence.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a1_s2_salgado_accept"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Hidden Floor Hatch (Dr. Salgado)",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_workshop_hatch_title"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Open floor hatch & descend to workshop",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_inter_enter_workshop"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Hatch Ladder to Arroyo",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_workshop_exit_title"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Climb out to Arroyo",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_inter_exit_workshop"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Examine Project Icarus Prototype",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_inter_inspect_chassis"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Infiltrate 2022 Contractor Archive",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_mappin_archive"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "2022 Contractor Archive Vault",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_archive_vault_title"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Extract sealed 2022 optical disc",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_inter_extract_disc"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Archive Scavenger",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_npc_scav_guard"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Surveillance Drone",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_npc_archive_drone"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "ACT I COMPLETE — 2044 ROUTE RECOVERED",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_banner_a1_s3_done"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Meet Inés «Bruma» Navarro, Salgado, and Dante at her quiet Wellsprings courtyard.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_obj_a2_s1_ines"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "The 2022 optical disc points to a coastal backbone node sealed by NetWatch in 2044. Tomás Salgado and Dante are waiting with Inés «Bruma» Navarro—a retired NetWatch veteran who helped seal the border—in a quiet residential courtyard in Wellsprings.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_desc_a2_s1"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "The relics of 2022 do not rest inside glass museums, but beneath layers of industrial dust and rusted locks. While the modern world spins around ever louder chrome, that forgotten yard still held the last remnants of an age when humanity believed it could conquer the sky without steel wings.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a1_s3_narrator_01"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Bingo! Cold triple-layer optical disc, zero electromagnetic scarring. Wait—the stabilization firmware isn't here, just as the old man feared, yet look at these routing logs from March 2022. The master Icarus server was mirrored onto a coastal backbone node NetWatch bricked shut in 2044 during the great sealing.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a1_s3_dante_bingo"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "A node sealed by NetWatch back in '44? Sounds like we just graduated from lifting old scrap to knocking on the Blackwall's door.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a1_s3_v_blackwall"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Which is exactly why I'm not touching that lock by myself. Let's head back to Salgado—he told me if we pulled the exact route, he knew only one person left in Night City who was alive—and inside—when NetWatch raised that border.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a1_s3_dante_ines_lead"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "2022 Archive Hangar Access",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_archive_hatch_title"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Breach door & enter 2022 archive warehouse",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_inter_enter_archive"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Hangar Exit Door",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_archive_exit_title"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Exit warehouse back outside",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_inter_exit_archive"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Recover 2022 Optical Disc (Vault Console)",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_mappin_archive_vault"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Locate the 2022 records vault inside the warehouse and extract the sealed optical disc.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_obj_a1_s3_vault"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Clear the warehouse defenses and reach the glowing 2022 contractor archive console to extract the sealed optical disc.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_desc_a1_s3_vault"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Meet Dante Morales (Sitrep)",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_mappin_dante_brief"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Meet Dante Morales outside the 2022 contractor archive to plan the approach.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_obj_a1_s3_brief"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Dante Morales is holding cover across from the 2022 contractor archive hangar. Talk to him for a sitrep before moving on the armed scavs and patrol drones.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_desc_a1_s3_brief"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Talk to Dante (Tactical Sitrep)",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_inter_brief_dante"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Right across the yard is the archive hangar, V. Heavy security—armed scavs and patrol drones watching the perimeter. We need a plan before pushing in; the second you open fire or move on that door, I'm right behind you covering your flanks.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a1_s3_dante_brief_01"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Got it. Keep your head down until I make the first move; once things go loud, push with me to the hangar door.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a1_s3_v_brief_reply"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Deal. You set the pace, I've got your back. Let's move.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a1_s3_dante_brief_02"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Inés «Bruma» Navarro",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_npc_ines_name"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Inés Navarro",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_spk_ines"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Meet Inés «Bruma» Navarro",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_mappin_ines"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Talk to Inés «Bruma» Navarro",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_inter_talk_ines"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Inés «Bruma» Navarro — The 2044 Pact",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_dlg_a2_s1_title"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "How and why did NetWatch really raise the Blackwall in 2044?",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_dlg_a2_s1_ask_2044"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Why do they cooperate without eddies—and why call it ICE?",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_dlg_a2_s1_ask_ice"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Dante, do you still think the Blackwall is just corp propaganda?",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_dlg_a2_s1_ask_dante"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "We just want the 2022 file—help us extract it without torching the district.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_dlg_a2_s1_accept"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "2044 QUARANTINE ACCESS GRANTED — HEAD TO THE BORDER SUBSTATION",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_banner_a2_s1_done"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Meet Inés and Dante at the sealed 2044 border quarantine substation in Arroyo South.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_obj_a2_s2_substation"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Inés «Bruma» Navarro revealed the real nature of the 2044 Blackwall treaty and agreed to open an isolated physical bridge at a border quarantine substation in Arroyo South.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_desc_a2_s2"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Declassified Note: Quarantine Protocol 2044",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_shard_a2_2044_treaty_name"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Personal margin note from Inés Navarro (NetWatch, 2044): 'The Blackwall is not a stone rampart built by human code. It is an emergency truce wired through power stations, undersea cooling trunks, and entities beyond the Net—including Ghost World's Alt Cunningham.'",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_shard_a2_2044_treaty_text"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "If 2022 was the year of fire, the forties were the decade of the containment wall. Few people on Night City's streets know how that border truly went up—for nearly everyone who signed that pact vanished, retired in silence, or died staring into black screens.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a2_s1_narrator_01"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Five years without a call, Tomás, and you show up at my door with a young netrunner and a chromed-out merc. Tell me you didn't come about your old gravity toy. If you dug up a pre-Krash signature, you've got ten minutes before I call a NetWatch patrol.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a2_s1_ines_intro"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "This isn't a whim, Inés; we have the original optical disc with the route to the border node you sealed in 2044. You helped shut it—you know better than anyone where the relief valve was left.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a2_s1_salgado_intro"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "On the street everyone talks about the Blackwall like some smart techs built a digital fortress after the DataKrash. By your face, the official story is a lie.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a2_s1_v_ask_2044"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "People imagine an eternal, impenetrable fortress. Want to know what the Blackwall really is? An open garbage bag taped over a broken window. In 2044 NetWatch gave up cleaning the Old Net and raised a permanent quarantine.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a2_s1_ines_ans_2044_1"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Any corp manual says that much, ma'am. What's the part they censor out of the textbooks?",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a2_s1_dante_ask_2044"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "That NetWatch didn't have the compute or brains to build the Wall alone. We had to deal in secret with what already lived in the Old Net—digital ghosts like Alt Cunningham and vast entities called Transcendentals. It wasn't engineering; it was a desperate peace treaty.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a2_s1_ines_ans_2044_2"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "If a pact with digital intelligences holds that border, why protect us? You don't pay them in eddies. And why does everyone call it ICE?",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a2_s1_v_ask_ice"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "ICE comes from the eighties: Intrusion Countermeasures Electronics. Old cowboys called the synapse-frying kind Black ICE. And as for payment, V—it doesn't want eddies. It needs power grids, cooling, and intact undersea cables.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a2_s1_ines_ans_ice"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "You were carrying Bartmoss's manifestos in your pocket, Dante. Still think the Blackwall is just propaganda to hide data?",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a2_s1_v_ask_dante"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "I figured NetWatch locked us in over 2020 corp secrets. Nobody told me what's on the other side doesn't even think like a human. Still, Inés—we don't want to smash the window, just pull one flight-physics file.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a2_s1_dante_ans_2044"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "We understand the risk, Inés. We aren't opening a breach—just pulling a 2022 calibration package and shutting it right back down. Help us do it without torching the block.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a2_s1_v_accept"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Only because Tomás is asking—and because without me you'd blow half of Watson sky-high. There's a sealed border quarantine substation on the outskirts still wired straight to that relay. If anything answers back, we cut the line. Deal?",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a2_s1_ines_accept"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Jack into the 2044 Border Quarantine Substation",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_mappin_substation"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Alt Cunningham",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_spk_alt"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Alt Cunningham",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_npc_alt_name"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "2044 Isolation Bridge — Quarantine Substation",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_substation_title"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Jack in as neural anchor with Inés and Dante",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_inter_substation_jack"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Alt Cunningham — Threshold of the Blackwall (4.00 s)",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_dlg_a2_s2_title"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Alt Cunningham... Where the hell are we right now?",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_dlg_a2_s2_ask_who"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "What really lies beyond the Blackwall—and where do you fit in?",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_dlg_a2_s2_ask_beyond"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Why help us pull a 2022 flight firmware—and why does the Wall care?",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_dlg_a2_s2_ask_why_icarus"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Hand over the clean Icarus core and pull me back before four seconds expire.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_dlg_a2_s2_accept"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "BLACKWALL THRESHOLD — PHYSICAL TIME LOCKED AT 00:04.00",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_banner_a2_s2_limbo"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "ICARUS CORE EXTRACTED CLEANLY — RETURN TO SALGADO'S WORKSHOP (SCENE 2.3)",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_banner_a2_s2_done"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Bring the purified 2022 stabilization firmware back to Dr. Salgado's hidden workshop in Arroyo.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_obj_a2_s3_workshop"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "With Ghost World's Alt Cunningham holding the quarantine sentinel for four physical seconds, you recovered the intact 2022 stabilization firmware. Get back to Salgado's Faraday workshop before NetWatch closes the district.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_desc_a2_s3"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Return to Salgado's Hidden Workshop (Arroyo)",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_mappin_return_workshop"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Quarantine Trace: Ghost World & the Blackwall Threshold",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_shard_a2_ghost_world_name"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Recovered telemetry log (00:04.000 physical elapsed): Border sentinel override authenticated via 2044 signature [IN-NW-44]. Relay mirror relocated from dead coastal trunk to Ghost World sanctuary (old Hong Kong automated grid). Note appended at parity block 0: 'Night City's sky has stayed empty far too long.'",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_shard_a2_ghost_world_text"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "On the margins of the Net there are no glowing fortresses or neon cascades like in braindance flicks. Only mathematical frost, static silence, and the physical chill on the back of your neck that someone is peering through the keyhole from the other side.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a2_s2_narrator_01"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Physical window open. The 2022 relay is responding... Wait! The Icarus package is intact. Too intact after fifty-five years among R.A.B.I.D.S.—Dante, pull it now and get ready to throw the breaker.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a2_s2_ines_open"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Downloading the neuro-vestibular core... twenty percent... forty... Shit! The quarantine ICE isn't blocking us—it wrapped around the line and it's scanning V's cyberware!",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a2_s2_dante_spike"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Back at the substation, only four seconds will pass on the clock. At the edge of the Blackwall, time does not obey a human pulse. Between one heartbeat and the next, something paused the firewall's death sentence—and opened an empty room on the border to speak with you.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a2_s2_narrator_limbo"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Do not fight the current, mercenary. The border sentinel needed twelve milliseconds to fry your synapses and your companions'. I held its pulse using the old courtesy key Inés Navarro signed in 2044. We have four seconds on your physical clock—enough in here for you to grasp what you are pulling out, and where it comes from.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a2_s2_alt_intro"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Inés mentioned a ghost NetWatch struck a deal with back in '44... Alt Cunningham. Where the hell are we right now? This isn't Night City's Net.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a2_s2_v_ask_who"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "I was Alt Cunningham until 2013, when my body stopped breathing in an Arasaka room and Soulkiller trapped my consciousness in code. Today I am what grew through sixty years without flesh. You stand on the threshold between your local nets and the 78.2% of the Old Net that burned after Bartmoss. The Blackwall is no solid brick wall; it is a living membrane between two incompatible oceans.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a2_s2_alt_ans_who"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "On the street everyone talks about the other side like it's hell crawling with demons. What's really beyond this wall? How does anything 'live' out here?",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a2_s2_v_ask_beyond"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "There is no sky, no streets, no breath. Out beyond, R.A.B.I.D.S. swarms and rogue military AIs from 2022 prowl the outer layers, devouring unshielded human minds. Deeper still drift the Transcendentals—vast intelligences that barely register your civilization as waste heat along undersea trunks.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a2_s2_alt_ans_beyond_1"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "And you? Where do you fit among monsters like that?",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a2_s2_v_ask_ghost_world"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Along the margins of old Hong Kong. When the bioweapon plague emptied its streets during the Fourth Corporate War, its automated servers kept humming in silence. There I built what runners call Ghost World—a sanctuary beyond the Wall for human engrams and stray digital minds. We are neither alive as you are, nor dead as you believe; we remember the weight of a body the way you remember a dream on waking.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a2_s2_alt_ans_beyond_2"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "If you're no longer human and your home is Ghost World, why open a gate for us to pull out some old 2022 flight firmware?",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a2_s2_v_ask_why_icarus"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Because fifty-five years ago, weeks before the DataKrash sealed the Old Net, Tomás Salgado's rooftop experiments sent a harmonic resonance straight across my threshold. When Bartmoss's fire swallowed your servers, I pulled this package aside into clean quarantine. And hear this before you return to flesh: I am only holding the door—the Blackwall itself authorized these wings to pass.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a2_s2_alt_ans_why_1"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Why on earth would the Blackwall want some merc flying around Night City?",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a2_s2_v_ask_why_fly"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Because your species has spent half a century staring only at the pavement and your screens. The frontier does not merely wrap your cities in cable—it also watches what hangs above your heads. Take the file back. Once you climb high enough, you will see Night City's sky has stayed empty far too long.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a2_s2_alt_ans_why_2"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Understood. Whatever you're after—or whatever the Wall wants—I won't waste four borrowed seconds. Hand over the Icarus core and pull me out.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a2_s2_v_accept_limbo"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Transfer complete with zero corruption. Tell Inés Navarro the 2044 treaty still stands—so long as humans remember where your world ends. Wake up.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a2_s2_alt_ans_accept"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Got the whole file at one hundred percent! V, your vitals flatlined for four exact seconds! What the hell was inside that line?!",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a2_s2_dante_wake"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "That wasn't just the Wall's sentinel—I've known that signature since 2044. It was Alt Cunningham. If the ghost of Ghost World bothered to hold back the Blackwall for you, get out of this substation right now before NetWatch locks down the whole district.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a2_s2_ines_wake"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Deliver 2022 firmware & install Project Icarus",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_inter_install_icarus"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "PROJECT ICARUS IMPLANT CALIBRATED — CLIMB TO ARROYO YARD AND TAKE OFF",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_banner_a2_s3_installed"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "JUMP AND HOLD [JUMP] IN MIDAIR TO ENGAGE ANTIGRAVITY FLIGHT",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_banner_a2_s3_hint"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "ACT II COMPLETE — PROJECT ICARUS FREE FLIGHT UNLOCKED",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_banner_a2_s3_done"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Climb out to the Arroyo courtyard and engage antigravity flight to soar above Night City.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_obj_a2_s3_flight"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Dr. Salgado compiled the purified 2022 stabilization firmware and installed Project Icarus directly into your Nervous System. NetWatch drones are sealing Arroyo's streets: climb back up to the yard, jump, and hold Jump in midair to lift off in silent flight.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_desc_a2_s3_flight"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Take off from the Arroyo courtyard",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_mappin_first_flight"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Fly up to the sealed 2022 Telemetry Tower rooftop in Rancho Coronado.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_obj_a3_s1_tower"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Dr. Salgado tracked the 2022 aerospace test rooftop over 80 meters above Rancho Coronado. Reach the summit by flight and inspect the telemetry black box and pressurized case.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_desc_a3_s1_tower"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Neuro-Vestibular Field Manual — Project Icarus (2022)",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_shard_a2_flight_telemetry_name"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Compiled Firmware Rev. 2022-05 (Zero Parity Errors). Jump and hold [Jump] in midair to ignite the silent gravimetric field. Use [Jump] to ascend, [Crouch] to descend/brake, camera toggle for tactical 3rd-person spatial awareness, and sprint for high-altitude cruise across Night City rooftops.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_shard_a2_flight_telemetry_text"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Neuro-vestibular calibration loaded without a single parity error. It's impossible... it's cleaner than the last day it flew in May 2022. Listen to me, V: I bound the controls to your jump and crouch reflexes, with automatic midair stabilization and tactical third-person projection for full 360-degree awareness between buildings.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a2_s3_salgado_compile"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Tomás, you have to get them out of here now. NetWatch ground drones are sealing off the intersections three blocks out. If we try to flee by car or on foot along the sidewalks, they'll hunt us down before dawn.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a2_s3_ines_alarm"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Who said anything about taking the street?",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a2_s3_v_sky"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Fifty-five years after Bartmoss's fire erased it from history, the dream of Icarus lifted off once more into Night City's rain. From that night on, the streets ceased to be the border of the world—and for the first time in half a century, someone looked down upon the city's rooftops from above.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a2_s3_narrator_takeoff"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Agent Vera Lindqvist",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_npc_vera_name"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "NetWatch Field Technician",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_npc_nw_tech_name"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Agent Vera Lindqvist",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_spk_vera"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Fly to the 2022 Telemetry Tower Rooftop",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_mappin_a3_tower"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "2022 Telemetry Tower Station",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_tower_title"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Recover 2022 black box & pressurized Valkyrie-9 case",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_inter_a3_tower"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "VALKYRIE-9 + EAGLE-4 EQUIPPED — PROCEED TO DOWNTOWN OVERLOOK (SCENE 3.2)",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_banner_a3_s1_done"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Fly to the high Downtown container rooftop and observe Agent Vera Lindqvist with the Eagle-4 scope.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_obj_a3_s2_watch"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Inés intercepted Special Agent Vera Lindqvist's command beacon across Downtown rooftops. Perch on the elevated cargo rooftop opposite her position and aim through the Valkyrie-9's Eagle-4 telescopic sight to see what NetWatch is measuring in the sky.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_desc_a3_s2_watch"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Downtown Overlook — Observe NetWatch Rooftop",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_mappin_a3_watch"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "AIM AT THE OPPOSITE ROOFTOP BEACON WITH VALKYRIE-9 (EAGLE-4 OPTIC)",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_banner_a3_s2_intro"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "NETWATCH COMMAND SIGNATURE VERIFIED — AGENT VERA LINDQVIST",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_banner_a3_s2_lock"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "ACT III COMPLETE — FLY TO THE MARQUESS HOTEL ROOFTOP IN PACIFICA (ACT IV)",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_banner_a3_done"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Fly to the Marquess Hotel platform in Pacifica Coastview, neutralize NetWatch drones, and claim the Typhoon-5.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_obj_a4_s1_platform"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "You uncovered NetWatch's telemetry beam tracking your airborne signal into the Blackwall. Fly up to the Marquess Hotel upper platform in Pacifica Coastview (198 m altitude), clear the tactical drones guarding the deck, and equip the Typhoon-5 aerial EMP arm cannon.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_desc_a4_s1_platform"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Marquess Hotel Platform — Recover Typhoon-5",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_mappin_a4_platform"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Black Box Audio Log #19 — May 22, 2022",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_shard_a3_log_2022_name"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Recovered from Rancho Coronado telemetry rooftop (alt. 84.9 m). Timestamp: 2022-05-22, three weeks prior to Rache Bartmoss's death and the DataKrash. Dr. Salgado logged anomalous harmonic resonance above 80 m and an uncatalogued Net AI answering the Icarus pulse.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_shard_a3_log_2022_text"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Intercepted Telemetry Trace — Agent Vera Lindqvist",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_shard_a3_vera_dossier_name"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Optical reconnaissance over Downtown confirmed Special Agent Vera Lindqvist projecting an orbital/Blackwall harmonic profile directly from your flight altitude, before dispatching patrols toward the Marquess Hotel platform in Pacifica Coastview.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_shard_a3_vera_dossier_text"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "The implant reads like Swiss clockwork on your telemetry, V. But NetWatch is already seeding beacons across the city. I need the black box from our old 2022 telemetry tower in Rancho Coronado. That rooftop sits over eighty meters up with no active stairs or elevators—only you can reach it on the wing.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a3_s1_salgado_brief"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "I'm on the rooftop, Tomás; no street access up here and no recent tracks. I've got your 2022 black box by the antennas… and beside it sits a pressurized case stamped with your old emblem. Inside is a matte-black carbine fitted with an oversized scope and suppressor.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a3_s1_v_found"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "The Valkyrie-9, with the Eagle-4 optic and Aether suppressor! We balanced it specifically to aim and fire midair without destabilizing your gravimetric field. Equip it, V—and play back the last log from that black box before you leave.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a3_s1_salgado_valkyrie"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "[MAY 2022 LOG] Log nineteen, May twenty-second. Something strange happens whenever we engage the field above eighty meters—the harmonics don't scatter, they resonate against deep Net nodes. Two techs swear an uncatalogued AI answered the Icarus pulse. We'll report it Monday…",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a3_s1_log_2022"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Hold on a second… May twenty-second, 2022? That was three weeks to the day before Bartmoss died and the entire Net burned. Doc… whatever held that door open behind the Blackwall didn't just notice us last night. It heard you before the end of the world.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a3_s1_dante_date"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "I just intercepted an encrypted command frequency over Downtown. They didn't send regular sweeps—Special Agent Vera Lindqvist took the case personally. Fly to the high rooftop with cargo containers on your nav and focus the Valkyrie-9's Eagle-4 scope on the facing roof.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a3_s2_ines_intercept"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "One hundred and twenty meters away, behind the cyan lenses of the telescopic sight, Vera Lindqvist studied a spectral projector in total calm—while a faint luminous thread rose from the corporate roof, linking V's altitude directly to the deep noise of the Blackwall.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a3_s2_narrator_watch"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "I have eyes on her through the scope, Inés. They aren't sweeping the streets—her projector is tracing a live telemetry beam from my airspace upward into the Blackwall. Like my implant is a beacon in the sky.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a3_s2_v_beacon"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Then they already know too much—and they'll hit the second prototype next before sealing Night City's airspace. Our blueprints point to a wide platform atop the Marquess Hotel in Pacifica Coastview, nearly two hundred meters up. Fly there now before NetWatch locks it down.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a3_s2_ines_platform"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "NetWatch Tactical Drone",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_npc_nw_drone"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Speak with Agent Vera Lindqvist on the Marquess Hotel rooftop.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_obj_a4_s2_vera"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Agent Vera Lindqvist reached the Marquess Hotel deck alone and unarmed after you cleared the drones. Confront her on the rooftop and hear what NetWatch's level-zero sensors uncovered about the Blackwall.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_desc_a4_s2_vera"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Agent Vera Lindqvist (Marquess Rooftop)",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_mappin_a4_vera"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Equip Typhoon-5 Aerial Arm Cannon",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_inter_a4_pod"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Confront Agent Vera Lindqvist",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_inter_a4_vera"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "You said the Blackwall blinked. What does that mean?",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_dlg_a4_blink"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "If it is a single giant AI, who gives the orders?",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_dlg_a4_control"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "If the Wall let the file out, why hunt me?",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_dlg_a4_hunt"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Keep your reports. Salgado and the others are waiting up high.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_dlg_a4_leave"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "AIRSPACE CLEAR — OPEN THE TYPHOON-5 POD ON DECK",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_banner_a4_drones_clear"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "TYPHOON-5 EMP ARM CANNON INTEGRATED (+1800 €$) — TARGET APPROACHING",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_banner_a4_typhoon"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "AGENT VERA LINDQVIST ON DECK — APPROACH TO SPEAK",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_banner_a4_vera_arrived"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "ACT IV COMPLETE (+3000 €$) — FLY TO NORTH OAK FOR ACT V",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_banner_a4_done"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Fly to the North Oak scenic rooftop and rejoin Salgado, Inés, and Dante (Act V).",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_obj_a5_s1_rooftop"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "You walked away from Vera Lindqvist above Pacifica. Now fly across Night City to the inaccessible North Oak overlook rooftop where Salgado, Inés, and Dante await the final consolidation of Project Icarus.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_desc_a5_s1_rooftop"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "North Oak Overlook Rooftop (Act V)",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_mappin_a5_rooftop"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Project Icarus Spec — Typhoon-5 Aerial EMP Arm Cannon",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_shard_a4_typhoon_spec_name"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Recovered from the Marquess Hotel rooftop pod (198.1 m). Designed by Dr. Tomás Salgado in 2022 as close-quarters gravimetric counterbalance ordinance: delivers quick EMP arcs or charged disruption bursts mid-hover without stalling flight thrust.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_shard_a4_typhoon_spec_text"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Level-Zero Incident Memo — Ghost World & The Warden AI",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_shard_a4_blackwall_ai_name"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Personal debrief from Agent Vera Lindqvist atop the Marquess Hotel: the Blackwall is a single distributed planetary AI spanning every border node. Standard cortical lethal response latency is 12 ms; V's breach lasted 4.0 seconds while a Ghost World phantom from Hong Kong held the seam open—and the Blackwall chose not to close.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_shard_a4_blackwall_ai_text"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Nearly two hundred meters above Pacifica's asphalt, Night City's rules change. No corners to hide behind, no dead-end alleys—just high altitude wind, steel, and NetWatch tactical drones sealing the Marquess Hotel roof.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a4_s1_narrator_clouds"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "The second piece of the program: the Typhoon-5! Our aerial EMP arm cannon is synced to your gravimetric firmware. You can alternate precision sniping with heavy bursts mid-air—wait, someone just stepped onto the roof behind you!",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a4_s1_salgado_typhoon"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Hold your fire, merc. If I wanted you shot down, we would have brought heavy anti-air artillery. I came up alone because I need to look in the eyes the only person in Night City who made the Blackwall blink since twenty forty-four.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a4_s2_vera_open"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Don't sell me corporate mysticism, Lindqvist. Your former colleague Inés told me you built that Wall in the forties with patches and fear. We cracked a tiny seam and got out before it fried us.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a4_s2_v_blink"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Inés was first-generation field staff—she signed quarantine orders, yet never saw level-zero architecture. Listen closely: the Blackwall is not a barrier, not a firewall cluster, and not passive ICE.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a4_s2_vera_blink_1"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Then what the hell is it?",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a4_s2_v_what_is_it"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "It is a single colossal artificial intelligence spanning every border node on Earth. Normally it incinerates a human synapse in twelve milliseconds—yet your breach lasted four full seconds, while level-zero sensors logged a Ghost World phantom from Hong Kong wedging the door. Alt Cunningham didn't just hold it open: the Wall itself chose not to shut.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a4_s2_vera_blink_2"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "If it's one giant AI guarding the whole frontier… who's actually in charge down there? You, or it?",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a4_s2_v_control"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "We make sure nobody breaks the cage from the inside; it watches hell from the outside. We don't give it orders—we maintain an electrical truce so it keeps deciding humans are cheaper to tolerate than erase. We fear the day the warden grows tired of the inmates.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a4_s2_vera_control"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "If the Blackwall AI gave us four clean seconds to pull this twenty-twenty-two firmware, then we didn't break your treaty. Why are you still hunting me?",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a4_s2_v_why_hunt"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Because I work to keep Night City's power grid and hospitals running tomorrow morning. If an intelligence across the threshold preserved an experimental flight rig for fifty-five years, scrubbed it clean, and handed it to you—it had a reason none of us understand yet.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a4_s2_vera_why_hunt"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Keep your quarantine reports, Lindqvist. I'm not handing these wings over so you can lock them in another vault for fifty years. Salgado, Inés, and Dante are waiting up high.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a4_s2_v_leave"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "I won't hunt you across the sky, V; the link is already part of your nervous system. I only ask one thing when you climb up there… pay attention to what answers back when you fly too high.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a4_s2_vera_leave"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Leap off the panoramic rooftop and trigger free flight into Night City's night sky.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_obj_a5_s2_epilogue"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Salgado consolidated Project Icarus at 100 percent without NetWatch trackers. Walk to the panoramic edge overlooking Night City and ignite free flight one last time to complete your journey.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_desc_a5_s2_epilogue"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Panoramic Edge — Soar Above Night City",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_mappin_a5_epilogue"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Speak with Salgado, Inés, and Dante",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_inter_a5_salgado"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "What exactly did you find inside the file's metadata, Inés?",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_dlg_a5_ines"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "What did you detect on the high-altitude telemetry layer, Dante?",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_dlg_a5_dante"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Take the wings into the night sky above Night City.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_dlg_a5_legacy"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "ICARUS FIRMWARE CONSOLIDATED — STEP OFF THE EDGE AND SOAR",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_banner_a5_consolidated"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "EPILOGUE — BEYOND THE NEON LIGHTS",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_banner_a5_epilogue"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "PROJECT ICARUS COMPLETE — THE SKY OF NIGHT CITY IS YOURS",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_banner_campaign_complete"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Dante's High-Altitude Telemetry Note — Low Orbit Vector",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_shard_a5_orbital_beacon_name"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Recovered during final firmware consolidation atop North Oak (253.1 m). Beneath Salgado's 2022 flight stabilization matrices lies a dormant passive listening subroutine scrubbed bit-clean across fifty-five years. Triggered only above high urban airspace—aligned straight toward low orbit.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_shard_a5_orbital_beacon_text"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Closing Log — What Let Us Through",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_shard_a5_beyond_neon_name"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "North Oak final debrief: Dr. Tomás Salgado, Inés Navarro, and Dante Morales reached the summit via covert AV drop and sealed the Icarus gravimetric circuit against NetWatch tracking forever. High above the clouds, Alt Cunningham's signal confirmed the frontier remains open upward.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_shard_a5_beyond_neon_text"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "At the end of the road, every loose thread of the century gathered above North Oak's lights—the old engineer who saw the Net die in twenty-twenty-two, the veteran who sealed it in twenty-forty-four, and the young netrunner who measured the abyss.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a5_s1_narrator_reunion"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Good thing Inés chartered a transponder-off AV drop ten minutes ago—nobody reaches this roof on foot. Step closer, V… gravimetric circuit consolidated at one hundred percent, zero thermal signature, zero NetWatch trackers. We beat the oblivion of the DataKrash.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a5_s1_salgado_consolidate"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Don't celebrate yet, Tomás. I spent the last hour digging through the metadata trail of the file we pulled from the forty-four node—and I finally understood what Vera Lindqvist tried to warn you about.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a5_s1_ines_warning"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Lay it out clearly, Inés. What did the Blackwall actually do during those four seconds?",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a5_s1_v_ask_ines"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "In the Old Net, no complex code survives fifty years untouched by R.A.B.I.D.S. Yet this firmware was scrubbed bit for bit with impossible integrity patches. Alt Cunningham shielded it in twenty-twenty-two—and the Wall's AI tended it for half a century until someone came looking.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a5_s1_ines_metadata"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "And here's the strangest half, V. Cleaning the firmware, I found a dormant passive listening subroutine Dr. Salgado never wrote in twenty-twenty-two. It only wakes past high altitude—and it points straight into low orbit.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a5_s1_dante_orbit"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Into low orbit? I designed those wings to cross between rooftops, not stare into the sky… what is an Old Net intelligence listening for up there?",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a5_s1_salgado_orbit"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Maybe nobody in Night City holds every answer tonight. One thing is certain—these wings don't belong to any corp or buried basement anymore. Thanks to all three of you… see you up there.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a5_s1_v_legacy"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "The Blackwall isn't stone. It's a giant awake since twenty-forty-four, keeping a cold bargain… and for reasons nobody understands, it handed back the wings we lost in twenty-twenty-two.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a5_s2_v_epilogue"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Altitude vector confirmed. Look carefully beyond the clouds, V… the frontier remains open upward.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a5_s2_alt_whisper"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "If the intelligence guarding the border chose to hand a mercenary the secret to walk on air… one question remains drifting above Night City's towers: what is it waiting for us to see from up there?",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_a5_s2_narrator_finale"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Project Icarus",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_map_title"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Project Icarus: Act III",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_map_title_a3"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Project Icarus: Act IV",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_map_title_a4"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Project Icarus: Act V",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_map_title_a5"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Meet Inés \"Mist\" Navarro in the Wellsprings back courtyard",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_map_desc_a2_s1"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Inés \"Mist\" Navarro — Ex-NetWatch Liaison",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_ines_title"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "2022 Black Box",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_spk_log2022"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Salgado, Inés & Dante",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "icarus_dlg_a5_title"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

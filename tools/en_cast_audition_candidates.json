@@ -1,0 +1,102 @@
+{
+  "dante": [
+    {
+      "index": 1,
+      "generated_voice_id": "V9nN10fOgl8EMleVeiIa",
+      "f0_hz": 155.3,
+      "wav_file": "C:\\Users\\educa\\Desktop\\Audicion_Voces_Proyecto_Icaro\\Dante_EN\\Dante_EN_Candidate_01_155Hz.wav"
+    },
+    {
+      "index": 2,
+      "generated_voice_id": "Uq59jBvRP1oMV77uTBic",
+      "f0_hz": 129.0,
+      "wav_file": "C:\\Users\\educa\\Desktop\\Audicion_Voces_Proyecto_Icaro\\Dante_EN\\Dante_EN_Candidate_02_129Hz.wav"
+    },
+    {
+      "index": 3,
+      "generated_voice_id": "6XJq50zfCELwy3N6y1SJ",
+      "f0_hz": 131.1,
+      "wav_file": "C:\\Users\\educa\\Desktop\\Audicion_Voces_Proyecto_Icaro\\Dante_EN\\Dante_EN_Candidate_03_131Hz.wav"
+    }
+  ],
+  "narrator": [
+    {
+      "index": 1,
+      "generated_voice_id": "QfiERpx0f4qweD1U26cT",
+      "f0_hz": 80.8,
+      "wav_file": "C:\\Users\\educa\\Desktop\\Audicion_Voces_Proyecto_Icaro\\Narrator_EN\\Narrator_EN_Candidate_01_81Hz.wav"
+    },
+    {
+      "index": 2,
+      "generated_voice_id": "BBFKUBNwGq71jc4jLz6s",
+      "f0_hz": 80.4,
+      "wav_file": "C:\\Users\\educa\\Desktop\\Audicion_Voces_Proyecto_Icaro\\Narrator_EN\\Narrator_EN_Candidate_02_80Hz.wav"
+    },
+    {
+      "index": 3,
+      "generated_voice_id": "FOmAgLqASBgaprW23i6A",
+      "f0_hz": 80.4,
+      "wav_file": "C:\\Users\\educa\\Desktop\\Audicion_Voces_Proyecto_Icaro\\Narrator_EN\\Narrator_EN_Candidate_03_80Hz.wav"
+    }
+  ],
+  "ines": [
+    {
+      "index": 1,
+      "generated_voice_id": "6GwjaUJZgCpn1RbuHWDc",
+      "f0_hz": 164.9,
+      "wav_file": "C:\\Users\\educa\\Desktop\\Audicion_Voces_Proyecto_Icaro\\Ines_EN\\Ines_EN_Candidate_01_165Hz.wav"
+    },
+    {
+      "index": 2,
+      "generated_voice_id": "GduWHQQnqNvrS6VDgIGh",
+      "f0_hz": 150.9,
+      "wav_file": "C:\\Users\\educa\\Desktop\\Audicion_Voces_Proyecto_Icaro\\Ines_EN\\Ines_EN_Candidate_02_151Hz.wav"
+    },
+    {
+      "index": 3,
+      "generated_voice_id": "zKdGUzNFo1mV2XgZz6vs",
+      "f0_hz": 164.9,
+      "wav_file": "C:\\Users\\educa\\Desktop\\Audicion_Voces_Proyecto_Icaro\\Ines_EN\\Ines_EN_Candidate_03_165Hz.wav"
+    }
+  ],
+  "alt": [
+    {
+      "index": 1,
+      "generated_voice_id": "6yWpzieMQWXUPoVjqzKP",
+      "f0_hz": 149.5,
+      "wav_file": "C:\\Users\\educa\\Desktop\\Audicion_Voces_Proyecto_Icaro\\Alt_EN\\Alt_EN_Candidate_01_150Hz.wav"
+    },
+    {
+      "index": 2,
+      "generated_voice_id": "1NvOsvqat1nigLdMWNGP",
+      "f0_hz": 142.9,
+      "wav_file": "C:\\Users\\educa\\Desktop\\Audicion_Voces_Proyecto_Icaro\\Alt_EN\\Alt_EN_Candidate_02_143Hz.wav"
+    },
+    {
+      "index": 3,
+      "generated_voice_id": "atD5rTfS6oldku9Z8Y6E",
+      "f0_hz": 149.5,
+      "wav_file": "C:\\Users\\educa\\Desktop\\Audicion_Voces_Proyecto_Icaro\\Alt_EN\\Alt_EN_Candidate_03_150Hz.wav"
+    }
+  ],
+  "vera": [
+    {
+      "index": 1,
+      "generated_voice_id": "XTYhF0Wf2ap16BwtTTqO",
+      "f0_hz": 173.9,
+      "wav_file": "C:\\Users\\educa\\Desktop\\Audicion_Voces_Proyecto_Icaro\\Vera_EN\\Vera_EN_Candidate_01_174Hz.wav"
+    },
+    {
+      "index": 2,
+      "generated_voice_id": "dkHkwuf2vZe4Fwr25MJm",
+      "f0_hz": 152.4,
+      "wav_file": "C:\\Users\\educa\\Desktop\\Audicion_Voces_Proyecto_Icaro\\Vera_EN\\Vera_EN_Candidate_02_152Hz.wav"
+    },
+    {
+      "index": 3,
+      "generated_voice_id": "lZDi58Y7Myn0S0Tmq2WN",
+      "f0_hz": 172.0,
+      "wav_file": "C:\\Users\\educa\\Desktop\\Audicion_Voces_Proyecto_Icaro\\Vera_EN\\Vera_EN_Candidate_03_172Hz.wav"
+    }
+  ]
+}

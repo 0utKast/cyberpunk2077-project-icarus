@@ -1,0 +1,46 @@
+{
+  "dante": {
+    "es": [
+      {
+        "index": 1,
+        "generated_voice_id": "4cH09DDmjqI8ija4EXxR",
+        "f0_hz": 106.7,
+        "wav_file": "C:\\Users\\educa\\Desktop\\Audicion_Voces_Proyecto_Icaro\\Dante_ES\\Dante_ES_Candidata_01_107Hz.wav"
+      },
+      {
+        "index": 2,
+        "generated_voice_id": "81qXa47SEYb3xKLioDVu",
+        "f0_hz": 109.6,
+        "wav_file": "C:\\Users\\educa\\Desktop\\Audicion_Voces_Proyecto_Icaro\\Dante_ES\\Dante_ES_Candidata_02_110Hz.wav"
+      },
+      {
+        "index": 3,
+        "generated_voice_id": "S9BsNtj8BApjJugy3JaG",
+        "f0_hz": 106.0,
+        "wav_file": "C:\\Users\\educa\\Desktop\\Audicion_Voces_Proyecto_Icaro\\Dante_ES\\Dante_ES_Candidata_03_106Hz.wav"
+      }
+    ]
+  },
+  "narrator": {
+    "es": [
+      {
+        "index": 1,
+        "generated_voice_id": "76PLiQ9VqownbUNGSDUd",
+        "f0_hz": 82.5,
+        "wav_file": "C:\\Users\\educa\\Desktop\\Audicion_Voces_Proyecto_Icaro\\Narrador_ES\\Narrador_ES_Candidata_01_82Hz.wav"
+      },
+      {
+        "index": 2,
+        "generated_voice_id": "WHgvOEhoA8givGjeGhwo",
+        "f0_hz": 83.8,
+        "wav_file": "C:\\Users\\educa\\Desktop\\Audicion_Voces_Proyecto_Icaro\\Narrador_ES\\Narrador_ES_Candidata_02_84Hz.wav"
+      },
+      {
+        "index": 3,
+        "generated_voice_id": "m0PflN6WER78GGTEh1tz",
+        "f0_hz": 80.2,
+        "wav_file": "C:\\Users\\educa\\Desktop\\Audicion_Voces_Proyecto_Icaro\\Narrador_ES\\Narrador_ES_Candidata_03_80Hz.wav"
+      }
+    ]
+  }
+}

@@ -1,0 +1,4765 @@
+{
+  "title_es": "Proyecto Ícaro — El Fantasma de 2022",
+  "title_en": "Project Icarus — The 2022 Ghost",
+  "pages": [
+    {
+      "id": "p01_cover",
+      "layout": "cover_full_bleed",
+      "hide_page_num": true,
+      "chrome": {
+        "kind": "front_cover",
+        "issue": {
+          "es": "NÚMERO #01 • NOVELA GRÁFICA",
+          "en": "ISSUE #01 • GRAPHIC NOVEL"
+        },
+        "series": {
+          "es": "ARCHIVOS DE NIGHT CITY • 2077",
+          "en": "NIGHT CITY ARCHIVES • 2077"
+        },
+        "title": {
+          "es": "PROYECTO ÍCARO",
+          "en": "PROJECT ICARUS"
+        },
+        "subtitle": {
+          "es": "EL FANTASMA DE 2022",
+          "en": "THE 2022 GHOST"
+        },
+        "tagline": {
+          "es": "Hace 55 años, alguien borró el cielo. Esta noche, la baliza volvió a despertar.",
+          "en": "55 years ago, someone erased the sky. Tonight, the old beacon woke up."
+        }
+      },
+      "panels": [
+        {
+          "frame_id": "cov_sky_flight",
+          "ts": 2923.0,
+          "crop": [
+            0.16,
+            0.06,
+            0.82,
+            0.86
+          ],
+          "prompt_b": "cyberpunk lone figure soaring midair between glowing neon skyscrapers at dusk, dramatic ink clouds",
+          "preset": "cover_heroic",
+          "balloons": [],
+          "anchor": [
+            0.5,
+            0.45
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p02_dossier",
+      "layout": "dossier_cast",
+      "page_num": 2,
+      "running_head": {
+        "es": "EXPEDIENTE CONFIDENCIAL // 2022–2077",
+        "en": "CLASSIFIED DOSSIER // 2022–2077"
+      },
+      "chrome": {
+        "kind": "dossier_header",
+        "heading": {
+          "es": "DRAMATIS PERSONAE",
+          "en": "DRAMATIS PERSONAE"
+        },
+        "subheading": {
+          "es": "Su archivo murió con el DataKrash. Su hardware acaba de encenderse.",
+          "en": "Their file died in the DataKrash. Their hardware just powered on."
+        },
+        "card_labels": [
+          {
+            "name": "DR. TOMÁS SALGADO",
+            "role": {
+              "es": "Arquitecto aeroespacial • «Fallecido» en 2022",
+              "en": "Aerospace architect • 'Deceased' 2022"
+            }
+          },
+          {
+            "name": "DANTE «RASTRO» MORALES",
+            "role": {
+              "es": "Netrunner • Cazador de frecuencias pre-Krash",
+              "en": "Netrunner • Pre-Krash frequency hunter"
+            }
+          },
+          {
+            "name": "INÉS «BRUMA» NAVARRO",
+            "role": {
+              "es": "Ex-agente NetWatch • Pacto de 2044",
+              "en": "Ex-NetWatch liaison • 2044 Blackwall treaty"
+            }
+          },
+          {
+            "name": "VERA LINDQVIST",
+            "role": {
+              "es": "Agente Especial NetWatch • Nivel Cero",
+              "en": "NetWatch Special Agent • Level-Zero Ops"
+            }
+          }
+        ]
+      },
+      "panels": [
+        {
+          "frame_id": "salgado_portrait",
+          "ts": 525.0,
+          "crop": [
+            0.32,
+            0.16,
+            0.66,
+            0.8
+          ],
+          "prompt_b": "elderly cyberpunk engineer standing behind illuminated mechanical workbench in underground bunker, intense gaze",
+          "preset": "dialogue_clean",
+          "balloons": [],
+          "anchor": [
+            0.5,
+            0.32
+          ]
+        },
+        {
+          "frame_id": "dante_portrait",
+          "ts": 250.0,
+          "crop": [
+            0.32,
+            0.16,
+            0.68,
+            0.8
+          ],
+          "prompt_b": "young cyberpunk man wearing dark sunglasses standing in rainy neon pedestrian plaza at night",
+          "preset": "dialogue_clean",
+          "balloons": [],
+          "anchor": [
+            0.5,
+            0.3
+          ]
+        },
+        {
+          "frame_id": "ines_portrait",
+          "ts": 1245.0,
+          "crop": [
+            0.47,
+            0.18,
+            0.72,
+            0.8
+          ],
+          "prompt_b": "veteran cyberpunk woman netwatch ex-agent standing in rainy neon alley courtyard, serious expression",
+          "preset": "dialogue_clean",
+          "balloons": [],
+          "anchor": [
+            0.55,
+            0.3
+          ]
+        },
+        {
+          "frame_id": "vera_portrait",
+          "ts": 2675.0,
+          "crop": [
+            0.35,
+            0.16,
+            0.65,
+            0.8
+          ],
+          "prompt_b": "blonde female cyberpunk netwatch special agent in tactical coat standing on skyscraper rooftop overlooking clouds",
+          "preset": "dialogue_clean",
+          "balloons": [],
+          "anchor": [
+            0.5,
+            0.3
+          ]
+        },
+        {
+          "frame_id": "dossier_teaser",
+          "ts": 2048.0,
+          "crop": [
+            0.16,
+            0.14,
+            0.82,
+            0.82
+          ],
+          "prompt_b": "wide cyberpunk Night City midnight skyline from extreme altitude, tiny glowing streets below",
+          "preset": "flight_vista",
+          "balloons": [
+            {
+              "type": "caption",
+              "pos": [
+                0.04,
+                0.16
+              ],
+              "max_w": 0.88,
+              "font_px": 11,
+              "text": {
+                "es": "PRÓLOGO — JUNIO DE 2022: cuando el virus R.A.B.I.D.S. quemó el 78,2 % de la Red global, nadie miró arriba.",
+                "en": "PROLOGUE — JUNE 2022: when the R.A.B.I.D.S. swarm burned 78.2% of the Global Net, nobody looked up."
+              }
+            }
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p03_preamble",
+      "layout": "chapter_opener_3",
+      "page_num": 3,
+      "running_head": {
+        "es": "PRÓLOGO — LÍNEA CIFRADA",
+        "en": "PROLOGUE — ENCRYPTED LINE"
+      },
+      "chrome": {
+        "kind": "act_opener",
+        "act": {
+          "es": "PRÓLOGO",
+          "en": "PROLOGUE"
+        },
+        "title": {
+          "es": "LA LLAMADA DEL MÁS ALLÁ",
+          "en": "CALL FROM A DEAD CENTURY"
+        },
+        "location": {
+          "es": "FRECUENCIA PRE-DATAKRASH // NIGHT CITY",
+          "en": "PRE-DATAKRASH BAND // NIGHT CITY"
+        }
+      },
+      "panels": [
+        {
+          "frame_id": "badlands_night_01",
+          "ts": 15.0,
+          "crop": [
+            0.15,
+            0.12,
+            0.82,
+            0.82
+          ],
+          "prompt_b": "lonely dark asphalt highway outside Night City at night under neon billboards, moody cyberpunk atmosphere",
+          "preset": "night_ink",
+          "balloons": [
+            {
+              "type": "caption",
+              "pos": [
+                0.04,
+                0.72
+              ],
+              "max_w": 0.8,
+              "font_px": 11,
+              "text": {
+                "es": "Un hombre dado por muerto hace 55 años acaba de marcar mi holo por una frecuencia anterior al DataKrash.",
+                "en": "A man dead on paper for 55 years just pinged my holo on a pre-DataKrash band."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "holo_road_02",
+          "ts": 40.0,
+          "crop": [
+            0.018,
+            0.185,
+            0.115,
+            0.34
+          ],
+          "prompt_b": "cyberpunk holographic video call portrait of elderly bearded man engineer with cyan digital border lines",
+          "preset": "night_ink",
+          "balloons": [
+            {
+              "type": "holo",
+              "speaker": "SALGADO",
+              "pos": [
+                0.06,
+                0.06
+              ],
+              "max_w": 0.86,
+              "font_px": 11,
+              "text": {
+                "es": "Me llamo Tomás Salgado. Para el censo morí en junio de 2022.",
+                "en": "Name's Tomás Salgado. As far as city records go, I died in June 2022."
+              },
+              "tail": [
+                0.42,
+                0.56
+              ]
+            },
+            {
+              "type": "speech",
+              "speaker": "V",
+              "pos": [
+                0.1,
+                0.73
+              ],
+              "max_w": 0.82,
+              "font_px": 11,
+              "text": {
+                "es": "¿Ochenta y un años oculto? ¿Qué despierta tras medio siglo?",
+                "en": "Eighty-one years off the grid? What wakes up after half a century?"
+              },
+              "tail": [
+                0.5,
+                0.94
+              ]
+            }
+          ]
+        },
+        {
+          "frame_id": "holo_road_03",
+          "ts": 70.0,
+          "crop": [
+            0.18,
+            0.12,
+            0.82,
+            0.82
+          ],
+          "prompt_b": "cyberpunk dark city outskirts highway under giant glowing neon arches at midnight",
+          "preset": "night_ink",
+          "balloons": [
+            {
+              "type": "holo",
+              "speaker": "SALGADO",
+              "pos": [
+                0.06,
+                0.08
+              ],
+              "max_w": 0.86,
+              "font_px": 11,
+              "text": {
+                "es": "Un implante de vuelo libre sin turbinas. Su firmware quedó tras el Muro Negro... hasta hoy.",
+                "en": "A silent free-flight implant. Its firmware stayed trapped behind the Blackwall... until tonight."
+              }
+            },
+            {
+              "type": "holo",
+              "speaker": "SALGADO",
+              "pos": [
+                0.1,
+                0.68
+              ],
+              "max_w": 0.82,
+              "font_px": 11,
+              "text": {
+                "es": "Reúnete con mi enlace, Dante Morales, en la plazoleta del Centro.",
+                "en": "Meet my netrunner, Dante Morales, at the City Center plaza."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p04_dante_plaza",
+      "layout": "dialogue_5_top_wide",
+      "page_num": 4,
+      "running_head": {
+        "es": "ACTO I // LA BALIZA FANTASMA",
+        "en": "ACT I // THE 2022 BEACON"
+      },
+      "panels": [
+        {
+          "frame_id": "plaza_establish",
+          "ts": 205.0,
+          "crop": [
+            0.16,
+            0.08,
+            0.77,
+            0.82
+          ],
+          "prompt_b": "rainy neon cyberpunk pedestrian plaza with glowing signs and glass stairs at midnight",
+          "preset": "night_ink",
+          "balloons": [
+            {
+              "type": "caption",
+              "pos": [
+                0.03,
+                0.06
+              ],
+              "max_w": 0.82,
+              "font_px": 11,
+              "text": {
+                "es": "ACTO I — ESCENA 1.1: En las peceras vigiladas de la CitiNet de 2077, casi nadie recuerda la Vieja Red abierta.",
+                "en": "ACT I — SCENE 1.1: Inside Night City's watched CitiNet fishbowls, almost nobody remembers the Open Net."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "plaza_dragon",
+          "ts": 295.0,
+          "crop": [
+            0.18,
+            0.08,
+            0.8,
+            0.83
+          ],
+          "prompt_b": "cyberpunk lone figure standing on wet city plaza beneath giant glowing cyan hologram sky",
+          "preset": "night_ink",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "DANTE",
+              "pos": [
+                0.05,
+                0.08
+              ],
+              "max_w": 0.86,
+              "font_px": 11,
+              "text": {
+                "es": "Tres días repitiendo un apretón de manos de 2021. El remitente es un ingeniero fantasma.",
+                "en": "Three days looping a 2021 handshake. Sender's a ghost from the Fourth Corp War."
+              },
+              "tail": [
+                0.46,
+                0.6
+              ]
+            }
+          ]
+        },
+        {
+          "frame_id": "plaza_dante_1",
+          "ts": 240.0,
+          "crop": [
+            0.3,
+            0.16,
+            0.68,
+            0.82
+          ],
+          "prompt_b": "young cyberpunk man leaning on stone counter in rainy plaza under neon glow",
+          "preset": "dialogue_clean",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "V",
+              "pos": [
+                0.06,
+                0.08
+              ],
+              "max_w": 0.84,
+              "font_px": 11,
+              "text": {
+                "es": "¿Para qué necesitas un mercenario si solo es un viejo ingeniero?",
+                "en": "Why hire a merc if he's just some antique engineer?"
+              },
+              "tail": [
+                0.5,
+                0.88
+              ]
+            }
+          ],
+          "anchor": [
+            0.5,
+            0.35
+          ]
+        },
+        {
+          "frame_id": "plaza_dante_2",
+          "ts": 250.0,
+          "crop": [
+            0.32,
+            0.16,
+            0.68,
+            0.82
+          ],
+          "prompt_b": "young cyberpunk man wearing dark sunglasses in moody blue city plaza glow",
+          "preset": "dialogue_clean",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "DANTE",
+              "pos": [
+                0.06,
+                0.06
+              ],
+              "max_w": 0.88,
+              "font_px": 11,
+              "text": {
+                "es": "Hablaba de un módulo gravimétrico neuronal para volar sin vehículos. Si es real al 10 %, matarán por esa señal.",
+                "en": "A neural gravimetric flight implant. Even if it's 10% real, corps will kill for that ping."
+              },
+              "tail": [
+                0.5,
+                0.42
+              ]
+            }
+          ],
+          "anchor": [
+            0.5,
+            0.32
+          ]
+        },
+        {
+          "frame_id": "plaza_dante_3",
+          "ts": 315.0,
+          "crop": [
+            0.22,
+            0.1,
+            0.78,
+            0.83
+          ],
+          "prompt_b": "cyberpunk pedestrian bridge glowing cyan holographic creatures overhead at night",
+          "preset": "night_ink",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "V",
+              "pos": [
+                0.05,
+                0.08
+              ],
+              "max_w": 0.68,
+              "font_px": 11,
+              "text": {
+                "es": "Veamos qué esconde en el sótano. Guíame, Dante.",
+                "en": "Let's see what he's hiding down there. Lead the way."
+              },
+              "tail": [
+                0.25,
+                0.85
+              ]
+            },
+            {
+              "type": "speech",
+              "speaker": "DANTE",
+              "pos": [
+                0.26,
+                0.64
+              ],
+              "max_w": 0.68,
+              "font_px": 11,
+              "text": {
+                "es": "Rumbo a Arroyo. Mantén el hierro a mano.",
+                "en": "Sending Arroyo workshop ping. Keep your iron handy."
+              },
+              "tail": [
+                0.52,
+                0.56
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p05_ride_arroyo",
+      "layout": "action_diagonal_4",
+      "page_num": 5,
+      "running_head": {
+        "es": "ACTO I // RUMBO A ARROYO",
+        "en": "ACT I // ROAD TO ARROYO"
+      },
+      "panels": [
+        {
+          "frame_id": "ride_01",
+          "ts": 442.0,
+          "crop": [
+            0.16,
+            0.14,
+            0.77,
+            0.83
+          ],
+          "prompt_b": "cyberpunk motorcycle speeding down wet neon highway under industrial pipes at night, motion blur",
+          "preset": "action_high",
+          "balloons": [
+            {
+              "type": "caption",
+              "pos": [
+                0.04,
+                0.1
+              ],
+              "max_w": 0.58,
+              "font_px": 11,
+              "text": {
+                "es": "ARROYO — DISTRITO INDUSTRIAL DE SANTO DOMINGO.",
+                "en": "ARROYO — SANTO DOMINGO INDUSTRIAL SECTOR."
+              }
+            },
+            {
+              "type": "sfx",
+              "pos": [
+                0.64,
+                0.14
+              ],
+              "max_w": 0.45,
+              "font_px": 24,
+              "rot": -8,
+              "text": {
+                "es": "BRRRMM!",
+                "en": "VROOOOM!"
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "ride_02",
+          "ts": 454.0,
+          "crop": [
+            0.24,
+            0.16,
+            0.74,
+            0.83
+          ],
+          "prompt_b": "white cyberpunk sport bike leaning sharp turn on dark wet urban street, taillight trails",
+          "preset": "action_high",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "V",
+              "pos": [
+                0.08,
+                0.1
+              ],
+              "max_w": 0.78,
+              "font_px": 11,
+              "text": {
+                "es": "En 2021 saltabas de Tokio a Londres en un parpadeo...",
+                "en": "In 2021 you jumped Tokyo to London in a blink..."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "ride_03",
+          "ts": 466.0,
+          "crop": [
+            0.26,
+            0.16,
+            0.72,
+            0.83
+          ],
+          "prompt_b": "cyberpunk motorcyclist slicing down glowing rain-slicked avenue toward factory towers",
+          "preset": "action_high",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "V",
+              "pos": [
+                0.08,
+                0.64
+              ],
+              "max_w": 0.78,
+              "font_px": 11,
+              "text": {
+                "es": "...hasta que Rache Bartmoss incendió el océano entero.",
+                "en": "...until Rache Bartmoss set the whole ocean on fire."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "ride_04",
+          "ts": 472.0,
+          "crop": [
+            0.18,
+            0.14,
+            0.77,
+            0.83
+          ],
+          "prompt_b": "white cyberpunk bike drifting past yellow industrial hazard stripes toward dark warehouse yard",
+          "preset": "action_high",
+          "balloons": [
+            {
+              "type": "sfx",
+              "pos": [
+                0.06,
+                0.14
+              ],
+              "max_w": 0.45,
+              "font_px": 25,
+              "rot": -5,
+              "text": {
+                "es": "SKRRRRRT!",
+                "en": "SKRRRRT!"
+              }
+            },
+            {
+              "type": "caption",
+              "pos": [
+                0.36,
+                0.72
+              ],
+              "max_w": 0.6,
+              "font_px": 11,
+              "text": {
+                "es": "Una trampilla oculta bajo chatarra oxidada. Ninguna antena traspasa el blindaje Faraday.",
+                "en": "A hatch buried under rusted scrap. Zero wireless antennas pierce the Faraday cage."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p06_salgado_bunker",
+      "layout": "chapter_opener_3",
+      "page_num": 6,
+      "running_head": {
+        "es": "ACTO I // EL CHASIS MUDO",
+        "en": "ACT I // THE MUTE CHASSIS"
+      },
+      "chrome": {
+        "kind": "act_opener",
+        "act": {
+          "es": "ESCENA 1.2",
+          "en": "SCENE 1.2"
+        },
+        "title": {
+          "es": "EL TALLER DE FARADAY",
+          "en": "THE FARADAY WORKSHOP"
+        },
+        "location": {
+          "es": "BÚNKER SUBTERRÁNEO // ARROYO",
+          "en": "UNDERGROUND BUNKER // ARROYO"
+        }
+      },
+      "panels": [
+        {
+          "frame_id": "ws_enter",
+          "ts": 515.0,
+          "crop": [
+            0.16,
+            0.12,
+            0.8,
+            0.83
+          ],
+          "prompt_b": "warm amber-lit underground cyberpunk workshop, elderly engineer standing behind glowing cyan prototype chest",
+          "preset": "dialogue_clean",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "SALGADO",
+              "pos": [
+                0.06,
+                0.73
+              ],
+              "max_w": 0.84,
+              "font_px": 11,
+              "text": {
+                "es": "Cerrad la puerta metálica. No temo a las bandas, sino a cualquier antena cercana.",
+                "en": "Shut the metal door. I don't fear street gangs—only any antenna passing too close."
+              },
+              "tail": [
+                0.48,
+                0.44
+              ]
+            }
+          ],
+          "anchor": [
+            0.5,
+            0.4
+          ]
+        },
+        {
+          "frame_id": "ws_chassis",
+          "ts": 540.0,
+          "crop": [
+            0.22,
+            0.14,
+            0.78,
+            0.83
+          ],
+          "prompt_b": "elderly engineer and young man in suit flanking glowing blue cybernetic chassis box inside dim amber workshop",
+          "preset": "dialogue_clean",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "V",
+              "pos": [
+                0.05,
+                0.06
+              ],
+              "max_w": 0.84,
+              "font_px": 11,
+              "text": {
+                "es": "Un implante del Sistema Nervioso. No parece stock de matasanos.",
+                "en": "Nervous System chrome. Looks nothing like ripperdoc stock."
+              },
+              "tail": [
+                0.2,
+                0.88
+              ]
+            }
+          ]
+        },
+        {
+          "frame_id": "ws_explains",
+          "ts": 565.0,
+          "crop": [
+            0.26,
+            0.16,
+            0.74,
+            0.83
+          ],
+          "prompt_b": "elderly scientist in dark vest beside netrunner in dim yellow bunker pointing toward high-tech case",
+          "preset": "dialogue_clean",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "SALGADO",
+              "pos": [
+                0.06,
+                0.08
+              ],
+              "max_w": 0.88,
+              "font_px": 11,
+              "text": {
+                "es": "Campo antigravedad silencioso directo al córtex motor. Así volábamos en mayo de 2022.",
+                "en": "Silent antigravity wired straight to the motor cortex. That's how we flew in May 2022."
+              },
+              "tail": [
+                0.42,
+                0.4
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p07_bartmoss_lore",
+      "layout": "dialogue_5_mid_wide",
+      "page_num": 7,
+      "running_head": {
+        "es": "ACTO I // JUNIO DE 2022",
+        "en": "ACT I // JUNE 2022"
+      },
+      "panels": [
+        {
+          "frame_id": "ws_reprog",
+          "ts": 570.0,
+          "crop": [
+            0.28,
+            0.16,
+            0.62,
+            0.78
+          ],
+          "prompt_b": "elderly cyberpunk engineer thoughtful expression inside warm bunker lighting",
+          "preset": "dialogue_clean",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "V",
+              "pos": [
+                0.06,
+                0.06
+              ],
+              "max_w": 0.86,
+              "font_px": 11,
+              "text": {
+                "es": "¿Por qué nadie reescribió el firmware en cinco décadas?",
+                "en": "Why has nobody rewritten the firmware in fifty years?"
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "ws_cortex",
+          "ts": 605.0,
+          "crop": [
+            0.3,
+            0.16,
+            0.68,
+            0.78
+          ],
+          "prompt_b": "elderly scientist intense expression beside technological case inside dimly lit workshop",
+          "preset": "dialogue_clean",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "SALGADO",
+              "pos": [
+                0.06,
+                0.06
+              ],
+              "max_w": 0.88,
+              "font_px": 11,
+              "text": {
+                "es": "En gravedad cero el oído interno entra en pánico en dos segundos. Perdimos diez años de matemáticas y dos colegas.",
+                "en": "Under zero-g your inner ear panics in two seconds. We lost ten years of math and two friends."
+              },
+              "tail": [
+                0.46,
+                0.36
+              ]
+            }
+          ]
+        },
+        {
+          "frame_id": "ws_orbital_wide",
+          "ts": 655.0,
+          "crop": [
+            0.22,
+            0.14,
+            0.78,
+            0.83
+          ],
+          "prompt_b": "elderly cyberpunk engineer raising right arm dramatically while explaining catastrophe in dimly lit lab",
+          "preset": "dialogue_clean",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "DANTE",
+              "pos": [
+                0.04,
+                0.08
+              ],
+              "max_w": 0.45,
+              "font_px": 11,
+              "text": {
+                "es": "¿Qué pasó de verdad con Bartmoss en junio del 22?",
+                "en": "What really happened with Bartmoss in June '22?"
+              },
+              "tail": [
+                0.66,
+                0.42
+              ]
+            },
+            {
+              "type": "speech",
+              "speaker": "SALGADO",
+              "pos": [
+                0.42,
+                0.08
+              ],
+              "max_w": 0.54,
+              "font_px": 11,
+              "text": {
+                "es": "Yo vi arder las terminales a las tres de la madrugada. Arasaka lanzó un ataque cinético orbital sobre su arcón criogénico.",
+                "en": "I watched our terminals melt at 3 AM. Arasaka dropped an orbital kinetic strike onto his freezer."
+              },
+              "tail": [
+                0.36,
+                0.42
+              ]
+            }
+          ]
+        },
+        {
+          "frame_id": "ws_rabids",
+          "ts": 685.0,
+          "crop": [
+            0.28,
+            0.16,
+            0.7,
+            0.83
+          ],
+          "prompt_b": "cyberpunk scientist gesturing while young companion listens beside glowing blueprint crate",
+          "preset": "dialogue_clean",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "SALGADO",
+              "pos": [
+                0.05,
+                0.08
+              ],
+              "max_w": 0.88,
+              "font_px": 11,
+              "text": {
+                "es": "Su pulso activó los R.A.B.I.D.S.: infectaron el 78,2 % de la Red. Ícaro quedó atrapado dentro.",
+                "en": "His flatline loosed the R.A.B.I.D.S.—78.2% of the Net burned. Icarus stayed trapped inside."
+              },
+              "tail": [
+                0.38,
+                0.42
+              ]
+            }
+          ]
+        },
+        {
+          "frame_id": "ws_lead",
+          "ts": 695.0,
+          "crop": [
+            0.36,
+            0.16,
+            0.76,
+            0.83
+          ],
+          "prompt_b": "young man standing thoughtfully in amber bunker next to metallic prototype chest",
+          "preset": "dialogue_clean",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "SALGADO",
+              "pos": [
+                0.06,
+                0.08
+              ],
+              "max_w": 0.88,
+              "font_px": 11,
+              "text": {
+                "es": "Un hangar olvidado recibió corriente en la periferia. Traed el disco óptico de 2022.",
+                "en": "An outskirts relay yard got power back. Fetch that physical 2022 optical disc."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p08_archive_sitrep",
+      "layout": "asymmetric_4_hero_left",
+      "page_num": 8,
+      "running_head": {
+        "es": "ACTO I // PERIFERIA SUR",
+        "en": "ACT I // SOUTHERN OUTSKIRTS"
+      },
+      "panels": [
+        {
+          "frame_id": "arch_scope_wait",
+          "ts": 923.0,
+          "crop": [
+            0.22,
+            0.1,
+            0.72,
+            0.84
+          ],
+          "prompt_b": "cyberpunk sniper rifle barrel aimed across dusty dark industrial yard toward young man lookout at dusk",
+          "preset": "night_ink",
+          "balloons": [
+            {
+              "type": "caption",
+              "pos": [
+                0.04,
+                0.05
+              ],
+              "max_w": 0.9,
+              "font_px": 11,
+              "text": {
+                "es": "ESCENA 1.3 — PERIFERIA SUR. Un antiguo hangar aeroespacial de contratistas.",
+                "en": "SCENE 1.3 — SOUTHERN OUTSKIRTS. An abandoned 2022 aerospace contractor bay."
+              }
+            },
+            {
+              "type": "speech",
+              "speaker": "V",
+              "pos": [
+                0.06,
+                0.76
+              ],
+              "max_w": 0.86,
+              "font_px": 11,
+              "text": {
+                "es": "Polvo industrial, cerraduras oxidadas... y carroñeros armados.",
+                "en": "Industrial dust, rusted locks... and armed scavengers."
+              },
+              "tail": [
+                0.4,
+                0.65
+              ]
+            }
+          ]
+        },
+        {
+          "frame_id": "arch_dante_1",
+          "ts": 935.0,
+          "crop": [
+            0.32,
+            0.16,
+            0.68,
+            0.8
+          ],
+          "prompt_b": "young cyberpunk man wearing dark jacket and glasses standing outside dark rusted fence at twilight",
+          "preset": "dialogue_clean",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "DANTE",
+              "pos": [
+                0.06,
+                0.06
+              ],
+              "max_w": 0.86,
+              "font_px": 11,
+              "text": {
+                "es": "Patrullas de carroñeros y drones vigilando el patio.",
+                "en": "Scavs and patrol drones locking down the yard."
+              },
+              "tail": [
+                0.5,
+                0.35
+              ]
+            }
+          ]
+        },
+        {
+          "frame_id": "arch_dante_2",
+          "ts": 951.0,
+          "crop": [
+            0.3,
+            0.16,
+            0.68,
+            0.8
+          ],
+          "prompt_b": "netrunner pointing quietly toward shadowy industrial warehouse",
+          "preset": "dialogue_clean",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "V",
+              "pos": [
+                0.06,
+                0.62
+              ],
+              "max_w": 0.86,
+              "font_px": 11,
+              "text": {
+                "es": "Mantén la cabeza baja hasta mi primer disparo.",
+                "en": "Stay low until I take the first shot."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "arch_scan",
+          "ts": 959.0,
+          "crop": [
+            0.16,
+            0.1,
+            0.82,
+            0.83
+          ],
+          "prompt_b": "tactical night green cybernetic optic scan over scavenger yard with glowing red security targets",
+          "preset": "action_high",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "DANTE",
+              "pos": [
+                0.04,
+                0.08
+              ],
+              "max_w": 0.58,
+              "font_px": 11,
+              "text": {
+                "es": "Tú marcas el ritmo. En cuanto entres, cubro tus flancos.",
+                "en": "You set the pace. Moment you breach, I've got your back."
+              }
+            },
+            {
+              "type": "sfx",
+              "pos": [
+                0.68,
+                0.14
+              ],
+              "max_w": 0.45,
+              "font_px": 21,
+              "rot": -4,
+              "text": {
+                "es": "BEEP—SCAN!",
+                "en": "PING—LOCK!"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p09_archive_assault",
+      "layout": "action_diagonal_4",
+      "page_num": 9,
+      "running_head": {
+        "es": "ACTO I // ASALTO AL HANGAR",
+        "en": "ACT I // HANGAR BREACH"
+      },
+      "panels": [
+        {
+          "frame_id": "arch_yard_01",
+          "ts": 963.0,
+          "crop": [
+            0.16,
+            0.12,
+            0.77,
+            0.83
+          ],
+          "prompt_b": "first-person cyberpunk firefight in dark floodlit warehouse courtyard under red warning lights",
+          "preset": "action_high",
+          "balloons": [
+            {
+              "type": "sfx",
+              "pos": [
+                0.62,
+                0.15
+              ],
+              "max_w": 0.45,
+              "font_px": 25,
+              "rot": -8,
+              "text": {
+                "es": "¡RATATAT!",
+                "en": "BLAM-BLAM!"
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "arch_kendachi",
+          "ts": 999.0,
+          "crop": [
+            0.18,
+            0.12,
+            0.8,
+            0.82
+          ],
+          "prompt_b": "dimly lit industrial interior labeled KENDACHI with shadowed gunman slipping past cargo crates",
+          "preset": "action_high",
+          "balloons": [
+            {
+              "type": "caption",
+              "pos": [
+                0.06,
+                0.12
+              ],
+              "max_w": 0.72,
+              "font_px": 11,
+              "text": {
+                "es": "NAVE INTERIOR KENDACHI",
+                "en": "KENDACHI BAY INTERIOR"
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "arch_drone_hit",
+          "ts": 1007.0,
+          "crop": [
+            0.18,
+            0.12,
+            0.82,
+            0.82
+          ],
+          "prompt_b": "purple sparks erupting across shadowy industrial hangar floor during cyberpunk gunfight",
+          "preset": "action_high",
+          "balloons": [
+            {
+              "type": "sfx",
+              "pos": [
+                0.45,
+                0.15
+              ],
+              "max_w": 0.45,
+              "font_px": 24,
+              "rot": 6,
+              "text": {
+                "es": "¡KRAKK!",
+                "en": "ZZZAP!"
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "arch_boom",
+          "ts": 1011.0,
+          "crop": [
+            0.18,
+            0.12,
+            0.77,
+            0.82
+          ],
+          "prompt_b": "bright orange fireball explosion lighting up dark cybernetic hangar ceiling",
+          "preset": "action_high",
+          "balloons": [
+            {
+              "type": "sfx",
+              "pos": [
+                0.55,
+                0.14
+              ],
+              "max_w": 0.45,
+              "font_px": 28,
+              "rot": -6,
+              "text": {
+                "es": "¡BOOOM!!",
+                "en": "KABOOM!!"
+              }
+            },
+            {
+              "type": "speech",
+              "speaker": "DANTE",
+              "pos": [
+                0.06,
+                0.72
+              ],
+              "max_w": 0.58,
+              "font_px": 11,
+              "text": {
+                "es": "¡Drones abatidos! ¡La puerta de la bóveda es nuestra!",
+                "en": "Drones down! Vault door is wide open!"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p10_archive_vault",
+      "layout": "grid_4_classic",
+      "page_num": 10,
+      "running_head": {
+        "es": "ACTO I // BÓVEDA DE 2022",
+        "en": "ACT I // THE 2022 VAULT"
+      },
+      "panels": [
+        {
+          "frame_id": "vault_open",
+          "ts": 1019.0,
+          "crop": [
+            0.16,
+            0.1,
+            0.82,
+            0.83
+          ],
+          "prompt_b": "open cybernetic data vault glowing intense electric cyan inside shadowy hangar",
+          "preset": "night_ink",
+          "balloons": [
+            {
+              "type": "sfx",
+              "pos": [
+                0.52,
+                0.08
+              ],
+              "max_w": 0.45,
+              "font_px": 19,
+              "rot": -4,
+              "text": {
+                "es": "CLACK-ZZZT!",
+                "en": "CLACK-WHIRR!"
+              }
+            },
+            {
+              "type": "caption",
+              "pos": [
+                0.05,
+                0.78
+              ],
+              "max_w": 0.86,
+              "font_px": 11,
+              "text": {
+                "es": "La bóveda acorazada seguía intacta bajo el polvo.",
+                "en": "Armored 2022 vault untouched beneath the dust."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "vault_dante_1",
+          "ts": 1027.0,
+          "crop": [
+            0.28,
+            0.14,
+            0.72,
+            0.82
+          ],
+          "prompt_b": "young cyberpunk man standing beside glowing cyan mainframe terminal inspecting recovered optical disc",
+          "preset": "dialogue_clean",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "DANTE",
+              "pos": [
+                0.06,
+                0.06
+              ],
+              "max_w": 0.88,
+              "font_px": 11,
+              "text": {
+                "es": "¡Bingo! Disco óptico frío de triple capa. Cero daño electromagnético.",
+                "en": "Bingo! Cold triple-layer optical disc. Zero EMP scarring."
+              },
+              "tail": [
+                0.46,
+                0.36
+              ]
+            }
+          ]
+        },
+        {
+          "frame_id": "vault_dante_2",
+          "ts": 1047.0,
+          "crop": [
+            0.28,
+            0.14,
+            0.72,
+            0.82
+          ],
+          "prompt_b": "netrunner checking telemetry logs bathed in eerie cyan terminal glow",
+          "preset": "dialogue_clean",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "DANTE",
+              "pos": [
+                0.06,
+                0.06
+              ],
+              "max_w": 0.88,
+              "font_px": 11,
+              "text": {
+                "es": "El firmware no está aquí, pero su ruta apunta a un nodo costero sellado en 2044.",
+                "en": "Firmware isn't here, just a routing log to a coastal node NetWatch bricked in 2044."
+              },
+              "tail": [
+                0.46,
+                0.36
+              ]
+            }
+          ]
+        },
+        {
+          "frame_id": "vault_dante_3",
+          "ts": 1059.0,
+          "crop": [
+            0.28,
+            0.14,
+            0.72,
+            0.82
+          ],
+          "prompt_b": "young netrunner clasping hands smiling faintly beside blue server rack",
+          "preset": "dialogue_clean",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "V",
+              "pos": [
+                0.05,
+                0.06
+              ],
+              "max_w": 0.88,
+              "font_px": 11,
+              "text": {
+                "es": "¿Eso suena a llamar a la puerta del Muro Negro?",
+                "en": "Sounds like knocking on the Blackwall's door."
+              }
+            },
+            {
+              "type": "speech",
+              "speaker": "DANTE",
+              "pos": [
+                0.06,
+                0.72
+              ],
+              "max_w": 0.88,
+              "font_px": 11,
+              "text": {
+                "es": "Salgado conoce a una persona que estaba dentro cuando lo levantaron.",
+                "en": "Salgado knows one person who helped lock it from the inside."
+              },
+              "tail": [
+                0.45,
+                0.56
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p11_dawn_wellsprings",
+      "layout": "cinema_widescreen_3",
+      "page_num": 11,
+      "running_head": {
+        "es": "ACTO II // EL PACTO DE 2044",
+        "en": "ACT II // THE 2044 PACT"
+      },
+      "panels": [
+        {
+          "frame_id": "dawn_visor_1",
+          "ts": 1126.0,
+          "crop": [
+            0.16,
+            0.14,
+            0.82,
+            0.82
+          ],
+          "prompt_b": "bright overcast morning sun breaking behind towering Night City corporate megabuildings",
+          "preset": "flight_vista",
+          "balloons": [
+            {
+              "type": "caption",
+              "pos": [
+                0.04,
+                0.12
+              ],
+              "max_w": 0.66,
+              "font_px": 11,
+              "text": {
+                "es": "AMANECER EN NIGHT CITY — 48 HORAS DESPUÉS DE LA LLAMADA.",
+                "en": "DAWN OVER NIGHT CITY — 48 HOURS AFTER THE CALL."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "dawn_palm",
+          "ts": 1132.0,
+          "crop": [
+            0.16,
+            0.1,
+            0.82,
+            0.82
+          ],
+          "prompt_b": "dark palm tree silhouettes against dramatic cyberpunk skyscrapers laced with red neon trim",
+          "preset": "night_ink",
+          "balloons": [
+            {
+              "type": "caption",
+              "pos": [
+                0.04,
+                0.7
+              ],
+              "max_w": 0.84,
+              "font_px": 11,
+              "text": {
+                "es": "Si 2022 fue el año del incendio, los cuarenta fueron la década del muro de contención.",
+                "en": "If 2022 was the year of fire, the forties were the decade of the containment wall."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "ride_wellsprings",
+          "ts": 1174.0,
+          "crop": [
+            0.16,
+            0.14,
+            0.82,
+            0.82
+          ],
+          "prompt_b": "wet red-and-grey Night City asphalt street shimmering at dawn in quiet residential district",
+          "preset": "night_ink",
+          "balloons": [
+            {
+              "type": "caption",
+              "pos": [
+                0.04,
+                0.12
+              ],
+              "max_w": 0.72,
+              "font_px": 11,
+              "text": {
+                "es": "WELLSPRINGS — UN PATIO OCULTO LEJOS DE LOS RASTREADORES DE NETWATCH.",
+                "en": "WELLSPRINGS — A QUIET COURTYARD OFF NETWATCH GRID SWEEPS."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p12_ines_intro",
+      "layout": "chapter_opener_3",
+      "page_num": 12,
+      "running_head": {
+        "es": "ACTO II // INÉS «BRUMA» NAVARRO",
+        "en": "ACT II // INÉS NAVARRO"
+      },
+      "chrome": {
+        "kind": "act_opener",
+        "act": {
+          "es": "ACTO II • ESCENA 2.1",
+          "en": "ACT II • SCENE 2.1"
+        },
+        "title": {
+          "es": "EL PACTO DE 2044",
+          "en": "THE 2044 PACT"
+        },
+        "location": {
+          "es": "PATIO INTERIOR // WELLSPRINGS",
+          "en": "BACK COURTYARD // WELLSPRINGS"
+        }
+      },
+      "panels": [
+        {
+          "frame_id": "ines_alley",
+          "ts": 1215.0,
+          "crop": [
+            0.16,
+            0.1,
+            0.82,
+            0.83
+          ],
+          "prompt_b": "rainy neon-lit cyberpunk courtyard corridor reflecting glowing shopfront glass panels",
+          "preset": "night_ink",
+          "balloons": []
+        },
+        {
+          "frame_id": "ines_standoff",
+          "ts": 1235.0,
+          "crop": [
+            0.22,
+            0.14,
+            0.78,
+            0.82
+          ],
+          "prompt_b": "three figures standing tense circle in wet neon-lit cyberpunk courtyard at dusk",
+          "preset": "dialogue_clean",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "INES",
+              "pos": [
+                0.05,
+                0.06
+              ],
+              "max_w": 0.88,
+              "font_px": 11,
+              "text": {
+                "es": "Cinco años sin llamarme, Tomás, y apareces con un cromo andante.",
+                "en": "Five years silent, Tomás, and you show up with a chromed merc."
+              },
+              "tail": [
+                0.66,
+                0.42
+              ]
+            }
+          ]
+        },
+        {
+          "frame_id": "ines_salgado",
+          "ts": 1245.0,
+          "crop": [
+            0.22,
+            0.14,
+            0.78,
+            0.82
+          ],
+          "prompt_b": "veteran female agent facing old engineer and netrunner in dim rain-soaked courtyard",
+          "preset": "dialogue_clean",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "SALGADO",
+              "pos": [
+                0.05,
+                0.06
+              ],
+              "max_w": 0.88,
+              "font_px": 11,
+              "text": {
+                "es": "Tenemos el disco óptico hacia el nodo de 2044. Tú sabes dónde dejasteis la válvula.",
+                "en": "We hold the disc to the '44 border node. You know where you left the relief valve."
+              },
+              "tail": [
+                0.46,
+                0.42
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p13_blackwall_truth",
+      "layout": "dialogue_5_bot_wide",
+      "page_num": 13,
+      "running_head": {
+        "es": "ACTO II // LA BOLSA SOBRE LA VENTANA",
+        "en": "ACT II // THE GARBAGE BAG"
+      },
+      "panels": [
+        {
+          "frame_id": "ines_p1",
+          "ts": 1270.0,
+          "crop": [
+            0.38,
+            0.16,
+            0.76,
+            0.82
+          ],
+          "prompt_b": "veteran cyberpunk woman netwatch ex-officer crossing arms, cynical grimace",
+          "preset": "dialogue_clean",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "V",
+              "pos": [
+                0.05,
+                0.06
+              ],
+              "max_w": 0.86,
+              "font_px": 11,
+              "text": {
+                "es": "¿No levantasteis una muralla digital eterna?",
+                "en": "Didn't NetWatch build an eternal digital fortress?"
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "ines_p2",
+          "ts": 1295.0,
+          "crop": [
+            0.46,
+            0.16,
+            0.72,
+            0.82
+          ],
+          "prompt_b": "closeup female ex-netwatch agent explaining dark truth in rain courtyard",
+          "preset": "dialogue_clean",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "INES",
+              "pos": [
+                0.06,
+                0.06
+              ],
+              "max_w": 0.88,
+              "font_px": 11,
+              "text": {
+                "es": "Es una bolsa de basura pegada con cinta aislante sobre una ventana rota.",
+                "en": "It's an open garbage bag taped over a broken window."
+              },
+              "tail": [
+                0.48,
+                0.4
+              ]
+            }
+          ]
+        },
+        {
+          "frame_id": "ines_p3",
+          "ts": 1310.0,
+          "crop": [
+            0.26,
+            0.16,
+            0.64,
+            0.82
+          ],
+          "prompt_b": "young netrunner and old engineer listening grimly in rainy courtyard",
+          "preset": "dialogue_clean",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "INES",
+              "pos": [
+                0.05,
+                0.06
+              ],
+              "max_w": 0.9,
+              "font_px": 11,
+              "text": {
+                "es": "Pactamos con fantasmas como Alt Cunningham y las Transcendentals. Necesitan electricidad y cables intactos.",
+                "en": "We dealt with ghosts like Alt Cunningham and Transcendentals. They need power grids and cables."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "ines_p4",
+          "ts": 1340.0,
+          "crop": [
+            0.24,
+            0.16,
+            0.62,
+            0.82
+          ],
+          "prompt_b": "young netrunner speaking earnestly in wet alley",
+          "preset": "dialogue_clean",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "DANTE",
+              "pos": [
+                0.05,
+                0.08
+              ],
+              "max_w": 0.86,
+              "font_px": 11,
+              "text": {
+                "es": "No vamos a romper la ventana. Solo sacamos el archivo de vuelo.",
+                "en": "We aren't smashing the window—just pulling one flight file."
+              },
+              "tail": [
+                0.35,
+                0.44
+              ]
+            }
+          ]
+        },
+        {
+          "frame_id": "ines_p5",
+          "ts": 1355.0,
+          "crop": [
+            0.18,
+            0.12,
+            0.8,
+            0.83
+          ],
+          "prompt_b": "wide cyberpunk courtyard dialogue between three conspirators beside parked car at night",
+          "preset": "dialogue_clean",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "INES",
+              "pos": [
+                0.06,
+                0.08
+              ],
+              "max_w": 0.72,
+              "font_px": 11,
+              "text": {
+                "es": "Hay una subestación sellada de 2044 en Arroyo Sur. Si algo responde al otro lado... corto el cable aunque os fría. ¿Trato?",
+                "en": "There's a sealed 2044 quarantine substation in Arroyo South. If anything answers back, I pull the plug. Deal?"
+              },
+              "tail": [
+                0.6,
+                0.46
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p14_substation_breach",
+      "layout": "asymmetric_4_hero_right",
+      "page_num": 14,
+      "running_head": {
+        "es": "ACTO II // SUBESTACIÓN DE ARROYO SUR",
+        "en": "ACT II // ARROYO SUBSTATION"
+      },
+      "panels": [
+        {
+          "frame_id": "sub_open",
+          "ts": 1540.0,
+          "crop": [
+            0.16,
+            0.12,
+            0.8,
+            0.83
+          ],
+          "prompt_b": "abandoned cyberpunk power substation glowing white console screen with Ines and Dante inside dark brick bay",
+          "preset": "night_ink",
+          "balloons": [
+            {
+              "type": "caption",
+              "pos": [
+                0.04,
+                0.08
+              ],
+              "max_w": 0.58,
+              "font_px": 11,
+              "text": {
+                "es": "ESCENA 2.2 — PUENTE FÍSICO DE 2044.",
+                "en": "SCENE 2.2 — 2044 PHYSICAL ISOLATION BRIDGE."
+              }
+            },
+            {
+              "type": "speech",
+              "speaker": "INES",
+              "pos": [
+                0.46,
+                0.1
+              ],
+              "max_w": 0.48,
+              "font_px": 11,
+              "text": {
+                "es": "Ventana abierta. ¡Ícaro está intacto... demasiado intacto tras 55 años!",
+                "en": "Window's open. Icarus core is intact—too intact after 55 years!"
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "sub_spike_1",
+          "ts": 1550.0,
+          "crop": [
+            0.34,
+            0.14,
+            0.78,
+            0.83
+          ],
+          "prompt_b": "glowing bright terminal light illuminating netrunner hunched over emergency console",
+          "preset": "blackwall_red",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "DANTE",
+              "pos": [
+                0.06,
+                0.08
+              ],
+              "max_w": 0.88,
+              "font_px": 11,
+              "text": {
+                "es": "Descargando... ¡Mierda! ¡El ICE no nos bloquea: está escaneando el implante de V!",
+                "en": "Pulling... Shit! ICE isn't blocking—it's scanning V's chrome!"
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "sub_spike_2",
+          "ts": 1555.0,
+          "crop": [
+            0.22,
+            0.14,
+            0.78,
+            0.82
+          ],
+          "prompt_b": "digital red static glitch tearing dark substation cables as neural flatline hits",
+          "preset": "blackwall_red",
+          "balloons": [
+            {
+              "type": "sfx",
+              "pos": [
+                0.12,
+                0.14
+              ],
+              "max_w": 0.45,
+              "font_px": 20,
+              "rot": -5,
+              "text": {
+                "es": "¡ZZZZT—FLATLINE!",
+                "en": "ZZZT—FLATLINE!"
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "sub_alt_emerge",
+          "ts": 1565.0,
+          "crop": [
+            0.26,
+            0.1,
+            0.74,
+            0.84
+          ],
+          "prompt_b": "crimson digital silhouette of female AI emerging out of pitch black digital frost and neon particles",
+          "preset": "blackwall_red",
+          "balloons": [
+            {
+              "type": "caption",
+              "pos": [
+                0.06,
+                0.74
+              ],
+              "max_w": 0.88,
+              "font_px": 11,
+              "text": {
+                "es": "En el reloj físico solo pasarán cuatro segundos. Entre dos latidos, algo detuvo la sentencia de muerte.",
+                "en": "Four physical seconds on the clock. Between two heartbeats, something froze the firewall's kill switch."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p15_splash_blackwall",
+      "layout": "splash_full",
+      "page_num": 15,
+      "running_head": {
+        "es": "UMBRAL DEL MURO NEGRO // 00:04,00",
+        "en": "BLACKWALL THRESHOLD // 00:04.00"
+      },
+      "panels": [
+        {
+          "frame_id": "alt_splash",
+          "ts": 1605.0,
+          "crop": [
+            0.2,
+            0.06,
+            0.8,
+            0.86
+          ],
+          "prompt_b": "epic comic splash page glowing blood-red holographic ghost woman Alt Cunningham gesturing amidst black digital abyss",
+          "preset": "blackwall_red",
+          "balloons": [
+            {
+              "type": "caption",
+              "pos": [
+                0.05,
+                0.05
+              ],
+              "max_w": 0.64,
+              "font_px": 13,
+              "text": {
+                "es": "UMBRAL DEL MURO NEGRO — TIEMPO FÍSICO DETENIDO EN 00:04,00.",
+                "en": "BLACKWALL THRESHOLD — PHYSICAL CLOCK FROZEN AT 00:04.00."
+              }
+            },
+            {
+              "type": "blackwall",
+              "speaker": "ALT",
+              "pos": [
+                0.4,
+                0.24
+              ],
+              "max_w": 0.52,
+              "font_px": 13,
+              "text": {
+                "es": "No luches contra la corriente, mercenario. El centinela tenía doce milisegundos para calcinar tus sinapsis.",
+                "en": "Do not fight the current, mercenary. The sentinel needed twelve milliseconds to fry your synapses."
+              },
+              "tail": [
+                0.48,
+                0.44
+              ]
+            },
+            {
+              "type": "blackwall",
+              "speaker": "ALT",
+              "pos": [
+                0.06,
+                0.78
+              ],
+              "max_w": 0.58,
+              "font_px": 13,
+              "text": {
+                "es": "Retuve su pulso usando la llave que firmó Inés Navarro en 2044.",
+                "en": "I held its pulse on the courtesy key Inés Navarro signed in 2044."
+              },
+              "tail": [
+                0.46,
+                0.68
+              ]
+            }
+          ],
+          "anchor": [
+            0.5,
+            0.35
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p16_blackwall_lore",
+      "layout": "grid_4_classic",
+      "page_num": 16,
+      "running_head": {
+        "es": "ACTO II // MÁS ALLÁ DE LA MEMBRANA",
+        "en": "ACT II // BEYOND THE MEMBRANE"
+      },
+      "panels": [
+        {
+          "frame_id": "alt_1",
+          "ts": 1595.0,
+          "crop": [
+            0.28,
+            0.12,
+            0.72,
+            0.82
+          ],
+          "prompt_b": "crimson glowing hologram woman raising luminous hand in dark cyber abyss",
+          "preset": "blackwall_red",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "V",
+              "pos": [
+                0.05,
+                0.06
+              ],
+              "max_w": 0.84,
+              "font_px": 11,
+              "text": {
+                "es": "Alt Cunningham... ¿Dónde demonios estamos?",
+                "en": "Alt Cunningham... Where the hell are we?"
+              }
+            },
+            {
+              "type": "blackwall",
+              "speaker": "ALT",
+              "pos": [
+                0.06,
+                0.7
+              ],
+              "max_w": 0.88,
+              "font_px": 11,
+              "text": {
+                "es": "Fui humana hasta 2013, antes de Soulkiller. Hoy estás en la membrana viva entre dos océanos.",
+                "en": "I breathed until 2013. Today you stand on the living membrane between two oceans."
+              },
+              "tail": [
+                0.46,
+                0.56
+              ]
+            }
+          ]
+        },
+        {
+          "frame_id": "alt_2",
+          "ts": 1625.0,
+          "crop": [
+            0.28,
+            0.12,
+            0.72,
+            0.82
+          ],
+          "prompt_b": "translucent red cybernetic ghost surrounded by shimmering crimson particle mist",
+          "preset": "blackwall_red",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "V",
+              "pos": [
+                0.06,
+                0.08
+              ],
+              "max_w": 0.86,
+              "font_px": 11,
+              "text": {
+                "es": "Dicen que el otro lado es un infierno de demonios. ¿Qué vive aquí?",
+                "en": "Street says the other side's crawling with demons. What lives out here?"
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "alt_3",
+          "ts": 1640.0,
+          "crop": [
+            0.28,
+            0.12,
+            0.72,
+            0.82
+          ],
+          "prompt_b": "spectral crimson hologram staring darkly through swirling cyber static",
+          "preset": "blackwall_red",
+          "balloons": [
+            {
+              "type": "blackwall",
+              "speaker": "ALT",
+              "pos": [
+                0.05,
+                0.06
+              ],
+              "max_w": 0.88,
+              "font_px": 11,
+              "text": {
+                "es": "Enjambres R.A.B.I.D.S. y viejas IAs militares devorando mentes sin blindaje.",
+                "en": "R.A.B.I.D.S. and rogue military AIs devouring unshielded minds."
+              },
+              "tail": [
+                0.48,
+                0.36
+              ]
+            }
+          ]
+        },
+        {
+          "frame_id": "alt_4",
+          "ts": 1670.0,
+          "crop": [
+            0.28,
+            0.12,
+            0.72,
+            0.82
+          ],
+          "prompt_b": "red ghostly figure floating motionless amidst vast cosmic data darkness",
+          "preset": "blackwall_red",
+          "balloons": [
+            {
+              "type": "blackwall",
+              "speaker": "ALT",
+              "pos": [
+                0.05,
+                0.64
+              ],
+              "max_w": 0.88,
+              "font_px": 11,
+              "text": {
+                "es": "Más al fondo flotan las Transcendentals: solo os perciben como calor en los cables submarinos.",
+                "en": "Deeper drift Transcendentals—they register humanity only as waste heat in undersea trunks."
+              },
+              "tail": [
+                0.48,
+                0.48
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p17_ghost_world",
+      "layout": "dialogue_5_top_wide",
+      "page_num": 17,
+      "running_head": {
+        "es": "ACTO II // GHOST WORLD",
+        "en": "ACT II // GHOST WORLD"
+      },
+      "panels": [
+        {
+          "frame_id": "alt_gw_wide",
+          "ts": 1730.0,
+          "crop": [
+            0.18,
+            0.1,
+            0.8,
+            0.83
+          ],
+          "prompt_b": "wide crimson digital horizon inside the Blackwall with glowing red silhouette of Alt Cunningham",
+          "preset": "blackwall_red",
+          "balloons": [
+            {
+              "type": "blackwall",
+              "speaker": "ALT",
+              "pos": [
+                0.05,
+                0.08
+              ],
+              "max_w": 0.86,
+              "font_px": 11,
+              "text": {
+                "es": "En los servidores vacíos de la antigua Hong Kong levanté Ghost World: un refugio para engramas y mentes libres.",
+                "en": "Along old Hong Kong's empty automated grid I built Ghost World—sanctuary for stray digital minds."
+              },
+              "tail": [
+                0.48,
+                0.44
+              ]
+            }
+          ]
+        },
+        {
+          "frame_id": "alt_gw_why1",
+          "ts": 1755.0,
+          "crop": [
+            0.28,
+            0.12,
+            0.72,
+            0.82
+          ],
+          "prompt_b": "crimson hologram reaching out gently amidst swirling digital dust",
+          "preset": "blackwall_red",
+          "balloons": [
+            {
+              "type": "blackwall",
+              "speaker": "ALT",
+              "pos": [
+                0.05,
+                0.06
+              ],
+              "max_w": 0.88,
+              "font_px": 11,
+              "text": {
+                "es": "Hace 55 años los vuelos de Salgado cruzaron mi umbral. Guardé su software en cuarentena limpia.",
+                "en": "55 years ago Salgado's tests echoed across my threshold. I shielded this core clean."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "alt_gw_why2",
+          "ts": 1765.0,
+          "crop": [
+            0.3,
+            0.12,
+            0.7,
+            0.72
+          ],
+          "prompt_b": "red spectral ghost face glowing sharply against pure pitch-black void",
+          "preset": "blackwall_red",
+          "balloons": [
+            {
+              "type": "blackwall",
+              "speaker": "ALT",
+              "pos": [
+                0.05,
+                0.6
+              ],
+              "max_w": 0.88,
+              "font_px": 11,
+              "text": {
+                "es": "Pero escucha: el propio Muro Negro también autorizó estas alas.",
+                "en": "Hear this: the Blackwall itself authorized these wings to pass."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "alt_gw_sky",
+          "ts": 1775.0,
+          "crop": [
+            0.3,
+            0.12,
+            0.7,
+            0.82
+          ],
+          "prompt_b": "crimson ghost silhouette opening arms wide in cyber limbo",
+          "preset": "blackwall_red",
+          "balloons": [
+            {
+              "type": "blackwall",
+              "speaker": "ALT",
+              "pos": [
+                0.05,
+                0.08
+              ],
+              "max_w": 0.88,
+              "font_px": 11,
+              "text": {
+                "es": "Vuestra especie lleva medio siglo mirando solo al suelo. El cielo de Night City lleva demasiado tiempo vacío.",
+                "en": "Your species stared at pavement for half a century. Night City's sky stayed empty too long."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "alt_gw_wake",
+          "ts": 1785.0,
+          "crop": [
+            0.26,
+            0.12,
+            0.74,
+            0.82
+          ],
+          "prompt_b": "blinding crimson and white digital flash breaking apart Blackwall hologram",
+          "preset": "blackwall_red",
+          "balloons": [
+            {
+              "type": "blackwall",
+              "speaker": "ALT",
+              "pos": [
+                0.06,
+                0.64
+              ],
+              "max_w": 0.86,
+              "font_px": 11,
+              "text": {
+                "es": "Transferencia completa sin corrupción. Despierta.",
+                "en": "Zero-corruption transfer complete. Wake up."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p18_wake_return",
+      "layout": "asymmetric_4_hero_left",
+      "page_num": 18,
+      "running_head": {
+        "es": "ACTO II // CUATRO SEGUNDOS",
+        "en": "ACT II // FOUR SECONDS"
+      },
+      "panels": [
+        {
+          "frame_id": "wake_sub_1",
+          "ts": 1790.0,
+          "crop": [
+            0.18,
+            0.12,
+            0.8,
+            0.83
+          ],
+          "prompt_b": "two netrunners jolting awake inside dark power substation illuminated by white desk screen",
+          "preset": "night_ink",
+          "balloons": [
+            {
+              "type": "sfx",
+              "pos": [
+                0.12,
+                0.08
+              ],
+              "max_w": 0.45,
+              "font_px": 24,
+              "rot": -6,
+              "text": {
+                "es": "¡GASP—!!",
+                "en": "GASP—!!"
+              }
+            },
+            {
+              "type": "speech",
+              "speaker": "DANTE",
+              "pos": [
+                0.06,
+                0.66
+              ],
+              "max_w": 0.86,
+              "font_px": 11,
+              "text": {
+                "es": "¡100 % descargado! ¡V, tus constantes se congelaron cuatro segundos exactos!",
+                "en": "100% downloaded! V, your vitals flatlined for four exact seconds!"
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "wake_sub_2",
+          "ts": 1800.0,
+          "crop": [
+            0.4,
+            0.16,
+            0.8,
+            0.82
+          ],
+          "prompt_b": "Ines looking alarmed over glowing terminal inside Arroyo substation",
+          "preset": "dialogue_clean",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "INES",
+              "pos": [
+                0.05,
+                0.08
+              ],
+              "max_w": 0.88,
+              "font_px": 11,
+              "text": {
+                "es": "Era Alt Cunningham. ¡Salid antes de que NetWatch cierre el distrito!",
+                "en": "That was Alt Cunningham. Move—before NetWatch seals Arroyo!"
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "wake_term",
+          "ts": 1864.0,
+          "crop": [
+            0.2,
+            0.12,
+            0.77,
+            0.76
+          ],
+          "prompt_b": "glowing cyberpunk dataterm terminal in rainy Santo Domingo night street",
+          "preset": "night_ink",
+          "balloons": [
+            {
+              "type": "caption",
+              "pos": [
+                0.05,
+                0.12
+              ],
+              "max_w": 0.86,
+              "font_px": 11,
+              "text": {
+                "es": "ARROYO SUR — REGRESO AL BÚNKER",
+                "en": "ARROYO SOUTH — BACK TO BUNKER"
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "wake_yard",
+          "ts": 1876.0,
+          "crop": [
+            0.16,
+            0.12,
+            0.82,
+            0.83
+          ],
+          "prompt_b": "deserted industrial chainlink yard with dim security lamps hiding Salgado workshop trapdoor",
+          "preset": "night_ink",
+          "balloons": [
+            {
+              "type": "caption",
+              "pos": [
+                0.04,
+                0.72
+              ],
+              "max_w": 0.82,
+              "font_px": 11,
+              "text": {
+                "es": "Drones de NetWatch bajaban ya por los cruces exteriores.",
+                "en": "NetWatch sweeps were already closing the outer intersections."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p19_install_icarus",
+      "layout": "dialogue_5_mid_wide",
+      "page_num": 19,
+      "running_head": {
+        "es": "ACTO II // EL DESPEGUE",
+        "en": "ACT II // LIFTOFF"
+      },
+      "panels": [
+        {
+          "frame_id": "inst_1",
+          "ts": 1936.0,
+          "crop": [
+            0.36,
+            0.16,
+            0.64,
+            0.8
+          ],
+          "prompt_b": "old cyberpunk engineer thrilled over glowing blue neural schematic diagram in underground bunker",
+          "preset": "dialogue_clean",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "SALGADO",
+              "pos": [
+                0.05,
+                0.06
+              ],
+              "max_w": 0.88,
+              "font_px": 11,
+              "text": {
+                "es": "¡Cero errores de paridad! Más limpio que el día que voló en mayo de 2022.",
+                "en": "Zero parity errors! Cleaner than the last day it flew in May 2022."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "inst_2",
+          "ts": 1942.0,
+          "crop": [
+            0.22,
+            0.14,
+            0.78,
+            0.82
+          ],
+          "prompt_b": "Salgado, Dante, and Ines gathered around cyan hologram schematic box in bunker",
+          "preset": "dialogue_clean",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "SALGADO",
+              "pos": [
+                0.05,
+                0.06
+              ],
+              "max_w": 0.88,
+              "font_px": 11,
+              "text": {
+                "es": "Enlazado a tus reflejos de salto y descenso, con estabilización automática.",
+                "en": "Bound straight to your jump and crouch reflexes with midair stabilization."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "inst_wide",
+          "ts": 1954.0,
+          "crop": [
+            0.2,
+            0.12,
+            0.8,
+            0.83
+          ],
+          "prompt_b": "wide bunker gathering: Dante left, Salgado center, Ines right behind glowing blue Project Icarus crate",
+          "preset": "dialogue_clean",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "INES",
+              "pos": [
+                0.48,
+                0.06
+              ],
+              "max_w": 0.48,
+              "font_px": 11,
+              "text": {
+                "es": "¡Drones terrestres a tres manzanas! Si huimos por la calle, nos cazan antes del alba.",
+                "en": "Ground drones three blocks out! Try fleeing by street and they hunt us down."
+              },
+              "tail": [
+                0.66,
+                0.45
+              ]
+            }
+          ]
+        },
+        {
+          "frame_id": "inst_4",
+          "ts": 1966.0,
+          "crop": [
+            0.24,
+            0.14,
+            0.76,
+            0.83
+          ],
+          "prompt_b": "three conspirators staring in shock as merc turns toward exit ladder",
+          "preset": "dialogue_clean",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "V",
+              "pos": [
+                0.1,
+                0.14
+              ],
+              "max_w": 0.82,
+              "font_px": 11,
+              "text": {
+                "es": "¿Quién ha dicho nada de salir por la calle?",
+                "en": "Who said anything about taking the street?"
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "inst_5",
+          "ts": 1972.0,
+          "crop": [
+            0.36,
+            0.16,
+            0.76,
+            0.82
+          ],
+          "prompt_b": "Ines looking surprised beside glowing chassis box in dim orange bunker",
+          "preset": "dialogue_clean",
+          "balloons": [
+            {
+              "type": "sfx",
+              "pos": [
+                0.16,
+                0.25
+              ],
+              "max_w": 0.45,
+              "font_px": 18,
+              "rot": -5,
+              "text": {
+                "es": "ZUUUM—IGNICIÓN",
+                "en": "HUMMM—IGNITION!"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p20_splash_flight",
+      "layout": "splash_full",
+      "page_num": 20,
+      "running_head": {
+        "es": "FIN DEL ACTO II // VUELO LIBRE",
+        "en": "ACT II FINALE // FREE FLIGHT"
+      },
+      "panels": [
+        {
+          "frame_id": "first_flight_splash",
+          "ts": 2004.0,
+          "crop": [
+            0.16,
+            0.08,
+            0.82,
+            0.84
+          ],
+          "prompt_b": "breathtaking cyberpunk comic splash page lone mercenary hovering silently high above neon highway overpasses at midnight",
+          "preset": "flight_vista",
+          "balloons": [
+            {
+              "type": "sfx",
+              "pos": [
+                0.08,
+                0.1
+              ],
+              "max_w": 0.45,
+              "font_px": 28,
+              "rot": -6,
+              "text": {
+                "es": "WOOOOSH—",
+                "en": "WHOOOOSH—"
+              }
+            },
+            {
+              "type": "caption",
+              "pos": [
+                0.06,
+                0.77
+              ],
+              "max_w": 0.84,
+              "font_px": 13,
+              "text": {
+                "es": "55 años después de que el fuego de Bartmoss lo borrara de la historia, Ícaro volvió a despegar. Desde aquella noche, las calles dejaron de ser la frontera del mundo.",
+                "en": "Fifty-five years after Bartmoss's fire erased it from history, Icarus lifted off again. From that night on, the streets ceased to be the border of the world."
+              }
+            }
+          ],
+          "anchor": [
+            0.5,
+            0.45
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p21_midnight_cruise",
+      "layout": "cinema_widescreen_3",
+      "page_num": 21,
+      "running_head": {
+        "es": "ACTO III // CIELOS PROHIBIDOS",
+        "en": "ACT III // FORBIDDEN HEIGHTS"
+      },
+      "panels": [
+        {
+          "frame_id": "cruise_1",
+          "ts": 2012.0,
+          "crop": [
+            0.16,
+            0.1,
+            0.77,
+            0.82
+          ],
+          "prompt_b": "cyberpunk lone flier gliding over glowing urban avenues between industrial towers at night",
+          "preset": "flight_vista",
+          "balloons": [
+            {
+              "type": "holo",
+              "speaker": "SALGADO",
+              "pos": [
+                0.05,
+                0.1
+              ],
+              "max_w": 0.72,
+              "font_px": 11,
+              "text": {
+                "es": "Telemetría perfecta, pero NetWatch siembra balizas abajo. Sube a nuestra torre de 2022 en Rancho Coronado.",
+                "en": "Telemetry reads like clockwork, yet NetWatch is seeding sweeps. Climb to our 2022 Rancho Coronado tower."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "cruise_2",
+          "ts": 2036.0,
+          "crop": [
+            0.16,
+            0.1,
+            0.77,
+            0.82
+          ],
+          "prompt_b": "panoramic night aerial view soaring high above glowing blue-cyan Night City skyscrapers and dishes",
+          "preset": "flight_vista",
+          "balloons": [
+            {
+              "type": "caption",
+              "pos": [
+                0.04,
+                0.7
+              ],
+              "max_w": 0.76,
+              "font_px": 11,
+              "text": {
+                "es": "Sin ascensores ni escaleras. 84,9 metros de caída libre... salvo para quien camina sobre el aire.",
+                "en": "No stairs, no lifts. 84.9 meters up—unreachable except on the wing."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "cruise_3",
+          "ts": 2056.0,
+          "crop": [
+            0.16,
+            0.1,
+            0.77,
+            0.82
+          ],
+          "prompt_b": "swooping over illuminated Night City freeway corridors between megabuildings at midnight",
+          "preset": "flight_vista",
+          "balloons": [
+            {
+              "type": "sfx",
+              "pos": [
+                0.62,
+                0.16
+              ],
+              "max_w": 0.45,
+              "font_px": 24,
+              "rot": -7,
+              "text": {
+                "es": "FSHHHH—",
+                "en": "SWOOOSH—"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p22_telemetry_tower",
+      "layout": "chapter_opener_3",
+      "page_num": 22,
+      "running_head": {
+        "es": "ACTO III // TORRE DE TELEMETRÍA (84,9 M)",
+        "en": "ACT III // TELEMETRY TOWER (84.9 M)"
+      },
+      "chrome": {
+        "kind": "act_opener",
+        "act": {
+          "es": "ACTO III • ESCENA 3.1",
+          "en": "ACT III • SCENE 3.1"
+        },
+        "title": {
+          "es": "LA CAJA NEGRA DE 2022",
+          "en": "THE 2022 BLACK BOX"
+        },
+        "location": {
+          "es": "COTA 84,9 M // RANCHO CORONADO",
+          "en": "ALTITUDE 84.9 M // RANCHO CORONADO"
+        }
+      },
+      "panels": [
+        {
+          "frame_id": "tower_land",
+          "ts": 2064.0,
+          "crop": [
+            0.16,
+            0.1,
+            0.82,
+            0.83
+          ],
+          "prompt_b": "deserted corporate rooftop platform overlooking distant glowing city billboards with glowing cyan telemetry chest",
+          "preset": "night_ink",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "V",
+              "pos": [
+                0.06,
+                0.74
+              ],
+              "max_w": 0.8,
+              "font_px": 11,
+              "text": {
+                "es": "En la azotea, Tomás. Cero accesos desde abajo, cero huellas.",
+                "en": "On the roof, Tomás. No street access, no recent tracks."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "tower_case_1",
+          "ts": 2068.0,
+          "crop": [
+            0.18,
+            0.12,
+            0.8,
+            0.83
+          ],
+          "prompt_b": "glowing cyan aerospace weapons crate and old black box humming beside rooftop antennas",
+          "preset": "night_ink",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "V",
+              "pos": [
+                0.06,
+                0.08
+              ],
+              "max_w": 0.88,
+              "font_px": 11,
+              "text": {
+                "es": "Estuche presurizado con tu emblema de 2022: carabina negra con mira enorme.",
+                "en": "Pressurized case stamped with your '22 logo: matte-black carbine and oversized optic."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "tower_case_2",
+          "ts": 2084.0,
+          "crop": [
+            0.18,
+            0.12,
+            0.8,
+            0.83
+          ],
+          "prompt_b": "illuminated cyan cyberpunk rifle case glowing intensely on dark rooftop deck",
+          "preset": "night_ink",
+          "balloons": [
+            {
+              "type": "holo",
+              "speaker": "SALGADO",
+              "pos": [
+                0.06,
+                0.08
+              ],
+              "max_w": 0.88,
+              "font_px": 11,
+              "text": {
+                "es": "¡La Valkyrie-9 con mira Eagle-4 y supresor Aether! Equilibrada para disparar flotando.",
+                "en": "The Valkyrie-9 with Eagle-4 optic and Aether suppressor! Balanced for midair recoil."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p23_blackbox_log",
+      "layout": "dialogue_5_bot_wide",
+      "page_num": 23,
+      "running_head": {
+        "es": "ACTO III // BITÁCORA N.º 19",
+        "en": "ACT III // AUDIO LOG #19"
+      },
+      "panels": [
+        {
+          "frame_id": "log_1",
+          "ts": 2108.0,
+          "crop": [
+            0.18,
+            0.12,
+            0.78,
+            0.83
+          ],
+          "prompt_b": "closeup glowing cybernetic aerospace crate pulsing cyan light on night roof",
+          "preset": "night_ink",
+          "balloons": [
+            {
+              "type": "holo",
+              "speaker": "RADIO",
+              "pos": [
+                0.06,
+                0.08
+              ],
+              "max_w": 0.88,
+              "font_px": 11,
+              "text": {
+                "es": "[22 MAYO 2022] Bitácora 19... por encima de 80 m los armónicos no se dispersan.",
+                "en": "[MAY 22, 2022] Log 19... above 80 m harmonics stop scattering."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "log_2",
+          "ts": 2124.0,
+          "crop": [
+            0.22,
+            0.12,
+            0.78,
+            0.83
+          ],
+          "prompt_b": "dark telemetry black box emitting faint red static waveforms beside roof cables",
+          "preset": "blackwall_red",
+          "balloons": [
+            {
+              "type": "blackwall",
+              "speaker": "RADIO",
+              "pos": [
+                0.06,
+                0.08
+              ],
+              "max_w": 0.88,
+              "font_px": 11,
+              "text": {
+                "es": "Dos técnicos juran que una IA no catalogada respondió al pulso de Ícaro. Reportaremos el lunes...",
+                "en": "Two techs swear an uncatalogued AI answered the pulse. Report Monday..."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "log_3",
+          "ts": 2132.0,
+          "crop": [
+            0.2,
+            0.12,
+            0.78,
+            0.83
+          ],
+          "prompt_b": "quiet neon-lit telemetry deck after antique black box recording clicks silent",
+          "preset": "night_ink",
+          "balloons": [
+            {
+              "type": "holo",
+              "speaker": "DANTE",
+              "pos": [
+                0.05,
+                0.08
+              ],
+              "max_w": 0.88,
+              "font_px": 11,
+              "text": {
+                "es": "¿22 de mayo de 2022? Tres semanas exactas antes del DataKrash...",
+                "en": "May 22, 2022? Three weeks to the day before Bartmoss..."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "log_scope_test",
+          "ts": 2140.0,
+          "crop": [
+            0.16,
+            0.1,
+            0.82,
+            0.84
+          ],
+          "prompt_b": "peering through emerald green cyberpunk sniper telescope reticle overlooking neon billboards",
+          "preset": "scope_precision",
+          "balloons": [
+            {
+              "type": "holo",
+              "speaker": "DANTE",
+              "pos": [
+                0.06,
+                0.68
+              ],
+              "max_w": 0.88,
+              "font_px": 11,
+              "text": {
+                "es": "Doctor... esa IA no te descubrió anoche. Ya te escuchaba antes del fin del mundo.",
+                "en": "Doc... it didn't find us last night. It heard you before the world ended."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "log_ines_call",
+          "ts": 2144.0,
+          "crop": [
+            0.16,
+            0.12,
+            0.82,
+            0.82
+          ],
+          "prompt_b": "silent black suppressed carbine leveled against towering Night City horizon",
+          "preset": "night_ink",
+          "balloons": [
+            {
+              "type": "holo",
+              "speaker": "INES",
+              "pos": [
+                0.06,
+                0.1
+              ],
+              "max_w": 0.72,
+              "font_px": 11,
+              "text": {
+                "es": "¡Intercepción prioritaria en Downtown! La Agente Especial Vera Lindqvist tomó el caso en persona. Vuela al mirador de contenedores.",
+                "en": "Priority Downtown intercept! Special Agent Vera Lindqvist took the case personally. Fly to the cargo overlook roof!"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p24_downtown_run",
+      "layout": "rapid_6_grid",
+      "page_num": 24,
+      "running_head": {
+        "es": "ACTO III // TRAVESÍA DE DOWNTOWN",
+        "en": "ACT III // DOWNTOWN FLIGHT"
+      },
+      "panels": [
+        {
+          "frame_id": "dt_1",
+          "ts": 2205.0,
+          "crop": [
+            0.16,
+            0.1,
+            0.82,
+            0.82
+          ],
+          "prompt_b": "aerial glide toward distant blazing Downtown corporate spire skyline at night",
+          "preset": "flight_vista",
+          "balloons": [
+            {
+              "type": "caption",
+              "pos": [
+                0.06,
+                0.08
+              ],
+              "max_w": 0.86,
+              "font_px": 11,
+              "text": {
+                "es": "RUMBO NOROESTE: CENTRO CORPORATIVO.",
+                "en": "HEADING NORTHWEST: CORPORATE PLAZA."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "dt_2",
+          "ts": 2235.0,
+          "crop": [
+            0.16,
+            0.1,
+            0.82,
+            0.82
+          ],
+          "prompt_b": "flying fast between glowing billboards above darkened city blocks",
+          "preset": "flight_vista",
+          "balloons": []
+        },
+        {
+          "frame_id": "dt_3",
+          "ts": 2295.0,
+          "crop": [
+            0.16,
+            0.1,
+            0.82,
+            0.82
+          ],
+          "prompt_b": "soaring silhouette entering canyon of giant illuminated Downtown glass skyscrapers",
+          "preset": "flight_vista",
+          "balloons": [
+            {
+              "type": "sfx",
+              "pos": [
+                0.12,
+                0.14
+              ],
+              "max_w": 0.45,
+              "font_px": 21,
+              "rot": -7,
+              "text": {
+                "es": "ZUUUUUM!",
+                "en": "WHOOOOSH!"
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "dt_4",
+          "ts": 2315.0,
+          "crop": [
+            0.16,
+            0.1,
+            0.82,
+            0.82
+          ],
+          "prompt_b": "narrow vertiginous neon skyscraper canyon glowing pink and cyan vertically",
+          "preset": "flight_vista",
+          "balloons": []
+        },
+        {
+          "frame_id": "dt_5",
+          "ts": 2325.0,
+          "crop": [
+            0.16,
+            0.1,
+            0.82,
+            0.82
+          ],
+          "prompt_b": "gliding past blazing neon corporate logos hundreds of meters above street traffic",
+          "preset": "flight_vista",
+          "balloons": []
+        },
+        {
+          "frame_id": "dt_6",
+          "ts": 2340.0,
+          "crop": [
+            0.16,
+            0.1,
+            0.82,
+            0.82
+          ],
+          "prompt_b": "braking midair beside high elevated Downtown steel cargo rooftop at dawn twilight",
+          "preset": "flight_vista",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "V",
+              "pos": [
+                0.06,
+                0.72
+              ],
+              "max_w": 0.88,
+              "font_px": 11,
+              "text": {
+                "es": "Azotea con contenedores... a 120 metros de su posición.",
+                "en": "Cargo overlook roof... 120 meters across from target."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p25_eagle_scope",
+      "layout": "asymmetric_4_hero_right",
+      "page_num": 25,
+      "running_head": {
+        "es": "ACTO III // MIRA EAGLE-4",
+        "en": "ACT III // EAGLE-4 OPTIC"
+      },
+      "panels": [
+        {
+          "frame_id": "dt_perch",
+          "ts": 2370.0,
+          "crop": [
+            0.16,
+            0.12,
+            0.82,
+            0.83
+          ],
+          "prompt_b": "elevated corporate cargo container rooftop facing sleek glass skyscraper across canyon at grey dawn",
+          "preset": "night_ink",
+          "balloons": [
+            {
+              "type": "caption",
+              "pos": [
+                0.04,
+                0.1
+              ],
+              "max_w": 0.68,
+              "font_px": 11,
+              "text": {
+                "es": "ESCENA 3.2 — MIRADOR DE DOWNTOWN (116 M). Un haz luminoso brota desde la azotea opuesta.",
+                "en": "SCENE 3.2 — DOWNTOWN OVERLOOK (116 M). A faint sky-beam rises from the facing roof."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "scope_zoom_1",
+          "ts": 2390.0,
+          "crop": [
+            0.22,
+            0.12,
+            0.78,
+            0.82
+          ],
+          "prompt_b": "looking through bright emerald green sniper scope aimed at figure on distant concrete roof",
+          "preset": "scope_precision",
+          "balloons": [
+            {
+              "type": "sfx",
+              "pos": [
+                0.08,
+                0.1
+              ],
+              "max_w": 0.45,
+              "font_px": 17,
+              "rot": -3,
+              "text": {
+                "es": "CLK—ZOOM 8X",
+                "en": "CLICK—ZOOM 8X"
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "scope_zoom_2",
+          "ts": 2405.0,
+          "crop": [
+            0.22,
+            0.12,
+            0.78,
+            0.82
+          ],
+          "prompt_b": "green telescopic sniper sight locking onto blonde NetWatch woman standing near holographic beam projector",
+          "preset": "scope_precision",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "V",
+              "pos": [
+                0.06,
+                0.68
+              ],
+              "max_w": 0.78,
+              "font_px": 11,
+              "text": {
+                "es": "La tengo en la mira, Inés.",
+                "en": "Eyes on her, Inés."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "scope_vera_lock",
+          "ts": 2415.0,
+          "crop": [
+            0.22,
+            0.1,
+            0.78,
+            0.84
+          ],
+          "prompt_b": "closeup inside glowing cyan-green sniper reticle showing Agent Vera Lindqvist inspecting spectral beam linking skyward",
+          "preset": "scope_precision",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "V",
+              "pos": [
+                0.06,
+                0.06
+              ],
+              "max_w": 0.88,
+              "font_px": 11,
+              "text": {
+                "es": "Su proyector traza mi señal aérea directo hacia arriba... ¡hacia el Muro Negro!",
+                "en": "Her projector's tracing a telemetry beam straight up from my altitude into the Blackwall!"
+              }
+            },
+            {
+              "type": "holo",
+              "speaker": "INES",
+              "pos": [
+                0.06,
+                0.72
+              ],
+              "max_w": 0.88,
+              "font_px": 11,
+              "text": {
+                "es": "¡Van tras el segundo prototipo! ¡Vuela al Hotel Marquess en Pacifica (198 m)!",
+                "en": "They're hitting the second prototype! Fly to Marquess Hotel, Pacifica (198 m)!"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p26_fly_marquess",
+      "layout": "cinema_widescreen_3",
+      "page_num": 26,
+      "running_head": {
+        "es": "ACTO IV // HOTEL MARQUESS (198 M)",
+        "en": "ACT IV // MARQUESS HOTEL (198 M)"
+      },
+      "panels": [
+        {
+          "frame_id": "marq_approach_1",
+          "ts": 2479.0,
+          "crop": [
+            0.16,
+            0.1,
+            0.77,
+            0.82
+          ],
+          "prompt_b": "wide cyberpunk sky view flying past luminous mega-screen towers toward distant coastal Pacifica",
+          "preset": "flight_vista",
+          "balloons": [
+            {
+              "type": "caption",
+              "pos": [
+                0.04,
+                0.1
+              ],
+              "max_w": 0.68,
+              "font_px": 11,
+              "text": {
+                "es": "ACTO IV — PACIFICA COASTVIEW. Casi doscientos metros sobre el asfalto.",
+                "en": "ACT IV — PACIFICA COASTVIEW. Nearly two hundred meters above asphalt."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "marq_approach_2",
+          "ts": 2495.0,
+          "crop": [
+            0.16,
+            0.1,
+            0.77,
+            0.82
+          ],
+          "prompt_b": "silhouetted flier soaring above steel rooftops toward high coastal hotel tower under grey smog sky",
+          "preset": "flight_vista",
+          "balloons": [
+            {
+              "type": "caption",
+              "pos": [
+                0.05,
+                0.7
+              ],
+              "max_w": 0.78,
+              "font_px": 11,
+              "text": {
+                "es": "Ahí arriba las reglas cambian: ni esquinas ni callejones sin salida. Solo viento, acero y drones.",
+                "en": "Up here the rules change: no corners, no alleys. Just wind, steel, and tactical drones."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "marq_approach_3",
+          "ts": 2503.0,
+          "crop": [
+            0.16,
+            0.1,
+            0.77,
+            0.82
+          ],
+          "prompt_b": "lone flying figure hovering beside edge of towering Marquess Hotel rooftop skyline",
+          "preset": "flight_vista",
+          "balloons": [
+            {
+              "type": "sfx",
+              "pos": [
+                0.62,
+                0.16
+              ],
+              "max_w": 0.45,
+              "font_px": 22,
+              "rot": -5,
+              "text": {
+                "es": "SWISH—ALERTA!",
+                "en": "WHOOSH—ALERT!"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p27_marquess_combat",
+      "layout": "action_diagonal_4",
+      "page_num": 27,
+      "running_head": {
+        "es": "ACTO IV // CUBIERTA DE NUBES",
+        "en": "ACT IV // SKY-DECK ASSAULT"
+      },
+      "panels": [
+        {
+          "frame_id": "marq_deck",
+          "ts": 2507.0,
+          "crop": [
+            0.16,
+            0.16,
+            0.77,
+            0.83
+          ],
+          "prompt_b": "dramatic dark silhouette landing near armored Marquess sky-deck overlooking misty Pacifica towers",
+          "preset": "action_high",
+          "balloons": [
+            {
+              "type": "caption",
+              "pos": [
+                0.05,
+                0.1
+              ],
+              "max_w": 0.58,
+              "font_px": 11,
+              "text": {
+                "es": "CUBIERTA SUPERIOR DEL MARQUESS — COTA 198,1 M.",
+                "en": "MARQUESS UPPER DECK — 198.1 M ALTITUDE."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "marq_drones_1",
+          "ts": 2559.0,
+          "crop": [
+            0.22,
+            0.16,
+            0.77,
+            0.82
+          ],
+          "prompt_b": "high-altitude rooftop battle beside glowing golden Typhoon pod and NetWatch drones",
+          "preset": "action_high",
+          "balloons": [
+            {
+              "type": "sfx",
+              "pos": [
+                0.1,
+                0.14
+              ],
+              "max_w": 0.45,
+              "font_px": 23,
+              "rot": -6,
+              "text": {
+                "es": "¡PUM—ZZZT!",
+                "en": "CRACK—ZZZT!"
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "marq_drones_2",
+          "ts": 2551.0,
+          "crop": [
+            0.18,
+            0.12,
+            0.82,
+            0.82
+          ],
+          "prompt_b": "neon muzzle sparks slashing across concrete sky-deck as drones fall burning",
+          "preset": "action_high",
+          "balloons": [
+            {
+              "type": "sfx",
+              "pos": [
+                0.48,
+                0.14
+              ],
+              "max_w": 0.45,
+              "font_px": 24,
+              "rot": 7,
+              "text": {
+                "es": "¡KRAAAK!",
+                "en": "SHATTER!"
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "marq_scope_clear",
+          "ts": 2583.0,
+          "crop": [
+            0.22,
+            0.12,
+            0.78,
+            0.82
+          ],
+          "prompt_b": "emerald telescopic optic scanning smoking shattered NetWatch drone debris on high rooftop",
+          "preset": "scope_precision",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "V",
+              "pos": [
+                0.06,
+                0.68
+              ],
+              "max_w": 0.64,
+              "font_px": 11,
+              "text": {
+                "es": "Cielo despejado. Veamos qué guarda la cápsula blindada.",
+                "en": "Airspace clear. Let's crack open that armored pod."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p28_typhoon_pod",
+      "layout": "grid_4_classic",
+      "page_num": 28,
+      "running_head": {
+        "es": "ACTO IV // CAÑÓN TIFÓN-5",
+        "en": "ACT IV // TYPHOON-5 POD"
+      },
+      "panels": [
+        {
+          "frame_id": "typh_1",
+          "ts": 2563.0,
+          "crop": [
+            0.18,
+            0.12,
+            0.8,
+            0.83
+          ],
+          "prompt_b": "tall glowing amber-gold futuristic cylindrical capsule standing open on high sky-deck",
+          "preset": "night_ink",
+          "balloons": [
+            {
+              "type": "sfx",
+              "pos": [
+                0.52,
+                0.1
+              ],
+              "max_w": 0.45,
+              "font_px": 19,
+              "rot": -4,
+              "text": {
+                "es": "HISSSS—OPEN",
+                "en": "HISSSS—OPEN"
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "typh_2",
+          "ts": 2567.0,
+          "crop": [
+            0.22,
+            0.12,
+            0.78,
+            0.83
+          ],
+          "prompt_b": "illuminated holographic schematic symbols orbiting tall gold aerospace pod against stormy clouds",
+          "preset": "night_ink",
+          "balloons": [
+            {
+              "type": "holo",
+              "speaker": "SALGADO",
+              "pos": [
+                0.05,
+                0.08
+              ],
+              "max_w": 0.88,
+              "font_px": 11,
+              "text": {
+                "es": "¡El Tifón-5! Cañón EMP aéreo sincronizado con tu campo gravimétrico.",
+                "en": "The Typhoon-5! Aerial EMP arm cannon synced straight to your flight field."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "typh_3",
+          "ts": 2595.0,
+          "crop": [
+            0.16,
+            0.26,
+            0.77,
+            0.82
+          ],
+          "prompt_b": "cyberpunk arm cannon silhouette gleaming against steel sky deck and Pacifica towers",
+          "preset": "action_high",
+          "balloons": [
+            {
+              "type": "sfx",
+              "pos": [
+                0.08,
+                0.12
+              ],
+              "max_w": 0.45,
+              "font_px": 20,
+              "rot": -5,
+              "text": {
+                "es": "THWUMP—EMP!",
+                "en": "THOOM—EMP!"
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "typh_4",
+          "ts": 2611.0,
+          "crop": [
+            0.2,
+            0.12,
+            0.8,
+            0.83
+          ],
+          "prompt_b": "crimson digital terminal glowing beside sky-deck edge as footsteps echo behind",
+          "preset": "blackwall_red",
+          "balloons": [
+            {
+              "type": "holo",
+              "speaker": "SALGADO",
+              "pos": [
+                0.06,
+                0.08
+              ],
+              "max_w": 0.88,
+              "font_px": 11,
+              "text": {
+                "es": "¡Espera! Alguien acaba de subir a la cubierta detrás de ti.",
+                "en": "Wait! Someone just stepped onto the roof behind you!"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p29_vera_arrives",
+      "layout": "chapter_opener_3",
+      "page_num": 29,
+      "running_head": {
+        "es": "ACTO IV // CARA A CARA CON NETWATCH",
+        "en": "ACT IV // FACE TO FACE"
+      },
+      "chrome": {
+        "kind": "act_opener",
+        "act": {
+          "es": "ACTO IV • ESCENA 4.2",
+          "en": "ACT IV • SCENE 4.2"
+        },
+        "title": {
+          "es": "CUANDO EL MURO PESTAÑEÓ",
+          "en": "THE BLACKWALL BLINKED"
+        },
+        "location": {
+          "es": "AZOTEA HOTEL MARQUESS // PACIFICA",
+          "en": "MARQUESS ROOFTOP // PACIFICA"
+        }
+      },
+      "panels": [
+        {
+          "frame_id": "vera_wave",
+          "ts": 2630.0,
+          "crop": [
+            0.2,
+            0.12,
+            0.78,
+            0.83
+          ],
+          "prompt_b": "female NetWatch agent raising unarmed hand peacefully atop windy skyscraper rooftop",
+          "preset": "dialogue_clean",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "VERA",
+              "pos": [
+                0.05,
+                0.72
+              ],
+              "max_w": 0.86,
+              "font_px": 11,
+              "text": {
+                "es": "No dispares. He subido sola para mirar a los ojos a quien hizo pestañear al Muro Negro desde 2044.",
+                "en": "Hold fire. I came alone to face the one who made the Blackwall blink since 2044."
+              },
+              "tail": [
+                0.46,
+                0.45
+              ]
+            }
+          ]
+        },
+        {
+          "frame_id": "vera_talk_1",
+          "ts": 2660.0,
+          "crop": [
+            0.26,
+            0.14,
+            0.74,
+            0.83
+          ],
+          "prompt_b": "cool blonde special agent standing before armored pod amidst swirling Pacifica haze",
+          "preset": "dialogue_clean",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "V",
+              "pos": [
+                0.05,
+                0.08
+              ],
+              "max_w": 0.86,
+              "font_px": 11,
+              "text": {
+                "es": "Tu excompañera Inés dijo que eran parches y cinta aislante.",
+                "en": "Inés said you patched that wall with duct tape and fear."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "vera_talk_2",
+          "ts": 2675.0,
+          "crop": [
+            0.35,
+            0.16,
+            0.65,
+            0.8
+          ],
+          "prompt_b": "sharp closeup portrait of Agent Vera Lindqvist intense icy expression in rooftop wind",
+          "preset": "dialogue_clean",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "VERA",
+              "pos": [
+                0.05,
+                0.64
+              ],
+              "max_w": 0.88,
+              "font_px": 11,
+              "text": {
+                "es": "Inés jamás vio el Nivel Cero. El Muro Negro no es una pared...",
+                "en": "Inés never saw Level Zero. The Blackwall isn't a wall..."
+              }
+            }
+          ],
+          "anchor": [
+            0.5,
+            0.3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p30_warden_ai",
+      "layout": "dialogue_5_top_wide",
+      "page_num": 30,
+      "running_head": {
+        "es": "ACTO IV // EL CARCELERO",
+        "en": "ACT IV // THE WARDEN AI"
+      },
+      "panels": [
+        {
+          "frame_id": "vera_colossal",
+          "ts": 2685.0,
+          "crop": [
+            0.18,
+            0.12,
+            0.8,
+            0.83
+          ],
+          "prompt_b": "wide rooftop confrontation overlooking city skyline with female NetWatch agent standing calm",
+          "preset": "dialogue_clean",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "VERA",
+              "pos": [
+                0.05,
+                0.08
+              ],
+              "max_w": 0.86,
+              "font_px": 11,
+              "text": {
+                "es": "...es una única IA colosal repartida por toda la frontera del planeta. Normalmente fríe en 12 milisegundos; vuestra brecha duró cuatro segundos.",
+                "en": "...it is one colossal planetary AI. Normally it incinerates in 12 ms—your breach lasted four seconds."
+              },
+              "tail": [
+                0.5,
+                0.45
+              ]
+            }
+          ]
+        },
+        {
+          "frame_id": "vera_3",
+          "ts": 2700.0,
+          "crop": [
+            0.32,
+            0.15,
+            0.68,
+            0.82
+          ],
+          "prompt_b": "Agent Vera Lindqvist speaking gravely on breezy sky deck",
+          "preset": "dialogue_clean",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "VERA",
+              "pos": [
+                0.05,
+                0.08
+              ],
+              "max_w": 0.88,
+              "font_px": 11,
+              "text": {
+                "es": "Alt Cunningham sujetó la puerta... y la propia IA eligió no cerrarla.",
+                "en": "Alt held the door—and the AI itself chose not to shut."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "vera_4",
+          "ts": 2685.0,
+          "crop": [
+            0.34,
+            0.15,
+            0.68,
+            0.66
+          ],
+          "prompt_b": "NetWatch officer glancing toward overcast sky with grim warning",
+          "preset": "dialogue_clean",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "V",
+              "pos": [
+                0.05,
+                0.06
+              ],
+              "max_w": 0.84,
+              "font_px": 11,
+              "text": {
+                "es": "¿Quién manda ahí dentro?",
+                "en": "Who's in charge down there?"
+              }
+            },
+            {
+              "type": "speech",
+              "speaker": "VERA",
+              "pos": [
+                0.05,
+                0.56
+              ],
+              "max_w": 0.88,
+              "font_px": 11,
+              "text": {
+                "es": "Tememos el día en que el carcelero se canse de sus prisioneros.",
+                "en": "We fear the day the warden grows tired of the inmates."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "vera_5",
+          "ts": 2735.0,
+          "crop": [
+            0.32,
+            0.15,
+            0.68,
+            0.82
+          ],
+          "prompt_b": "serious agent standing tall against high altitude sky",
+          "preset": "dialogue_clean",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "VERA",
+              "pos": [
+                0.05,
+                0.08
+              ],
+              "max_w": 0.88,
+              "font_px": 11,
+              "text": {
+                "es": "Si guardó esas alas 55 años para dártelas, tuvo un motivo que aún no entendemos.",
+                "en": "If it kept wings clean 55 years to hand them to you, it had a reason."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "vera_6",
+          "ts": 2755.0,
+          "crop": [
+            0.3,
+            0.15,
+            0.7,
+            0.82
+          ],
+          "prompt_b": "agent nodding coldly atop Pacifica roof as V turns toward the edge",
+          "preset": "dialogue_clean",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "V",
+              "pos": [
+                0.05,
+                0.6
+              ],
+              "max_w": 0.88,
+              "font_px": 11,
+              "text": {
+                "es": "No pienso encerrarlas otros 50 años. Los demás me esperan arriba.",
+                "en": "I'm not locking them away another 50 years. Others wait up high."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p31_vera_leave",
+      "layout": "asymmetric_4_hero_left",
+      "page_num": 31,
+      "running_head": {
+        "es": "ACTO IV // RUMBO A NORTH OAK",
+        "en": "ACT IV // NORTH OAK BOUND"
+      },
+      "panels": [
+        {
+          "frame_id": "vera_last",
+          "ts": 2745.0,
+          "crop": [
+            0.3,
+            0.16,
+            0.7,
+            0.8
+          ],
+          "prompt_b": "lone NetWatch agent standing framed against dramatic sunset horizon atop Marquess roof",
+          "preset": "dialogue_clean",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "VERA",
+              "pos": [
+                0.05,
+                0.08
+              ],
+              "max_w": 0.88,
+              "font_px": 11,
+              "text": {
+                "es": "No te cazaré en el aire, V. Solo presta atención a lo que responda cuando vueles demasiado alto.",
+                "en": "I won't hunt you across the sky, V. Just watch what answers back when you fly too high."
+              },
+              "tail": [
+                0.48,
+                0.42
+              ]
+            }
+          ]
+        },
+        {
+          "frame_id": "dusk_holo",
+          "ts": 2775.0,
+          "crop": [
+            0.18,
+            0.1,
+            0.8,
+            0.82
+          ],
+          "prompt_b": "wide twilight Night City skyscraper skyline glowing golden and teal beneath dusk sky",
+          "preset": "flight_vista",
+          "balloons": [
+            {
+              "type": "holo",
+              "speaker": "SALGADO",
+              "pos": [
+                0.05,
+                0.08
+              ],
+              "max_w": 0.88,
+              "font_px": 11,
+              "text": {
+                "es": "Inés consiguió un salto en aerodino hasta North Oak. Ven arriba.",
+                "en": "Inés dropped us covert onto North Oak ridge roof. Meet us."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "dusk_jump",
+          "ts": 2787.0,
+          "crop": [
+            0.16,
+            0.1,
+            0.82,
+            0.82
+          ],
+          "prompt_b": "hovering high at golden hour sunset over sprawling neon corporate cityscape",
+          "preset": "flight_vista",
+          "balloons": [
+            {
+              "type": "sfx",
+              "pos": [
+                0.14,
+                0.18
+              ],
+              "max_w": 0.45,
+              "font_px": 22,
+              "rot": -6,
+              "text": {
+                "es": "FSHHHH—",
+                "en": "SOAAAR—"
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "dusk_glide",
+          "ts": 2811.0,
+          "crop": [
+            0.16,
+            0.1,
+            0.82,
+            0.82
+          ],
+          "prompt_b": "wide cinematic aerial view gliding between massive dark Night City towers into golden dusk",
+          "preset": "flight_vista",
+          "balloons": [
+            {
+              "type": "caption",
+              "pos": [
+                0.04,
+                0.72
+              ],
+              "max_w": 0.8,
+              "font_px": 11,
+              "text": {
+                "es": "De Pacifica hacia North Oak. Doscientos cincuenta metros de altitud a través del corazón de la ciudad.",
+                "en": "Pacifica to North Oak. Climbing 250 meters straight across Night City's skyline."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p32_dusk_megabuildings",
+      "layout": "cinema_widescreen_3",
+      "page_num": 32,
+      "running_head": {
+        "es": "TRÁVESÍA // ENTRE LAS TORRES",
+        "en": "TRANSIT // TOWER GIANTS"
+      },
+      "panels": [
+        {
+          "frame_id": "mb_03",
+          "ts": 2827.0,
+          "crop": [
+            0.16,
+            0.1,
+            0.77,
+            0.82
+          ],
+          "prompt_b": "flying close past colossal brutalist Megabuilding 03 glowing amber numbers in sunset mist",
+          "preset": "flight_vista",
+          "balloons": [
+            {
+              "type": "caption",
+              "pos": [
+                0.04,
+                0.1
+              ],
+              "max_w": 0.52,
+              "font_px": 11,
+              "text": {
+                "es": "MEGABLOQUE 03 — NIVEL DE CRUCERO.",
+                "en": "MEGABUILDING 03 — CRUISE ALTITUDE."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "mb_05",
+          "ts": 2863.0,
+          "crop": [
+            0.16,
+            0.1,
+            0.77,
+            0.82
+          ],
+          "prompt_b": "silhouetted flier banking smoothly beside Megabuilding 05 tower under warm sunset haze",
+          "preset": "flight_vista",
+          "balloons": []
+        },
+        {
+          "frame_id": "mb_horizon",
+          "ts": 2879.0,
+          "crop": [
+            0.16,
+            0.1,
+            0.77,
+            0.82
+          ],
+          "prompt_b": "sweeping elevated twilight vista over sparkling Night City skyline and distant coastal hills",
+          "preset": "flight_vista",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "V",
+              "pos": [
+                0.06,
+                0.7
+              ],
+              "max_w": 0.66,
+              "font_px": 11,
+              "text": {
+                "es": "Abajo, coches atrapados en atascos eternos. Arriba... silencio absoluto.",
+                "en": "Down there, endless gridlock. Up here... pure silence."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p33_north_oak_approach",
+      "layout": "rapid_6_grid",
+      "page_num": 33,
+      "running_head": {
+        "es": "ACTO V // HACIA NORTH OAK",
+        "en": "ACT V // APPROACHING NORTH OAK"
+      },
+      "panels": [
+        {
+          "frame_id": "no_1",
+          "ts": 2915.0,
+          "crop": [
+            0.16,
+            0.1,
+            0.82,
+            0.82
+          ],
+          "prompt_b": "soaring above glowing crimson and blue neon skyscrapers at twilight",
+          "preset": "flight_vista",
+          "balloons": []
+        },
+        {
+          "frame_id": "no_2",
+          "ts": 2927.0,
+          "crop": [
+            0.16,
+            0.1,
+            0.82,
+            0.82
+          ],
+          "prompt_b": "flying past massive vertical illuminated NiCola ad towers",
+          "preset": "flight_vista",
+          "balloons": [
+            {
+              "type": "sfx",
+              "pos": [
+                0.12,
+                0.14
+              ],
+              "max_w": 0.45,
+              "font_px": 21,
+              "rot": -5,
+              "text": {
+                "es": "WHOOOSH!",
+                "en": "WHOOOSH!"
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "no_3",
+          "ts": 2935.0,
+          "crop": [
+            0.16,
+            0.1,
+            0.82,
+            0.82
+          ],
+          "prompt_b": "floating NiCola neon blimp drifting amidst evening sky above glowing boulevards",
+          "preset": "flight_vista",
+          "balloons": []
+        },
+        {
+          "frame_id": "no_4",
+          "ts": 2947.0,
+          "crop": [
+            0.16,
+            0.1,
+            0.82,
+            0.82
+          ],
+          "prompt_b": "passing giant glowing ALL FOODS tower sign against golden sunset clouds",
+          "preset": "flight_vista",
+          "balloons": []
+        },
+        {
+          "frame_id": "no_sign",
+          "ts": 2967.0,
+          "crop": [
+            0.16,
+            0.1,
+            0.82,
+            0.82
+          ],
+          "prompt_b": "iconic giant white North Oak letters glowing on dark hills under twilight clouds",
+          "preset": "scope_precision",
+          "balloons": [
+            {
+              "type": "caption",
+              "pos": [
+                0.05,
+                0.1
+              ],
+              "max_w": 0.66,
+              "font_px": 11,
+              "text": {
+                "es": "COLINAS DE NORTH OAK.",
+                "en": "NORTH OAK HILLS."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "no_land",
+          "ts": 2987.0,
+          "crop": [
+            0.16,
+            0.1,
+            0.82,
+            0.82
+          ],
+          "prompt_b": "touching down gently on high golden sunset terrace where three figures stand waiting",
+          "preset": "flight_vista",
+          "balloons": [
+            {
+              "type": "caption",
+              "pos": [
+                0.05,
+                0.72
+              ],
+              "max_w": 0.84,
+              "font_px": 11,
+              "text": {
+                "es": "COTA 253,1 M — LOS TRES AGUARDAN.",
+                "en": "253.1 M — ALL THREE WAITING."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p34_north_oak_reunion",
+      "layout": "chapter_opener_3",
+      "page_num": 34,
+      "running_head": {
+        "es": "ACTO V // SOBRE LAS LUCES",
+        "en": "ACT V // ABOVE THE LIGHTS"
+      },
+      "chrome": {
+        "kind": "act_opener",
+        "act": {
+          "es": "ACTO V • ESCENA 5.1",
+          "en": "ACT V • SCENE 5.1"
+        },
+        "title": {
+          "es": "POR ENCIMA DE LAS LUCES",
+          "en": "ABOVE THE LIGHTS"
+        },
+        "location": {
+          "es": "AZOTEA DE NORTH OAK // 253,1 M",
+          "en": "NORTH OAK SUMMIT // 253.1 M"
+        }
+      },
+      "panels": [
+        {
+          "frame_id": "a5_sil",
+          "ts": 3005.0,
+          "crop": [
+            0.18,
+            0.12,
+            0.8,
+            0.82
+          ],
+          "prompt_b": "three silhouetted conspirators Salgado, Ines and Dante standing together against twilight city bay",
+          "preset": "dialogue_clean",
+          "balloons": [
+            {
+              "type": "caption",
+              "pos": [
+                0.04,
+                0.72
+              ],
+              "max_w": 0.88,
+              "font_px": 11,
+              "text": {
+                "es": "Al final del viaje se reunieron el viejo ingeniero de 2022, la veterana de 2044 y el joven netrunner.",
+                "en": "At journey's end stood the engineer from 2022, the veteran from 2044, and the young runner."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "a5_consolidate",
+          "ts": 3020.0,
+          "crop": [
+            0.22,
+            0.12,
+            0.78,
+            0.82
+          ],
+          "prompt_b": "Dante, Salgado and Ines backlit by glowing sky atop high summit platform",
+          "preset": "dialogue_clean",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "SALGADO",
+              "pos": [
+                0.05,
+                0.06
+              ],
+              "max_w": 0.88,
+              "font_px": 11,
+              "text": {
+                "es": "Circuito gravimétrico consolidado al 100 %, sin rastreadores de NetWatch.",
+                "en": "Gravimetric circuit consolidated at 100%—zero NetWatch trackers."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "a5_gold_triad",
+          "ts": 3045.0,
+          "crop": [
+            0.54,
+            0.16,
+            0.8,
+            0.8
+          ],
+          "prompt_b": "Ines Navarro backlit by golden hour sunset overlooking Night City skyline",
+          "preset": "dialogue_clean",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "INES",
+              "pos": [
+                0.05,
+                0.06
+              ],
+              "max_w": 0.88,
+              "font_px": 11,
+              "text": {
+                "es": "No celebréis tan rápido. Revisé los metadatos del archivo...",
+                "en": "Don't celebrate yet. I checked the file's metadata trail..."
+              }
+            }
+          ],
+          "anchor": [
+            0.5,
+            0.3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p35_orbit_secret",
+      "layout": "dialogue_5_mid_wide",
+      "page_num": 35,
+      "running_head": {
+        "es": "ACTO V // VECTOR A ÓRBITA BAJA",
+        "en": "ACT V // LOW-ORBIT VECTOR"
+      },
+      "panels": [
+        {
+          "frame_id": "a5_ines_1",
+          "ts": 3055.0,
+          "crop": [
+            0.54,
+            0.18,
+            0.79,
+            0.8
+          ],
+          "prompt_b": "Ines Navarro silhouetted by amber dusk glow looking intently",
+          "preset": "dialogue_clean",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "INES",
+              "pos": [
+                0.05,
+                0.06
+              ],
+              "max_w": 0.88,
+              "font_px": 11,
+              "text": {
+                "es": "Ningún código sobrevive 50 años entre R.A.B.I.D.S. La IA del Muro lo depuró bit a bit esperando.",
+                "en": "No code survives 50 years untouched. The Wall AI scrubbed it bit clean while waiting."
+              }
+            }
+          ],
+          "anchor": [
+            0.5,
+            0.3
+          ]
+        },
+        {
+          "frame_id": "a5_dante_1",
+          "ts": 3060.0,
+          "crop": [
+            0.24,
+            0.16,
+            0.48,
+            0.8
+          ],
+          "prompt_b": "Dante Morales backlit by warm sunset hills atop rooftop",
+          "preset": "dialogue_clean",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "DANTE",
+              "pos": [
+                0.05,
+                0.06
+              ],
+              "max_w": 0.88,
+              "font_px": 11,
+              "text": {
+                "es": "Y hallé una subrutina oculta que Salgado jamás escribió en 2022.",
+                "en": "And I found a dormant listener Salgado never coded in 2022."
+              }
+            }
+          ],
+          "anchor": [
+            0.42,
+            0.3
+          ]
+        },
+        {
+          "frame_id": "a5_wide_sunset",
+          "ts": 3075.0,
+          "crop": [
+            0.18,
+            0.12,
+            0.8,
+            0.82
+          ],
+          "prompt_b": "breathtaking panoramic golden sunset over Night City hills behind three allies on skyscraper edge",
+          "preset": "dialogue_clean",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "DANTE",
+              "pos": [
+                0.04,
+                0.08
+              ],
+              "max_w": 0.45,
+              "font_px": 11,
+              "text": {
+                "es": "Solo despierta a gran altitud... y apunta directo hacia órbita baja.",
+                "en": "It only wakes at high altitude—and points straight into low orbit."
+              },
+              "tail": [
+                0.3,
+                0.45
+              ]
+            },
+            {
+              "type": "speech",
+              "speaker": "SALGADO",
+              "pos": [
+                0.52,
+                0.08
+              ],
+              "max_w": 0.44,
+              "font_px": 11,
+              "text": {
+                "es": "¿Órbita baja? ¿Qué diablos busca ahí fuera?",
+                "en": "Low orbit? What is an Old Net AI listening for up there?"
+              },
+              "tail": [
+                0.5,
+                0.45
+              ]
+            }
+          ]
+        },
+        {
+          "frame_id": "a5_legacy_1",
+          "ts": 3090.0,
+          "crop": [
+            0.22,
+            0.12,
+            0.78,
+            0.82
+          ],
+          "prompt_b": "three allies backlit by orange dusk horizon beside vast sky",
+          "preset": "dialogue_clean",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "V",
+              "pos": [
+                0.05,
+                0.08
+              ],
+              "max_w": 0.88,
+              "font_px": 11,
+              "text": {
+                "es": "Quizá nadie tenga todas las respuestas hoy. Estas alas ya no pertenecen a ninguna megacorpo ni sótano.",
+                "en": "Maybe nobody holds every answer tonight. These wings belong to no corp or basement anymore."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "a5_legacy_2",
+          "ts": 3100.0,
+          "crop": [
+            0.22,
+            0.12,
+            0.78,
+            0.82
+          ],
+          "prompt_b": "three companions standing watch as V steps toward panoramic edge",
+          "preset": "dialogue_clean",
+          "balloons": [
+            {
+              "type": "speech",
+              "speaker": "V",
+              "pos": [
+                0.06,
+                0.62
+              ],
+              "max_w": 0.86,
+              "font_px": 11,
+              "text": {
+                "es": "Gracias a los tres... nos vemos arriba.",
+                "en": "Thanks to all three of you... see you up there."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p36_final_leap",
+      "layout": "action_diagonal_4",
+      "page_num": 36,
+      "running_head": {
+        "es": "ACTO V // SALTO AL VACÍO",
+        "en": "ACT V // INTO THE SKY"
+      },
+      "panels": [
+        {
+          "frame_id": "epi_1",
+          "ts": 3115.0,
+          "crop": [
+            0.16,
+            0.1,
+            0.82,
+            0.82
+          ],
+          "prompt_b": "high overlooking vista leaping off sunlit coastal ridge high above Night City metropolis",
+          "preset": "flight_vista",
+          "balloons": [
+            {
+              "type": "sfx",
+              "pos": [
+                0.62,
+                0.16
+              ],
+              "max_w": 0.45,
+              "font_px": 24,
+              "rot": -7,
+              "text": {
+                "es": "¡SALTO LIBRE!",
+                "en": "FREEFALL!"
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "epi_2",
+          "ts": 3125.0,
+          "crop": [
+            0.16,
+            0.1,
+            0.82,
+            0.82
+          ],
+          "prompt_b": "hovering silently far above gleaming Night City bay towers bathed in crisp sunset light",
+          "preset": "flight_vista",
+          "balloons": [
+            {
+              "type": "caption",
+              "pos": [
+                0.06,
+                0.68
+              ],
+              "max_w": 0.86,
+              "font_px": 11,
+              "text": {
+                "es": "El Muro Negro no es piedra. Es un gigante despierto desde 2044...",
+                "en": "The Blackwall isn't stone. It's a giant awake since 2044..."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "epi_3",
+          "ts": 3120.0,
+          "crop": [
+            0.16,
+            0.12,
+            0.77,
+            0.82
+          ],
+          "prompt_b": "soaring gracefully above illuminated skyscrapers and waterfront highway loops",
+          "preset": "flight_vista",
+          "balloons": [
+            {
+              "type": "caption",
+              "pos": [
+                0.06,
+                0.1
+              ],
+              "max_w": 0.86,
+              "font_px": 11,
+              "text": {
+                "es": "...y por alguna razón, nos devolvió las alas que perdimos en 2022.",
+                "en": "...and for reasons unknown, handed back the wings lost in 2022."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "epi_4",
+          "ts": 3155.0,
+          "crop": [
+            0.16,
+            0.25,
+            0.77,
+            0.82
+          ],
+          "prompt_b": "cinematic aerial glide across darkening sky above glittering Night City islands",
+          "preset": "flight_vista",
+          "balloons": [
+            {
+              "type": "blackwall",
+              "speaker": "ALT",
+              "pos": [
+                0.06,
+                0.66
+              ],
+              "max_w": 0.84,
+              "font_px": 11,
+              "text": {
+                "es": "Vector de altitud confirmado. Mira más allá de las nubes, V... la frontera sigue abierta hacia arriba.",
+                "en": "Altitude vector confirmed. Look past the clouds, V... the frontier remains open upward."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p37_epilogue_splash",
+      "layout": "splash_full",
+      "page_num": 37,
+      "running_head": {
+        "es": "EPÍLOGO // MÁS ALLÁ DE LOS NEONES",
+        "en": "EPILOGUE // BEYOND THE NEON"
+      },
+      "panels": [
+        {
+          "frame_id": "epi_final_splash",
+          "ts": 3165.0,
+          "crop": [
+            0.16,
+            0.08,
+            0.82,
+            0.84
+          ],
+          "prompt_b": "dramatic comic finale boots hovering weightlessly hundreds of meters above glowing Night City streets under twilight clouds",
+          "preset": "flight_vista",
+          "balloons": [
+            {
+              "type": "caption",
+              "pos": [
+                0.06,
+                0.08
+              ],
+              "max_w": 0.58,
+              "font_px": 13,
+              "text": {
+                "es": "EPÍLOGO — MÁS ALLÁ DE LOS NEONES.",
+                "en": "EPILOGUE — BEYOND THE NEON LIGHTS."
+              }
+            },
+            {
+              "type": "caption",
+              "pos": [
+                0.06,
+                0.78
+              ],
+              "max_w": 0.88,
+              "font_px": 13,
+              "text": {
+                "es": "Si la inteligencia que guarda la frontera decidió entregarle a un mercenario el secreto para caminar por el aire... solo queda una pregunta flotando sobre Night City: ¿qué está esperando que veamos desde ahí arriba?",
+                "en": "If the intelligence guarding the border chose to hand a mercenary the secret to walk on air... one question remains drifting over Night City's towers: what is it waiting for us to see from up there?"
+              }
+            }
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p38_back_cover",
+      "layout": "back_cover",
+      "hide_page_num": true,
+      "chrome": {
+        "kind": "back_cover",
+        "title": {
+          "es": "EL CIELO DE NIGHT CITY ES TUYO",
+          "en": "THE SKY OF NIGHT CITY IS YOURS"
+        },
+        "blurb": {
+          "es": "En el año 2077, un ingeniero al que todos daban por muerto desde 2022 despierta una antigua baliza gravimétrica.\n\nDe las alcantarillas Faraday de Arroyo hasta los cuatro segundos imposibles frente a Alt Cunningham en el Muro Negro, Proyecto Ícaro narra el regreso de las alas silenciosas que ardieron con el DataKrash.",
+          "en": "In 2077, an engineer listed dead since 2022 awakens a forgotten gravimetric beacon.\n\nFrom Arroyo's buried Faraday workshop to four impossible seconds facing Alt Cunningham at the Blackwall threshold, Project Icarus chronicles the return of the silent wings lost to the DataKrash."
+        },
+        "credits": {
+          "es": "BASADO EN EL MOD «PROYECTO ÍCARO» PARA CYBERPUNK 2077 (BASE GAME 2.x)\nArte cómic Nivel B: SDXL 1.0 + ControlNet Canny + Graphic Novel LoRA (local RTX 5070 Ti)\nMaquetación bilingüe ES/EN y vectorización: Comic Engine • Open Modding Policy",
+          "en": "BASED ON THE 'PROJECT ICARUS' MOD FOR CYBERPUNK 2077 (BASE GAME 2.x)\nLevel B comic ink art: SDXL 1.0 + ControlNet Canny + Graphic Novel LoRA (local RTX 5070 Ti)\nBilingual ES/EN lettering & layout: Comic Engine • Open Modding Policy"
+        }
+      },
+      "panels": [
+        {
+          "frame_id": "back_horizon",
+          "ts": 3175.0,
+          "crop": [
+            0.16,
+            0.08,
+            0.82,
+            0.84
+          ],
+          "prompt_b": "dark moody atmospheric twilight vista drifting high above clouds and distant neon Night City coastline",
+          "preset": "night_ink",
+          "balloons": []
+        }
+      ]
+    }
+  ]
+}

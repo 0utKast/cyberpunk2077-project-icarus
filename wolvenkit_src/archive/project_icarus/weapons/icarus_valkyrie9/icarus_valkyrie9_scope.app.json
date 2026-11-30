@@ -1,0 +1,2916 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.1.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-11-27T21:56:05.2015595Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "project_icarus\\weapons\\icarus_valkyrie9\\icarus_valkyrie9_scope.app"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "appearanceAppearanceResource",
+      "alternateAppearanceMapping": [],
+      "alternateAppearanceSettingName": {
+        "$type": "CName",
+        "$storage": "string",
+        "$value": "None"
+      },
+      "alternateAppearanceSuffixes": [],
+      "appearances": [
+        {
+          "HandleId": "0",
+          "Data": {
+            "$type": "appearanceAppearanceDefinition",
+            "censorFlags": 0,
+            "compiledData": {
+              "BufferId": "0",
+              "Flags": 0,
+              "Type": "WolvenKit.RED4.Archive.Buffer.RedPackage, WolvenKit.RED4, Version=9.1.1.0, Culture=neutral, PublicKeyToken=null",
+              "Data": {
+                "Version": 4,
+                "Sections": 7,
+                "CruidIndex": -1,
+                "CruidDict": {
+                  "0": "1934184526032965632",
+                  "1": "1934183642611879940",
+                  "2": "2069457261377236992",
+                  "3": "2069457325952741376",
+                  "4": "2170846059864743936",
+                  "5": "2170846100683710464",
+                  "6": "2170879476337700864",
+                  "7": "2170879604800843776",
+                  "8": "3885671972415819776",
+                  "9": "2314214551098912772"
+                },
+                "Chunks": [
+                  {
+                    "$type": "entAnimatedComponent",
+                    "animations": {
+                      "$type": "animAnimSetup",
+                      "cinematics": [],
+                      "gameplay": [],
+                      "hash": "1099511628211"
+                    },
+                    "animParameters": [
+                      {
+                        "$type": "entAnimTrackParameter",
+                        "animTrackName": {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "visibleWhenAiming"
+                        },
+                        "defaultValue": 0,
+                        "parameterName": {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "visibleWhenAiming"
+                        }
+                      },
+                      {
+                        "$type": "entAnimTrackParameter",
+                        "animTrackName": {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "invisibleWhenAiming"
+                        },
+                        "defaultValue": 1,
+                        "parameterName": {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "invisibleWhenAiming"
+                        }
+                      }
+                    ],
+                    "animTags": {
+                      "$type": "redTagList",
+                      "tags": []
+                    },
+                    "audioAltName": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "None"
+                    },
+                    "calculateAccelerationWs": 0,
+                    "clientForcedLod": -1,
+                    "clientForcedVisibility": 0,
+                    "controlBinding": {
+                      "HandleId": "1",
+                      "Data": {
+                        "$type": "entAnimationControlBinding",
+                        "bindName": {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "Barrel"
+                        },
+                        "enabled": 1,
+                        "enableMask": {
+                          "$type": "entTagMask",
+                          "excludedTags": {
+                            "$type": "redTagList",
+                            "tags": [
+                              {
+                                "$type": "CName",
+                                "$storage": "string",
+                                "$value": "NoBinding"
+                              }
+                            ]
+                          },
+                          "hardTags": {
+                            "$type": "redTagList",
+                            "tags": []
+                          },
+                          "softTags": {
+                            "$type": "redTagList",
+                            "tags": []
+                          }
+                        }
+                      }
+                    },
+                    "facialSetup": {
+                      "DepotPath": {
+                        "$type": "ResourcePath",
+                        "$storage": "uint64",
+                        "$value": "0"
+                      },
+                      "Flags": "Soft"
+                    },
+                    "graph": {
+                      "DepotPath": {
+                        "$type": "ResourcePath",
+                        "$storage": "string",
+                        "$value": "base\\gameplay\\anim_graphs\\weapon.animgraph"
+                      },
+                      "Flags": "Obligatory"
+                    },
+                    "id": "1934184526032965632",
+                    "isReplicable": 0,
+                    "localTransform": {
+                      "$type": "WorldTransform",
+                      "Orientation": {
+                        "$type": "Quaternion",
+                        "i": 0,
+                        "j": 0,
+                        "k": 0,
+                        "r": 1
+                      },
+                      "Position": {
+                        "$type": "WorldPosition",
+                        "x": {
+                          "$type": "FixedPoint",
+                          "Bits": 0
+                        },
+                        "y": {
+                          "$type": "FixedPoint",
+                          "Bits": 0
+                        },
+                        "z": {
+                          "$type": "FixedPoint",
+                          "Bits": 0
+                        }
+                      }
+                    },
+                    "name": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "Scope"
+                    },
+                    "parentTransform": {
+                      "HandleId": "2",
+                      "Data": {
+                        "$type": "entHardTransformBinding",
+                        "bindName": {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "Barrel"
+                        },
+                        "enabled": 1,
+                        "enableMask": {
+                          "$type": "entTagMask",
+                          "excludedTags": {
+                            "$type": "redTagList",
+                            "tags": [
+                              {
+                                "$type": "CName",
+                                "$storage": "string",
+                                "$value": "NoBinding"
+                              }
+                            ]
+                          },
+                          "hardTags": {
+                            "$type": "redTagList",
+                            "tags": []
+                          },
+                          "softTags": {
+                            "$type": "redTagList",
+                            "tags": []
+                          }
+                        },
+                        "slotName": {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "None"
+                        }
+                      }
+                    },
+                    "rig": {
+                      "DepotPath": {
+                        "$type": "ResourcePath",
+                        "$storage": "string",
+                        "$value": "base\\weapons\\firearms\\attachments\\scope\\w_att__scope_sniper_01\\rig\\w_att__scope_sniper_01.rig"
+                      },
+                      "Flags": "Obligatory"
+                    },
+                    "serverForcedLod": -1,
+                    "serverForcedVisibility": 0,
+                    "useLongRangeVisibility": 0
+                  },
+                  {
+                    "$type": "entSkinnedMeshComponent",
+                    "acceptDismemberment": 1,
+                    "autoHideDistance": 100,
+                    "castLocalShadows": "Always",
+                    "castShadows": "Always",
+                    "chunkMask": "9223372036854775807",
+                    "forcedLodDistance": "Default",
+                    "forceLODLevel": -1,
+                    "id": "1934183642611879940",
+                    "isEnabled": 1,
+                    "isReplicable": 0,
+                    "localTransform": {
+                      "$type": "WorldTransform",
+                      "Orientation": {
+                        "$type": "Quaternion",
+                        "i": 0,
+                        "j": 0,
+                        "k": 0,
+                        "r": 1
+                      },
+                      "Position": {
+                        "$type": "WorldPosition",
+                        "x": {
+                          "$type": "FixedPoint",
+                          "Bits": 0
+                        },
+                        "y": {
+                          "$type": "FixedPoint",
+                          "Bits": 0
+                        },
+                        "z": {
+                          "$type": "FixedPoint",
+                          "Bits": 0
+                        }
+                      }
+                    },
+                    "LODMode": "AlwaysVisible",
+                    "mesh": {
+                      "DepotPath": {
+                        "$type": "ResourcePath",
+                        "$storage": "string",
+                        "$value": "base\\weapons\\firearms\\attachments\\scope\\w_att__scope_sniper_01\\entities\\meshes\\w_att__scope_sniper_01_01.mesh"
+                      },
+                      "Flags": "Default"
+                    },
+                    "meshAppearance": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "default"
+                    },
+                    "name": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "w_att__scope_sniper_01_010173"
+                    },
+                    "navigationImpact": {
+                      "$type": "NavGenNavigationSetting",
+                      "navmeshImpact": "Ignored"
+                    },
+                    "order": 0,
+                    "overrideMeshNavigationImpact": 1,
+                    "parentTransform": {
+                      "HandleId": "3",
+                      "Data": {
+                        "$type": "entHardTransformBinding",
+                        "bindName": {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "Scope"
+                        },
+                        "enabled": 1,
+                        "enableMask": {
+                          "$type": "entTagMask",
+                          "excludedTags": {
+                            "$type": "redTagList",
+                            "tags": [
+                              {
+                                "$type": "CName",
+                                "$storage": "string",
+                                "$value": "NoBinding"
+                              }
+                            ]
+                          },
+                          "hardTags": {
+                            "$type": "redTagList",
+                            "tags": []
+                          },
+                          "softTags": {
+                            "$type": "redTagList",
+                            "tags": []
+                          }
+                        },
+                        "slotName": {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "None"
+                        }
+                      }
+                    },
+                    "renderingPlaneAnimationParam": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "None"
+                    },
+                    "renderSceneLayerMask": "Default",
+                    "skinning": {
+                      "HandleId": "4",
+                      "Data": {
+                        "$type": "entSkinningBinding",
+                        "bindName": {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "Scope"
+                        },
+                        "enabled": 1,
+                        "enableMask": {
+                          "$type": "entTagMask",
+                          "excludedTags": {
+                            "$type": "redTagList",
+                            "tags": [
+                              {
+                                "$type": "CName",
+                                "$storage": "string",
+                                "$value": "NoBinding"
+                              }
+                            ]
+                          },
+                          "hardTags": {
+                            "$type": "redTagList",
+                            "tags": []
+                          },
+                          "softTags": {
+                            "$type": "redTagList",
+                            "tags": []
+                          }
+                        }
+                      }
+                    },
+                    "useProxyMeshAsShadowMesh": 0,
+                    "useSkinningLOD": 0,
+                    "version": 1,
+                    "visibilityAnimationParam": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "None"
+                    }
+                  },
+                  {
+                    "$type": "entSkinnedMeshComponent",
+                    "acceptDismemberment": 1,
+                    "autoHideDistance": 100,
+                    "castLocalShadows": "Always",
+                    "castShadows": "Always",
+                    "chunkMask": "9223372036854775807",
+                    "forcedLodDistance": "Default",
+                    "forceLODLevel": -1,
+                    "id": "2069457261377236992",
+                    "isEnabled": 1,
+                    "isReplicable": 0,
+                    "localTransform": {
+                      "$type": "WorldTransform",
+                      "Orientation": {
+                        "$type": "Quaternion",
+                        "i": 0,
+                        "j": 0,
+                        "k": 0,
+                        "r": 1
+                      },
+                      "Position": {
+                        "$type": "WorldPosition",
+                        "x": {
+                          "$type": "FixedPoint",
+                          "Bits": 0
+                        },
+                        "y": {
+                          "$type": "FixedPoint",
+                          "Bits": 0
+                        },
+                        "z": {
+                          "$type": "FixedPoint",
+                          "Bits": 0
+                        }
+                      }
+                    },
+                    "LODMode": "AlwaysVisible",
+                    "mesh": {
+                      "DepotPath": {
+                        "$type": "ResourcePath",
+                        "$storage": "string",
+                        "$value": "base\\weapons\\firearms\\attachments\\scope\\w_att__scope_sniper_01\\entities\\meshes\\w_att__scope_sniper_01_01_cap.mesh"
+                      },
+                      "Flags": "Default"
+                    },
+                    "meshAppearance": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "default"
+                    },
+                    "name": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "w_att__scope_sniper_01_5183"
+                    },
+                    "navigationImpact": {
+                      "$type": "NavGenNavigationSetting",
+                      "navmeshImpact": "Ignored"
+                    },
+                    "order": 0,
+                    "overrideMeshNavigationImpact": 1,
+                    "parentTransform": {
+                      "HandleId": "5",
+                      "Data": {
+                        "$type": "entHardTransformBinding",
+                        "bindName": {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "Scope"
+                        },
+                        "enabled": 1,
+                        "enableMask": {
+                          "$type": "entTagMask",
+                          "excludedTags": {
+                            "$type": "redTagList",
+                            "tags": [
+                              {
+                                "$type": "CName",
+                                "$storage": "string",
+                                "$value": "NoBinding"
+                              }
+                            ]
+                          },
+                          "hardTags": {
+                            "$type": "redTagList",
+                            "tags": []
+                          },
+                          "softTags": {
+                            "$type": "redTagList",
+                            "tags": []
+                          }
+                        },
+                        "slotName": {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "None"
+                        }
+                      }
+                    },
+                    "renderingPlaneAnimationParam": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "None"
+                    },
+                    "renderSceneLayerMask": "Default",
+                    "skinning": {
+                      "HandleId": "6",
+                      "Data": {
+                        "$type": "entSkinningBinding",
+                        "bindName": {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "Scope"
+                        },
+                        "enabled": 1,
+                        "enableMask": {
+                          "$type": "entTagMask",
+                          "excludedTags": {
+                            "$type": "redTagList",
+                            "tags": [
+                              {
+                                "$type": "CName",
+                                "$storage": "string",
+                                "$value": "NoBinding"
+                              }
+                            ]
+                          },
+                          "hardTags": {
+                            "$type": "redTagList",
+                            "tags": []
+                          },
+                          "softTags": {
+                            "$type": "redTagList",
+                            "tags": []
+                          }
+                        }
+                      }
+                    },
+                    "useProxyMeshAsShadowMesh": 0,
+                    "useSkinningLOD": 0,
+                    "version": 1,
+                    "visibilityAnimationParam": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "invisibleWhenAiming"
+                    }
+                  },
+                  {
+                    "$type": "entSkinnedMeshComponent",
+                    "acceptDismemberment": 1,
+                    "autoHideDistance": 0,
+                    "castLocalShadows": "Always",
+                    "castShadows": "Always",
+                    "chunkMask": "9223372036854775807",
+                    "forcedLodDistance": "Default",
+                    "forceLODLevel": -1,
+                    "id": "2069457325952741376",
+                    "isEnabled": 1,
+                    "isReplicable": 0,
+                    "localTransform": {
+                      "$type": "WorldTransform",
+                      "Orientation": {
+                        "$type": "Quaternion",
+                        "i": 0,
+                        "j": 0,
+                        "k": 0,
+                        "r": 1
+                      },
+                      "Position": {
+                        "$type": "WorldPosition",
+                        "x": {
+                          "$type": "FixedPoint",
+                          "Bits": 0
+                        },
+                        "y": {
+                          "$type": "FixedPoint",
+                          "Bits": 0
+                        },
+                        "z": {
+                          "$type": "FixedPoint",
+                          "Bits": 0
+                        }
+                      }
+                    },
+                    "LODMode": "AlwaysVisible",
+                    "mesh": {
+                      "DepotPath": {
+                        "$type": "ResourcePath",
+                        "$storage": "string",
+                        "$value": "base\\weapons\\firearms\\attachments\\scope\\w_att__scope_sniper_01\\entities\\meshes\\w_att__scope_sniper_01_01_tube.mesh"
+                      },
+                      "Flags": "Default"
+                    },
+                    "meshAppearance": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "default"
+                    },
+                    "name": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "w_att__scope_sniper_01_0137"
+                    },
+                    "navigationImpact": {
+                      "$type": "NavGenNavigationSetting",
+                      "navmeshImpact": "Ignored"
+                    },
+                    "order": 0,
+                    "overrideMeshNavigationImpact": 1,
+                    "parentTransform": {
+                      "HandleId": "7",
+                      "Data": {
+                        "$type": "entHardTransformBinding",
+                        "bindName": {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "Scope"
+                        },
+                        "enabled": 1,
+                        "enableMask": {
+                          "$type": "entTagMask",
+                          "excludedTags": {
+                            "$type": "redTagList",
+                            "tags": [
+                              {
+                                "$type": "CName",
+                                "$storage": "string",
+                                "$value": "NoBinding"
+                              }
+                            ]
+                          },
+                          "hardTags": {
+                            "$type": "redTagList",
+                            "tags": []
+                          },
+                          "softTags": {
+                            "$type": "redTagList",
+                            "tags": []
+                          }
+                        },
+                        "slotName": {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "None"
+                        }
+                      }
+                    },
+                    "renderingPlaneAnimationParam": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "None"
+                    },
+                    "renderSceneLayerMask": "Default",
+                    "skinning": {
+                      "HandleId": "8",
+                      "Data": {
+                        "$type": "entSkinningBinding",
+                        "bindName": {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "Scope"
+                        },
+                        "enabled": 1,
+                        "enableMask": {
+                          "$type": "entTagMask",
+                          "excludedTags": {
+                            "$type": "redTagList",
+                            "tags": [
+                              {
+                                "$type": "CName",
+                                "$storage": "string",
+                                "$value": "NoBinding"
+                              }
+                            ]
+                          },
+                          "hardTags": {
+                            "$type": "redTagList",
+                            "tags": []
+                          },
+                          "softTags": {
+                            "$type": "redTagList",
+                            "tags": []
+                          }
+                        }
+                      }
+                    },
+                    "useProxyMeshAsShadowMesh": 0,
+                    "useSkinningLOD": 0,
+                    "version": 1,
+                    "visibilityAnimationParam": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "visibleWhenAiming"
+                    }
+                  },
+                  {
+                    "$type": "entSkinnedMeshComponent",
+                    "acceptDismemberment": 1,
+                    "autoHideDistance": 0,
+                    "castLocalShadows": "Always",
+                    "castShadows": "Always",
+                    "chunkMask": "9223372036854775807",
+                    "forcedLodDistance": "Default",
+                    "forceLODLevel": -1,
+                    "id": "2170846059864743936",
+                    "isEnabled": 1,
+                    "isReplicable": 0,
+                    "localTransform": {
+                      "$type": "WorldTransform",
+                      "Orientation": {
+                        "$type": "Quaternion",
+                        "i": 0,
+                        "j": 0,
+                        "k": 0,
+                        "r": 1
+                      },
+                      "Position": {
+                        "$type": "WorldPosition",
+                        "x": {
+                          "$type": "FixedPoint",
+                          "Bits": 0
+                        },
+                        "y": {
+                          "$type": "FixedPoint",
+                          "Bits": 0
+                        },
+                        "z": {
+                          "$type": "FixedPoint",
+                          "Bits": 0
+                        }
+                      }
+                    },
+                    "LODMode": "AlwaysVisible",
+                    "mesh": {
+                      "DepotPath": {
+                        "$type": "ResourcePath",
+                        "$storage": "string",
+                        "$value": "base\\weapons\\firearms\\attachments\\scope\\w_att__scope_sniper_01\\entities\\meshes\\w_att__scope_sniper_01_01_indicator_front.mesh"
+                      },
+                      "Flags": "Default"
+                    },
+                    "meshAppearance": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "default"
+                    },
+                    "name": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "w_att__scope_sniper_01_8133"
+                    },
+                    "navigationImpact": {
+                      "$type": "NavGenNavigationSetting",
+                      "navmeshImpact": "Ignored"
+                    },
+                    "order": 0,
+                    "overrideMeshNavigationImpact": 1,
+                    "parentTransform": {
+                      "HandleId": "9",
+                      "Data": {
+                        "$type": "entHardTransformBinding",
+                        "bindName": {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "Scope"
+                        },
+                        "enabled": 1,
+                        "enableMask": {
+                          "$type": "entTagMask",
+                          "excludedTags": {
+                            "$type": "redTagList",
+                            "tags": [
+                              {
+                                "$type": "CName",
+                                "$storage": "string",
+                                "$value": "NoBinding"
+                              }
+                            ]
+                          },
+                          "hardTags": {
+                            "$type": "redTagList",
+                            "tags": []
+                          },
+                          "softTags": {
+                            "$type": "redTagList",
+                            "tags": []
+                          }
+                        },
+                        "slotName": {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "None"
+                        }
+                      }
+                    },
+                    "renderingPlaneAnimationParam": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "None"
+                    },
+                    "renderSceneLayerMask": "Default",
+                    "skinning": {
+                      "HandleId": "10",
+                      "Data": {
+                        "$type": "entSkinningBinding",
+                        "bindName": {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "Scope"
+                        },
+                        "enabled": 1,
+                        "enableMask": {
+                          "$type": "entTagMask",
+                          "excludedTags": {
+                            "$type": "redTagList",
+                            "tags": [
+                              {
+                                "$type": "CName",
+                                "$storage": "string",
+                                "$value": "NoBinding"
+                              }
+                            ]
+                          },
+                          "hardTags": {
+                            "$type": "redTagList",
+                            "tags": []
+                          },
+                          "softTags": {
+                            "$type": "redTagList",
+                            "tags": []
+                          }
+                        }
+                      }
+                    },
+                    "useProxyMeshAsShadowMesh": 0,
+                    "useSkinningLOD": 0,
+                    "version": 1,
+                    "visibilityAnimationParam": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "visibleWhenAiming"
+                    }
+                  },
+                  {
+                    "$type": "entSkinnedMeshComponent",
+                    "acceptDismemberment": 1,
+                    "autoHideDistance": 0,
+                    "castLocalShadows": "Always",
+                    "castShadows": "Always",
+                    "chunkMask": "9223372036854775807",
+                    "forcedLodDistance": "Default",
+                    "forceLODLevel": -1,
+                    "id": "2170846100683710464",
+                    "isEnabled": 1,
+                    "isReplicable": 0,
+                    "localTransform": {
+                      "$type": "WorldTransform",
+                      "Orientation": {
+                        "$type": "Quaternion",
+                        "i": 0,
+                        "j": 0,
+                        "k": 0,
+                        "r": 1
+                      },
+                      "Position": {
+                        "$type": "WorldPosition",
+                        "x": {
+                          "$type": "FixedPoint",
+                          "Bits": 0
+                        },
+                        "y": {
+                          "$type": "FixedPoint",
+                          "Bits": 0
+                        },
+                        "z": {
+                          "$type": "FixedPoint",
+                          "Bits": 0
+                        }
+                      }
+                    },
+                    "LODMode": "AlwaysVisible",
+                    "mesh": {
+                      "DepotPath": {
+                        "$type": "ResourcePath",
+                        "$storage": "string",
+                        "$value": "base\\weapons\\firearms\\attachments\\scope\\w_att__scope_sniper_01\\entities\\meshes\\w_att__scope_sniper_01_01_indicator_rear.mesh"
+                      },
+                      "Flags": "Default"
+                    },
+                    "meshAppearance": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "default"
+                    },
+                    "name": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "w_att__scope_sniper_01_1626"
+                    },
+                    "navigationImpact": {
+                      "$type": "NavGenNavigationSetting",
+                      "navmeshImpact": "Ignored"
+                    },
+                    "order": 0,
+                    "overrideMeshNavigationImpact": 1,
+                    "parentTransform": {
+                      "HandleId": "11",
+                      "Data": {
+                        "$type": "entHardTransformBinding",
+                        "bindName": {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "Scope"
+                        },
+                        "enabled": 1,
+                        "enableMask": {
+                          "$type": "entTagMask",
+                          "excludedTags": {
+                            "$type": "redTagList",
+                            "tags": [
+                              {
+                                "$type": "CName",
+                                "$storage": "string",
+                                "$value": "NoBinding"
+                              }
+                            ]
+                          },
+                          "hardTags": {
+                            "$type": "redTagList",
+                            "tags": []
+                          },
+                          "softTags": {
+                            "$type": "redTagList",
+                            "tags": []
+                          }
+                        },
+                        "slotName": {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "None"
+                        }
+                      }
+                    },
+                    "renderingPlaneAnimationParam": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "None"
+                    },
+                    "renderSceneLayerMask": "Default",
+                    "skinning": {
+                      "HandleId": "12",
+                      "Data": {
+                        "$type": "entSkinningBinding",
+                        "bindName": {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "Scope"
+                        },
+                        "enabled": 1,
+                        "enableMask": {
+                          "$type": "entTagMask",
+                          "excludedTags": {
+                            "$type": "redTagList",
+                            "tags": [
+                              {
+                                "$type": "CName",
+                                "$storage": "string",
+                                "$value": "NoBinding"
+                              }
+                            ]
+                          },
+                          "hardTags": {
+                            "$type": "redTagList",
+                            "tags": []
+                          },
+                          "softTags": {
+                            "$type": "redTagList",
+                            "tags": []
+                          }
+                        }
+                      }
+                    },
+                    "useProxyMeshAsShadowMesh": 0,
+                    "useSkinningLOD": 0,
+                    "version": 1,
+                    "visibilityAnimationParam": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "visibleWhenAiming"
+                    }
+                  },
+                  {
+                    "$type": "WorldWidgetComponent",
+                    "cursorResource": {
+                      "DepotPath": {
+                        "$type": "ResourcePath",
+                        "$storage": "uint64",
+                        "$value": "0"
+                      },
+                      "Flags": "Default"
+                    },
+                    "glitchValue": 0,
+                    "id": "2170879476337700864",
+                    "isEnabled": 1,
+                    "isReplicable": 0,
+                    "itemNameToSpawn": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "None"
+                    },
+                    "limitedSpawnDistanceFromVehicle": 1,
+                    "localTransform": {
+                      "$type": "WorldTransform",
+                      "Orientation": {
+                        "$type": "Quaternion",
+                        "i": 0,
+                        "j": 0,
+                        "k": 0,
+                        "r": 1
+                      },
+                      "Position": {
+                        "$type": "WorldPosition",
+                        "x": {
+                          "$type": "FixedPoint",
+                          "Bits": 0
+                        },
+                        "y": {
+                          "$type": "FixedPoint",
+                          "Bits": 0
+                        },
+                        "z": {
+                          "$type": "FixedPoint",
+                          "Bits": 0
+                        }
+                      }
+                    },
+                    "meshTargetBinding": {
+                      "HandleId": "13",
+                      "Data": {
+                        "$type": "worlduiMeshTargetBinding",
+                        "bindName": {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "w_att__scope_sniper_01_8133"
+                        },
+                        "enabled": 1,
+                        "enableMask": {
+                          "$type": "entTagMask",
+                          "excludedTags": {
+                            "$type": "redTagList",
+                            "tags": [
+                              {
+                                "$type": "CName",
+                                "$storage": "string",
+                                "$value": "NoBinding"
+                              }
+                            ]
+                          },
+                          "hardTags": {
+                            "$type": "redTagList",
+                            "tags": []
+                          },
+                          "softTags": {
+                            "$type": "redTagList",
+                            "tags": []
+                          }
+                        }
+                      }
+                    },
+                    "name": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "WorldWidget0202"
+                    },
+                    "parentTransform": {
+                      "HandleId": "14",
+                      "Data": {
+                        "$type": "entHardTransformBinding",
+                        "bindName": {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "w_att__scope_sniper_01_8133"
+                        },
+                        "enabled": 1,
+                        "enableMask": {
+                          "$type": "entTagMask",
+                          "excludedTags": {
+                            "$type": "redTagList",
+                            "tags": [
+                              {
+                                "$type": "CName",
+                                "$storage": "string",
+                                "$value": "NoBinding"
+                              }
+                            ]
+                          },
+                          "hardTags": {
+                            "$type": "redTagList",
+                            "tags": []
+                          },
+                          "softTags": {
+                            "$type": "redTagList",
+                            "tags": []
+                          }
+                        },
+                        "slotName": {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "None"
+                        }
+                      }
+                    },
+                    "sceneWidgetProperties": {
+                      "$type": "worlduiSceneWidgetProperties",
+                      "faceVector": {
+                        "$type": "Vector3",
+                        "X": 0,
+                        "Y": 0,
+                        "Z": 0
+                      },
+                      "isAlwaysVisible": 0,
+                      "isInteractable": 0,
+                      "isInteractableFromBehind": 0,
+                      "maxInteractionDistance": 0,
+                      "overrideMaxInteractionDistance": 0,
+                      "projectionPlaneSize": {
+                        "$type": "Vector2",
+                        "X": 1,
+                        "Y": 1
+                      },
+                      "renderingPlane": "RPl_Scene",
+                      "useCustomFaceVector": 0
+                    },
+                    "screenAreaMultiplier": 1,
+                    "screenDefinition": {
+                      "$type": "SUIScreenDefinition",
+                      "screenDefinition": {
+                        "$type": "TweakDBID",
+                        "$storage": "uint64",
+                        "$value": "0"
+                      },
+                      "style": {
+                        "$type": "TweakDBID",
+                        "$storage": "uint64",
+                        "$value": "0"
+                      }
+                    },
+                    "spawnDistanceOverride": -1,
+                    "staticTextureResource": {
+                      "DepotPath": {
+                        "$type": "ResourcePath",
+                        "$storage": "uint64",
+                        "$value": "0"
+                      },
+                      "Flags": "Soft"
+                    },
+                    "textureMaxMipBias": 0,
+                    "textureMinMipBias": 0,
+                    "tintColor": {
+                      "$type": "Color",
+                      "Alpha": 0,
+                      "Blue": 0,
+                      "Green": 0,
+                      "Red": 0
+                    },
+                    "widgetResource": {
+                      "DepotPath": {
+                        "$type": "ResourcePath",
+                        "$storage": "string",
+                        "$value": "base\\gameplay\\gui\\widgets\\crosshair\\scopes\\scope_sniper_01_01_front.inkwidget"
+                      },
+                      "Flags": "Default"
+                    }
+                  },
+                  {
+                    "$type": "WorldWidgetComponent",
+                    "cursorResource": {
+                      "DepotPath": {
+                        "$type": "ResourcePath",
+                        "$storage": "uint64",
+                        "$value": "0"
+                      },
+                      "Flags": "Default"
+                    },
+                    "glitchValue": 0,
+                    "id": "2170879604800843776",
+                    "isEnabled": 1,
+                    "isReplicable": 0,
+                    "itemNameToSpawn": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "None"
+                    },
+                    "limitedSpawnDistanceFromVehicle": 1,
+                    "localTransform": {
+                      "$type": "WorldTransform",
+                      "Orientation": {
+                        "$type": "Quaternion",
+                        "i": 0,
+                        "j": 0,
+                        "k": 0,
+                        "r": 1
+                      },
+                      "Position": {
+                        "$type": "WorldPosition",
+                        "x": {
+                          "$type": "FixedPoint",
+                          "Bits": 0
+                        },
+                        "y": {
+                          "$type": "FixedPoint",
+                          "Bits": 0
+                        },
+                        "z": {
+                          "$type": "FixedPoint",
+                          "Bits": 0
+                        }
+                      }
+                    },
+                    "meshTargetBinding": {
+                      "HandleId": "15",
+                      "Data": {
+                        "$type": "worlduiMeshTargetBinding",
+                        "bindName": {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "w_att__scope_sniper_01_1626"
+                        },
+                        "enabled": 1,
+                        "enableMask": {
+                          "$type": "entTagMask",
+                          "excludedTags": {
+                            "$type": "redTagList",
+                            "tags": [
+                              {
+                                "$type": "CName",
+                                "$storage": "string",
+                                "$value": "NoBinding"
+                              }
+                            ]
+                          },
+                          "hardTags": {
+                            "$type": "redTagList",
+                            "tags": []
+                          },
+                          "softTags": {
+                            "$type": "redTagList",
+                            "tags": []
+                          }
+                        }
+                      }
+                    },
+                    "name": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "WorldWidget3231"
+                    },
+                    "parentTransform": {
+                      "HandleId": "16",
+                      "Data": {
+                        "$type": "entHardTransformBinding",
+                        "bindName": {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "w_att__scope_sniper_01_1626"
+                        },
+                        "enabled": 1,
+                        "enableMask": {
+                          "$type": "entTagMask",
+                          "excludedTags": {
+                            "$type": "redTagList",
+                            "tags": [
+                              {
+                                "$type": "CName",
+                                "$storage": "string",
+                                "$value": "NoBinding"
+                              }
+                            ]
+                          },
+                          "hardTags": {
+                            "$type": "redTagList",
+                            "tags": []
+                          },
+                          "softTags": {
+                            "$type": "redTagList",
+                            "tags": []
+                          }
+                        },
+                        "slotName": {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "None"
+                        }
+                      }
+                    },
+                    "sceneWidgetProperties": {
+                      "$type": "worlduiSceneWidgetProperties",
+                      "faceVector": {
+                        "$type": "Vector3",
+                        "X": 0,
+                        "Y": 0,
+                        "Z": 0
+                      },
+                      "isAlwaysVisible": 0,
+                      "isInteractable": 0,
+                      "isInteractableFromBehind": 0,
+                      "maxInteractionDistance": 0,
+                      "overrideMaxInteractionDistance": 0,
+                      "projectionPlaneSize": {
+                        "$type": "Vector2",
+                        "X": 1,
+                        "Y": 1
+                      },
+                      "renderingPlane": "RPl_Scene",
+                      "useCustomFaceVector": 0
+                    },
+                    "screenAreaMultiplier": 1,
+                    "screenDefinition": {
+                      "$type": "SUIScreenDefinition",
+                      "screenDefinition": {
+                        "$type": "TweakDBID",
+                        "$storage": "uint64",
+                        "$value": "0"
+                      },
+                      "style": {
+                        "$type": "TweakDBID",
+                        "$storage": "uint64",
+                        "$value": "0"
+                      }
+                    },
+                    "spawnDistanceOverride": -1,
+                    "staticTextureResource": {
+                      "DepotPath": {
+                        "$type": "ResourcePath",
+                        "$storage": "uint64",
+                        "$value": "0"
+                      },
+                      "Flags": "Soft"
+                    },
+                    "textureMaxMipBias": 0,
+                    "textureMinMipBias": 0,
+                    "tintColor": {
+                      "$type": "Color",
+                      "Alpha": 0,
+                      "Blue": 0,
+                      "Green": 0,
+                      "Red": 0
+                    },
+                    "widgetResource": {
+                      "DepotPath": {
+                        "$type": "ResourcePath",
+                        "$storage": "string",
+                        "$value": "base\\gameplay\\gui\\widgets\\crosshair\\scopes\\scope_sniper_01_01_back.inkwidget"
+                      },
+                      "Flags": "Default"
+                    }
+                  },
+                  {
+                    "$type": "entSkinnedMeshComponent",
+                    "acceptDismemberment": 1,
+                    "autoHideDistance": 100,
+                    "castLocalShadows": "Always",
+                    "castShadows": "Always",
+                    "chunkMask": "9223372036854775807",
+                    "forcedLodDistance": "Default",
+                    "forceLODLevel": -1,
+                    "id": "3885671972415819776",
+                    "isEnabled": 1,
+                    "isReplicable": 0,
+                    "localTransform": {
+                      "$type": "WorldTransform",
+                      "Orientation": {
+                        "$type": "Quaternion",
+                        "i": 0,
+                        "j": 0,
+                        "k": 0,
+                        "r": 1
+                      },
+                      "Position": {
+                        "$type": "WorldPosition",
+                        "x": {
+                          "$type": "FixedPoint",
+                          "Bits": 0
+                        },
+                        "y": {
+                          "$type": "FixedPoint",
+                          "Bits": 0
+                        },
+                        "z": {
+                          "$type": "FixedPoint",
+                          "Bits": 0
+                        }
+                      }
+                    },
+                    "LODMode": "AlwaysVisible",
+                    "mesh": {
+                      "DepotPath": {
+                        "$type": "ResourcePath",
+                        "$storage": "string",
+                        "$value": "base\\weapons\\firearms\\attachments\\scope\\w_att__scope_sniper_01\\entities\\meshes\\w_att__scope_sniper_01_01_shadow.mesh"
+                      },
+                      "Flags": "Default"
+                    },
+                    "meshAppearance": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "default"
+                    },
+                    "name": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "w_att__scope_sniper_01_2582"
+                    },
+                    "navigationImpact": {
+                      "$type": "NavGenNavigationSetting",
+                      "navmeshImpact": "Ignored"
+                    },
+                    "order": 0,
+                    "overrideMeshNavigationImpact": 1,
+                    "parentTransform": {
+                      "HandleId": "17",
+                      "Data": {
+                        "$type": "entHardTransformBinding",
+                        "bindName": {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "Scope"
+                        },
+                        "enabled": 1,
+                        "enableMask": {
+                          "$type": "entTagMask",
+                          "excludedTags": {
+                            "$type": "redTagList",
+                            "tags": [
+                              {
+                                "$type": "CName",
+                                "$storage": "string",
+                                "$value": "NoBinding"
+                              }
+                            ]
+                          },
+                          "hardTags": {
+                            "$type": "redTagList",
+                            "tags": []
+                          },
+                          "softTags": {
+                            "$type": "redTagList",
+                            "tags": []
+                          }
+                        },
+                        "slotName": {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "None"
+                        }
+                      }
+                    },
+                    "renderingPlaneAnimationParam": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "None"
+                    },
+                    "renderSceneLayerMask": "Default",
+                    "skinning": {
+                      "HandleId": "18",
+                      "Data": {
+                        "$type": "entSkinningBinding",
+                        "bindName": {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "Scope"
+                        },
+                        "enabled": 1,
+                        "enableMask": {
+                          "$type": "entTagMask",
+                          "excludedTags": {
+                            "$type": "redTagList",
+                            "tags": [
+                              {
+                                "$type": "CName",
+                                "$storage": "string",
+                                "$value": "NoBinding"
+                              }
+                            ]
+                          },
+                          "hardTags": {
+                            "$type": "redTagList",
+                            "tags": []
+                          },
+                          "softTags": {
+                            "$type": "redTagList",
+                            "tags": []
+                          }
+                        }
+                      }
+                    },
+                    "useProxyMeshAsShadowMesh": 0,
+                    "useSkinningLOD": 0,
+                    "version": 1,
+                    "visibilityAnimationParam": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "None"
+                    }
+                  },
+                  {
+                    "$type": "entSkinnedMeshComponent",
+                    "acceptDismemberment": 1,
+                    "autoHideDistance": 0,
+                    "castLocalShadows": "Always",
+                    "castShadows": "Always",
+                    "chunkMask": "9223372036854775807",
+                    "forcedLodDistance": "Default",
+                    "forceLODLevel": -1,
+                    "id": "2314214551098912772",
+                    "isEnabled": 1,
+                    "isReplicable": 0,
+                    "localTransform": {
+                      "$type": "WorldTransform",
+                      "Orientation": {
+                        "$type": "Quaternion",
+                        "i": 0,
+                        "j": 0,
+                        "k": 0,
+                        "r": 1
+                      },
+                      "Position": {
+                        "$type": "WorldPosition",
+                        "x": {
+                          "$type": "FixedPoint",
+                          "Bits": 0
+                        },
+                        "y": {
+                          "$type": "FixedPoint",
+                          "Bits": 0
+                        },
+                        "z": {
+                          "$type": "FixedPoint",
+                          "Bits": 0
+                        }
+                      }
+                    },
+                    "LODMode": "AlwaysVisible",
+                    "mesh": {
+                      "DepotPath": {
+                        "$type": "ResourcePath",
+                        "$storage": "string",
+                        "$value": "base\\weapons\\firearms\\attachments\\scope\\w_att__scope_sniper_01\\entities\\meshes\\w_att__scope_sniper_01_01_decal_laser.mesh"
+                      },
+                      "Flags": "Default"
+                    },
+                    "meshAppearance": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "default"
+                    },
+                    "name": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "w_att__scope_sniper_01_01_decal_laser3640"
+                    },
+                    "navigationImpact": {
+                      "$type": "NavGenNavigationSetting",
+                      "navmeshImpact": "Ignored"
+                    },
+                    "order": 0,
+                    "overrideMeshNavigationImpact": 1,
+                    "parentTransform": {
+                      "HandleId": "19",
+                      "Data": {
+                        "$type": "entHardTransformBinding",
+                        "bindName": {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "Scope"
+                        },
+                        "enabled": 1,
+                        "enableMask": {
+                          "$type": "entTagMask",
+                          "excludedTags": {
+                            "$type": "redTagList",
+                            "tags": [
+                              {
+                                "$type": "CName",
+                                "$storage": "string",
+                                "$value": "NoBinding"
+                              }
+                            ]
+                          },
+                          "hardTags": {
+                            "$type": "redTagList",
+                            "tags": []
+                          },
+                          "softTags": {
+                            "$type": "redTagList",
+                            "tags": []
+                          }
+                        },
+                        "slotName": {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "None"
+                        }
+                      }
+                    },
+                    "renderingPlaneAnimationParam": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "None"
+                    },
+                    "renderSceneLayerMask": "Default",
+                    "skinning": {
+                      "HandleId": "20",
+                      "Data": {
+                        "$type": "entSkinningBinding",
+                        "bindName": {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "Scope"
+                        },
+                        "enabled": 1,
+                        "enableMask": {
+                          "$type": "entTagMask",
+                          "excludedTags": {
+                            "$type": "redTagList",
+                            "tags": [
+                              {
+                                "$type": "CName",
+                                "$storage": "string",
+                                "$value": "NoBinding"
+                              }
+                            ]
+                          },
+                          "hardTags": {
+                            "$type": "redTagList",
+                            "tags": []
+                          },
+                          "softTags": {
+                            "$type": "redTagList",
+                            "tags": []
+                          }
+                        }
+                      }
+                    },
+                    "useProxyMeshAsShadowMesh": 0,
+                    "useSkinningLOD": 0,
+                    "version": 1,
+                    "visibilityAnimationParam": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "None"
+                    }
+                  }
+                ]
+              }
+            },
+            "components": [
+              {
+                "$type": "entAnimatedComponent",
+                "animations": {
+                  "$type": "animAnimSetup",
+                  "cinematics": [],
+                  "gameplay": [],
+                  "hash": "1099511628211"
+                },
+                "animParameters": [
+                  {
+                    "$type": "entAnimTrackParameter",
+                    "animTrackName": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "visibleWhenAiming"
+                    },
+                    "defaultValue": 0,
+                    "parameterName": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "visibleWhenAiming"
+                    }
+                  },
+                  {
+                    "$type": "entAnimTrackParameter",
+                    "animTrackName": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "invisibleWhenAiming"
+                    },
+                    "defaultValue": 1,
+                    "parameterName": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "invisibleWhenAiming"
+                    }
+                  }
+                ],
+                "animTags": {
+                  "$type": "redTagList",
+                  "tags": []
+                },
+                "audioAltName": {
+                  "$type": "CName",
+                  "$storage": "string",
+                  "$value": "None"
+                },
+                "calculateAccelerationWs": 0,
+                "clientForcedLod": -1,
+                "clientForcedVisibility": 0,
+                "controlBinding": {
+                  "HandleRefId": "1"
+                },
+                "facialSetup": {
+                  "DepotPath": {
+                    "$type": "ResourcePath",
+                    "$storage": "uint64",
+                    "$value": "0"
+                  },
+                  "Flags": "Soft"
+                },
+                "graph": {
+                  "DepotPath": {
+                    "$type": "ResourcePath",
+                    "$storage": "string",
+                    "$value": "base\\gameplay\\anim_graphs\\weapon.animgraph"
+                  },
+                  "Flags": "Obligatory"
+                },
+                "id": "1934184526032965632",
+                "isReplicable": 0,
+                "localTransform": {
+                  "$type": "WorldTransform",
+                  "Orientation": {
+                    "$type": "Quaternion",
+                    "i": 0,
+                    "j": 0,
+                    "k": 0,
+                    "r": 1
+                  },
+                  "Position": {
+                    "$type": "WorldPosition",
+                    "x": {
+                      "$type": "FixedPoint",
+                      "Bits": 0
+                    },
+                    "y": {
+                      "$type": "FixedPoint",
+                      "Bits": 0
+                    },
+                    "z": {
+                      "$type": "FixedPoint",
+                      "Bits": 0
+                    }
+                  }
+                },
+                "name": {
+                  "$type": "CName",
+                  "$storage": "string",
+                  "$value": "Scope"
+                },
+                "parentTransform": {
+                  "HandleRefId": "2"
+                },
+                "rig": {
+                  "DepotPath": {
+                    "$type": "ResourcePath",
+                    "$storage": "string",
+                    "$value": "base\\weapons\\firearms\\attachments\\scope\\w_att__scope_sniper_01\\rig\\w_att__scope_sniper_01.rig"
+                  },
+                  "Flags": "Obligatory"
+                },
+                "serverForcedLod": -1,
+                "serverForcedVisibility": 0,
+                "useLongRangeVisibility": 0
+              },
+              {
+                "$type": "entSkinnedMeshComponent",
+                "acceptDismemberment": 1,
+                "autoHideDistance": 100,
+                "castLocalShadows": "Always",
+                "castShadows": "Always",
+                "chunkMask": "9223372036854775807",
+                "forcedLodDistance": "Default",
+                "forceLODLevel": -1,
+                "id": "1934183642611879940",
+                "isEnabled": 1,
+                "isReplicable": 0,
+                "localTransform": {
+                  "$type": "WorldTransform",
+                  "Orientation": {
+                    "$type": "Quaternion",
+                    "i": 0,
+                    "j": 0,
+                    "k": 0,
+                    "r": 1
+                  },
+                  "Position": {
+                    "$type": "WorldPosition",
+                    "x": {
+                      "$type": "FixedPoint",
+                      "Bits": 0
+                    },
+                    "y": {
+                      "$type": "FixedPoint",
+                      "Bits": 0
+                    },
+                    "z": {
+                      "$type": "FixedPoint",
+                      "Bits": 0
+                    }
+                  }
+                },
+                "LODMode": "AlwaysVisible",
+                "mesh": {
+                  "DepotPath": {
+                    "$type": "ResourcePath",
+                    "$storage": "string",
+                    "$value": "project_icarus\\weapons\\icarus_valkyrie9\\icarus_valkyrie9_scope.mesh"
+                  },
+                  "Flags": "Default"
+                },
+                "meshAppearance": {
+                  "$type": "CName",
+                  "$storage": "string",
+                  "$value": "default"
+                },
+                "name": {
+                  "$type": "CName",
+                  "$storage": "string",
+                  "$value": "w_att__scope_sniper_01_010173"
+                },
+                "navigationImpact": {
+                  "$type": "NavGenNavigationSetting",
+                  "navmeshImpact": "Ignored"
+                },
+                "order": 0,
+                "overrideMeshNavigationImpact": 1,
+                "parentTransform": {
+                  "HandleRefId": "3"
+                },
+                "renderingPlaneAnimationParam": {
+                  "$type": "CName",
+                  "$storage": "string",
+                  "$value": "None"
+                },
+                "renderSceneLayerMask": "Default",
+                "skinning": {
+                  "HandleRefId": "4"
+                },
+                "useProxyMeshAsShadowMesh": 0,
+                "useSkinningLOD": 0,
+                "version": 1,
+                "visibilityAnimationParam": {
+                  "$type": "CName",
+                  "$storage": "string",
+                  "$value": "None"
+                }
+              },
+              {
+                "$type": "entSkinnedMeshComponent",
+                "acceptDismemberment": 1,
+                "autoHideDistance": 100,
+                "castLocalShadows": "Always",
+                "castShadows": "Always",
+                "chunkMask": "9223372036854775807",
+                "forcedLodDistance": "Default",
+                "forceLODLevel": -1,
+                "id": "2069457261377236992",
+                "isEnabled": 1,
+                "isReplicable": 0,
+                "localTransform": {
+                  "$type": "WorldTransform",
+                  "Orientation": {
+                    "$type": "Quaternion",
+                    "i": 0,
+                    "j": 0,
+                    "k": 0,
+                    "r": 1
+                  },
+                  "Position": {
+                    "$type": "WorldPosition",
+                    "x": {
+                      "$type": "FixedPoint",
+                      "Bits": 0
+                    },
+                    "y": {
+                      "$type": "FixedPoint",
+                      "Bits": 0
+                    },
+                    "z": {
+                      "$type": "FixedPoint",
+                      "Bits": 0
+                    }
+                  }
+                },
+                "LODMode": "AlwaysVisible",
+                "mesh": {
+                  "DepotPath": {
+                    "$type": "ResourcePath",
+                    "$storage": "string",
+                    "$value": "project_icarus\\weapons\\icarus_valkyrie9\\icarus_valkyrie9_scope_cap.mesh"
+                  },
+                  "Flags": "Default"
+                },
+                "meshAppearance": {
+                  "$type": "CName",
+                  "$storage": "string",
+                  "$value": "default"
+                },
+                "name": {
+                  "$type": "CName",
+                  "$storage": "string",
+                  "$value": "w_att__scope_sniper_01_5183"
+                },
+                "navigationImpact": {
+                  "$type": "NavGenNavigationSetting",
+                  "navmeshImpact": "Ignored"
+                },
+                "order": 0,
+                "overrideMeshNavigationImpact": 1,
+                "parentTransform": {
+                  "HandleRefId": "5"
+                },
+                "renderingPlaneAnimationParam": {
+                  "$type": "CName",
+                  "$storage": "string",
+                  "$value": "None"
+                },
+                "renderSceneLayerMask": "Default",
+                "skinning": {
+                  "HandleRefId": "6"
+                },
+                "useProxyMeshAsShadowMesh": 0,
+                "useSkinningLOD": 0,
+                "version": 1,
+                "visibilityAnimationParam": {
+                  "$type": "CName",
+                  "$storage": "string",
+                  "$value": "invisibleWhenAiming"
+                }
+              },
+              {
+                "$type": "entSkinnedMeshComponent",
+                "acceptDismemberment": 1,
+                "autoHideDistance": 0,
+                "castLocalShadows": "Always",
+                "castShadows": "Always",
+                "chunkMask": "9223372036854775807",
+                "forcedLodDistance": "Default",
+                "forceLODLevel": -1,
+                "id": "2069457325952741376",
+                "isEnabled": 1,
+                "isReplicable": 0,
+                "localTransform": {
+                  "$type": "WorldTransform",
+                  "Orientation": {
+                    "$type": "Quaternion",
+                    "i": 0,
+                    "j": 0,
+                    "k": 0,
+                    "r": 1
+                  },
+                  "Position": {
+                    "$type": "WorldPosition",
+                    "x": {
+                      "$type": "FixedPoint",
+                      "Bits": 0
+                    },
+                    "y": {
+                      "$type": "FixedPoint",
+                      "Bits": 0
+                    },
+                    "z": {
+                      "$type": "FixedPoint",
+                      "Bits": 0
+                    }
+                  }
+                },
+                "LODMode": "AlwaysVisible",
+                "mesh": {
+                  "DepotPath": {
+                    "$type": "ResourcePath",
+                    "$storage": "string",
+                    "$value": "base\\weapons\\firearms\\attachments\\scope\\w_att__scope_sniper_01\\entities\\meshes\\w_att__scope_sniper_01_01_tube.mesh"
+                  },
+                  "Flags": "Default"
+                },
+                "meshAppearance": {
+                  "$type": "CName",
+                  "$storage": "string",
+                  "$value": "default"
+                },
+                "name": {
+                  "$type": "CName",
+                  "$storage": "string",
+                  "$value": "w_att__scope_sniper_01_0137"
+                },
+                "navigationImpact": {
+                  "$type": "NavGenNavigationSetting",
+                  "navmeshImpact": "Ignored"
+                },
+                "order": 0,
+                "overrideMeshNavigationImpact": 1,
+                "parentTransform": {
+                  "HandleRefId": "7"
+                },
+                "renderingPlaneAnimationParam": {
+                  "$type": "CName",
+                  "$storage": "string",
+                  "$value": "None"
+                },
+                "renderSceneLayerMask": "Default",
+                "skinning": {
+                  "HandleRefId": "8"
+                },
+                "useProxyMeshAsShadowMesh": 0,
+                "useSkinningLOD": 0,
+                "version": 1,
+                "visibilityAnimationParam": {
+                  "$type": "CName",
+                  "$storage": "string",
+                  "$value": "visibleWhenAiming"
+                }
+              },
+              {
+                "$type": "entSkinnedMeshComponent",
+                "acceptDismemberment": 1,
+                "autoHideDistance": 0,
+                "castLocalShadows": "Always",
+                "castShadows": "Always",
+                "chunkMask": "9223372036854775807",
+                "forcedLodDistance": "Default",
+                "forceLODLevel": -1,
+                "id": "2170846059864743936",
+                "isEnabled": 1,
+                "isReplicable": 0,
+                "localTransform": {
+                  "$type": "WorldTransform",
+                  "Orientation": {
+                    "$type": "Quaternion",
+                    "i": 0,
+                    "j": 0,
+                    "k": 0,
+                    "r": 1
+                  },
+                  "Position": {
+                    "$type": "WorldPosition",
+                    "x": {
+                      "$type": "FixedPoint",
+                      "Bits": 0
+                    },
+                    "y": {
+                      "$type": "FixedPoint",
+                      "Bits": 0
+                    },
+                    "z": {
+                      "$type": "FixedPoint",
+                      "Bits": 0
+                    }
+                  }
+                },
+                "LODMode": "AlwaysVisible",
+                "mesh": {
+                  "DepotPath": {
+                    "$type": "ResourcePath",
+                    "$storage": "string",
+                    "$value": "base\\weapons\\firearms\\attachments\\scope\\w_att__scope_sniper_01\\entities\\meshes\\w_att__scope_sniper_01_01_indicator_front.mesh"
+                  },
+                  "Flags": "Default"
+                },
+                "meshAppearance": {
+                  "$type": "CName",
+                  "$storage": "string",
+                  "$value": "default"
+                },
+                "name": {
+                  "$type": "CName",
+                  "$storage": "string",
+                  "$value": "w_att__scope_sniper_01_8133"
+                },
+                "navigationImpact": {
+                  "$type": "NavGenNavigationSetting",
+                  "navmeshImpact": "Ignored"
+                },
+                "order": 0,
+                "overrideMeshNavigationImpact": 1,
+                "parentTransform": {
+                  "HandleRefId": "9"
+                },
+                "renderingPlaneAnimationParam": {
+                  "$type": "CName",
+                  "$storage": "string",
+                  "$value": "None"
+                },
+                "renderSceneLayerMask": "Default",
+                "skinning": {
+                  "HandleRefId": "10"
+                },
+                "useProxyMeshAsShadowMesh": 0,
+                "useSkinningLOD": 0,
+                "version": 1,
+                "visibilityAnimationParam": {
+                  "$type": "CName",
+                  "$storage": "string",
+                  "$value": "visibleWhenAiming"
+                }
+              },
+              {
+                "$type": "entSkinnedMeshComponent",
+                "acceptDismemberment": 1,
+                "autoHideDistance": 0,
+                "castLocalShadows": "Always",
+                "castShadows": "Always",
+                "chunkMask": "9223372036854775807",
+                "forcedLodDistance": "Default",
+                "forceLODLevel": -1,
+                "id": "2170846100683710464",
+                "isEnabled": 1,
+                "isReplicable": 0,
+                "localTransform": {
+                  "$type": "WorldTransform",
+                  "Orientation": {
+                    "$type": "Quaternion",
+                    "i": 0,
+                    "j": 0,
+                    "k": 0,
+                    "r": 1
+                  },
+                  "Position": {
+                    "$type": "WorldPosition",
+                    "x": {
+                      "$type": "FixedPoint",
+                      "Bits": 0
+                    },
+                    "y": {
+                      "$type": "FixedPoint",
+                      "Bits": 0
+                    },
+                    "z": {
+                      "$type": "FixedPoint",
+                      "Bits": 0
+                    }
+                  }
+                },
+                "LODMode": "AlwaysVisible",
+                "mesh": {
+                  "DepotPath": {
+                    "$type": "ResourcePath",
+                    "$storage": "string",
+                    "$value": "base\\weapons\\firearms\\attachments\\scope\\w_att__scope_sniper_01\\entities\\meshes\\w_att__scope_sniper_01_01_indicator_rear.mesh"
+                  },
+                  "Flags": "Default"
+                },
+                "meshAppearance": {
+                  "$type": "CName",
+                  "$storage": "string",
+                  "$value": "default"
+                },
+                "name": {
+                  "$type": "CName",
+                  "$storage": "string",
+                  "$value": "w_att__scope_sniper_01_1626"
+                },
+                "navigationImpact": {
+                  "$type": "NavGenNavigationSetting",
+                  "navmeshImpact": "Ignored"
+                },
+                "order": 0,
+                "overrideMeshNavigationImpact": 1,
+                "parentTransform": {
+                  "HandleRefId": "11"
+                },
+                "renderingPlaneAnimationParam": {
+                  "$type": "CName",
+                  "$storage": "string",
+                  "$value": "None"
+                },
+                "renderSceneLayerMask": "Default",
+                "skinning": {
+                  "HandleRefId": "12"
+                },
+                "useProxyMeshAsShadowMesh": 0,
+                "useSkinningLOD": 0,
+                "version": 1,
+                "visibilityAnimationParam": {
+                  "$type": "CName",
+                  "$storage": "string",
+                  "$value": "visibleWhenAiming"
+                }
+              },
+              {
+                "$type": "WorldWidgetComponent",
+                "cursorResource": {
+                  "DepotPath": {
+                    "$type": "ResourcePath",
+                    "$storage": "uint64",
+                    "$value": "0"
+                  },
+                  "Flags": "Default"
+                },
+                "glitchValue": 0,
+                "id": "2170879476337700864",
+                "isEnabled": 1,
+                "isReplicable": 0,
+                "itemNameToSpawn": {
+                  "$type": "CName",
+                  "$storage": "string",
+                  "$value": "None"
+                },
+                "limitedSpawnDistanceFromVehicle": 1,
+                "localTransform": {
+                  "$type": "WorldTransform",
+                  "Orientation": {
+                    "$type": "Quaternion",
+                    "i": 0,
+                    "j": 0,
+                    "k": 0,
+                    "r": 1
+                  },
+                  "Position": {
+                    "$type": "WorldPosition",
+                    "x": {
+                      "$type": "FixedPoint",
+                      "Bits": 0
+                    },
+                    "y": {
+                      "$type": "FixedPoint",
+                      "Bits": 0
+                    },
+                    "z": {
+                      "$type": "FixedPoint",
+                      "Bits": 0
+                    }
+                  }
+                },
+                "meshTargetBinding": {
+                  "HandleRefId": "13"
+                },
+                "name": {
+                  "$type": "CName",
+                  "$storage": "string",
+                  "$value": "WorldWidget0202"
+                },
+                "parentTransform": {
+                  "HandleRefId": "14"
+                },
+                "sceneWidgetProperties": {
+                  "$type": "worlduiSceneWidgetProperties",
+                  "faceVector": {
+                    "$type": "Vector3",
+                    "X": 0,
+                    "Y": 0,
+                    "Z": 0
+                  },
+                  "isAlwaysVisible": 0,
+                  "isInteractable": 0,
+                  "isInteractableFromBehind": 0,
+                  "maxInteractionDistance": 0,
+                  "overrideMaxInteractionDistance": 0,
+                  "projectionPlaneSize": {
+                    "$type": "Vector2",
+                    "X": 1,
+                    "Y": 1
+                  },
+                  "renderingPlane": "RPl_Scene",
+                  "useCustomFaceVector": 0
+                },
+                "screenAreaMultiplier": 1,
+                "screenDefinition": {
+                  "$type": "SUIScreenDefinition",
+                  "screenDefinition": {
+                    "$type": "TweakDBID",
+                    "$storage": "uint64",
+                    "$value": "0"
+                  },
+                  "style": {
+                    "$type": "TweakDBID",
+                    "$storage": "uint64",
+                    "$value": "0"
+                  }
+                },
+                "spawnDistanceOverride": -1,
+                "staticTextureResource": {
+                  "DepotPath": {
+                    "$type": "ResourcePath",
+                    "$storage": "uint64",
+                    "$value": "0"
+                  },
+                  "Flags": "Soft"
+                },
+                "textureMaxMipBias": 0,
+                "textureMinMipBias": 0,
+                "tintColor": {
+                  "$type": "Color",
+                  "Alpha": 0,
+                  "Blue": 0,
+                  "Green": 0,
+                  "Red": 0
+                },
+                "widgetResource": {
+                  "DepotPath": {
+                    "$type": "ResourcePath",
+                    "$storage": "string",
+                    "$value": "base\\gameplay\\gui\\widgets\\crosshair\\scopes\\scope_sniper_01_01_front.inkwidget"
+                  },
+                  "Flags": "Default"
+                }
+              },
+              {
+                "$type": "WorldWidgetComponent",
+                "cursorResource": {
+                  "DepotPath": {
+                    "$type": "ResourcePath",
+                    "$storage": "uint64",
+                    "$value": "0"
+                  },
+                  "Flags": "Default"
+                },
+                "glitchValue": 0,
+                "id": "2170879604800843776",
+                "isEnabled": 1,
+                "isReplicable": 0,
+                "itemNameToSpawn": {
+                  "$type": "CName",
+                  "$storage": "string",
+                  "$value": "None"
+                },
+                "limitedSpawnDistanceFromVehicle": 1,
+                "localTransform": {
+                  "$type": "WorldTransform",
+                  "Orientation": {
+                    "$type": "Quaternion",
+                    "i": 0,
+                    "j": 0,
+                    "k": 0,
+                    "r": 1
+                  },
+                  "Position": {
+                    "$type": "WorldPosition",
+                    "x": {
+                      "$type": "FixedPoint",
+                      "Bits": 0
+                    },
+                    "y": {
+                      "$type": "FixedPoint",
+                      "Bits": 0
+                    },
+                    "z": {
+                      "$type": "FixedPoint",
+                      "Bits": 0
+                    }
+                  }
+                },
+                "meshTargetBinding": {
+                  "HandleRefId": "15"
+                },
+                "name": {
+                  "$type": "CName",
+                  "$storage": "string",
+                  "$value": "WorldWidget3231"
+                },
+                "parentTransform": {
+                  "HandleRefId": "16"
+                },
+                "sceneWidgetProperties": {
+                  "$type": "worlduiSceneWidgetProperties",
+                  "faceVector": {
+                    "$type": "Vector3",
+                    "X": 0,
+                    "Y": 0,
+                    "Z": 0
+                  },
+                  "isAlwaysVisible": 0,
+                  "isInteractable": 0,
+                  "isInteractableFromBehind": 0,
+                  "maxInteractionDistance": 0,
+                  "overrideMaxInteractionDistance": 0,
+                  "projectionPlaneSize": {
+                    "$type": "Vector2",
+                    "X": 1,
+                    "Y": 1
+                  },
+                  "renderingPlane": "RPl_Scene",
+                  "useCustomFaceVector": 0
+                },
+                "screenAreaMultiplier": 1,
+                "screenDefinition": {
+                  "$type": "SUIScreenDefinition",
+                  "screenDefinition": {
+                    "$type": "TweakDBID",
+                    "$storage": "uint64",
+                    "$value": "0"
+                  },
+                  "style": {
+                    "$type": "TweakDBID",
+                    "$storage": "uint64",
+                    "$value": "0"
+                  }
+                },
+                "spawnDistanceOverride": -1,
+                "staticTextureResource": {
+                  "DepotPath": {
+                    "$type": "ResourcePath",
+                    "$storage": "uint64",
+                    "$value": "0"
+                  },
+                  "Flags": "Soft"
+                },
+                "textureMaxMipBias": 0,
+                "textureMinMipBias": 0,
+                "tintColor": {
+                  "$type": "Color",
+                  "Alpha": 0,
+                  "Blue": 0,
+                  "Green": 0,
+                  "Red": 0
+                },
+                "widgetResource": {
+                  "DepotPath": {
+                    "$type": "ResourcePath",
+                    "$storage": "string",
+                    "$value": "base\\gameplay\\gui\\widgets\\crosshair\\scopes\\scope_sniper_01_01_back.inkwidget"
+                  },
+                  "Flags": "Default"
+                }
+              },
+              {
+                "$type": "entSkinnedMeshComponent",
+                "acceptDismemberment": 1,
+                "autoHideDistance": 100,
+                "castLocalShadows": "Always",
+                "castShadows": "Always",
+                "chunkMask": "9223372036854775807",
+                "forcedLodDistance": "Default",
+                "forceLODLevel": -1,
+                "id": "3885671972415819776",
+                "isEnabled": 1,
+                "isReplicable": 0,
+                "localTransform": {
+                  "$type": "WorldTransform",
+                  "Orientation": {
+                    "$type": "Quaternion",
+                    "i": 0,
+                    "j": 0,
+                    "k": 0,
+                    "r": 1
+                  },
+                  "Position": {
+                    "$type": "WorldPosition",
+                    "x": {
+                      "$type": "FixedPoint",
+                      "Bits": 0
+                    },
+                    "y": {
+                      "$type": "FixedPoint",
+                      "Bits": 0
+                    },
+                    "z": {
+                      "$type": "FixedPoint",
+                      "Bits": 0
+                    }
+                  }
+                },
+                "LODMode": "AlwaysVisible",
+                "mesh": {
+                  "DepotPath": {
+                    "$type": "ResourcePath",
+                    "$storage": "string",
+                    "$value": "base\\weapons\\firearms\\attachments\\scope\\w_att__scope_sniper_01\\entities\\meshes\\w_att__scope_sniper_01_01_shadow.mesh"
+                  },
+                  "Flags": "Default"
+                },
+                "meshAppearance": {
+                  "$type": "CName",
+                  "$storage": "string",
+                  "$value": "default"
+                },
+                "name": {
+                  "$type": "CName",
+                  "$storage": "string",
+                  "$value": "w_att__scope_sniper_01_2582"
+                },
+                "navigationImpact": {
+                  "$type": "NavGenNavigationSetting",
+                  "navmeshImpact": "Ignored"
+                },
+                "order": 0,
+                "overrideMeshNavigationImpact": 1,
+                "parentTransform": {
+                  "HandleRefId": "17"
+                },
+                "renderingPlaneAnimationParam": {
+                  "$type": "CName",
+                  "$storage": "string",
+                  "$value": "None"
+                },
+                "renderSceneLayerMask": "Default",
+                "skinning": {
+                  "HandleRefId": "18"
+                },
+                "useProxyMeshAsShadowMesh": 0,
+                "useSkinningLOD": 0,
+                "version": 1,
+                "visibilityAnimationParam": {
+                  "$type": "CName",
+                  "$storage": "string",
+                  "$value": "None"
+                }
+              },
+              {
+                "$type": "entSkinnedMeshComponent",
+                "acceptDismemberment": 1,
+                "autoHideDistance": 0,
+                "castLocalShadows": "Always",
+                "castShadows": "Always",
+                "chunkMask": "9223372036854775807",
+                "forcedLodDistance": "Default",
+                "forceLODLevel": -1,
+                "id": "2314214551098912772",
+                "isEnabled": 1,
+                "isReplicable": 0,
+                "localTransform": {
+                  "$type": "WorldTransform",
+                  "Orientation": {
+                    "$type": "Quaternion",
+                    "i": 0,
+                    "j": 0,
+                    "k": 0,
+                    "r": 1
+                  },
+                  "Position": {
+                    "$type": "WorldPosition",
+                    "x": {
+                      "$type": "FixedPoint",
+                      "Bits": 0
+                    },
+                    "y": {
+                      "$type": "FixedPoint",
+                      "Bits": 0
+                    },
+                    "z": {
+                      "$type": "FixedPoint",
+                      "Bits": 0
+                    }
+                  }
+                },
+                "LODMode": "AlwaysVisible",
+                "mesh": {
+                  "DepotPath": {
+                    "$type": "ResourcePath",
+                    "$storage": "string",
+                    "$value": "base\\weapons\\firearms\\attachments\\scope\\w_att__scope_sniper_01\\entities\\meshes\\w_att__scope_sniper_01_01_decal_laser.mesh"
+                  },
+                  "Flags": "Default"
+                },
+                "meshAppearance": {
+                  "$type": "CName",
+                  "$storage": "string",
+                  "$value": "default"
+                },
+                "name": {
+                  "$type": "CName",
+                  "$storage": "string",
+                  "$value": "w_att__scope_sniper_01_01_decal_laser3640"
+                },
+                "navigationImpact": {
+                  "$type": "NavGenNavigationSetting",
+                  "navmeshImpact": "Ignored"
+                },
+                "order": 0,
+                "overrideMeshNavigationImpact": 1,
+                "parentTransform": {
+                  "HandleRefId": "19"
+                },
+                "renderingPlaneAnimationParam": {
+                  "$type": "CName",
+                  "$storage": "string",
+                  "$value": "None"
+                },
+                "renderSceneLayerMask": "Default",
+                "skinning": {
+                  "HandleRefId": "20"
+                },
+                "useProxyMeshAsShadowMesh": 0,
+                "useSkinningLOD": 0,
+                "version": 1,
+                "visibilityAnimationParam": {
+                  "$type": "CName",
+                  "$storage": "string",
+                  "$value": "None"
+                }
+              }
+            ],
+            "cookedDataPathOverride": {
+              "DepotPath": {
+                "$type": "ResourcePath",
+                "$storage": "uint64",
+                "$value": "0"
+              },
+              "Flags": "Soft"
+            },
+            "forcedLodDistance": 0,
+            "hitRepresentationOverrides": [],
+            "inheritedVisualTags": {
+              "$type": "redTagList",
+              "tags": []
+            },
+            "looseDependencies": [],
+            "name": {
+              "$type": "CName",
+              "$storage": "string",
+              "$value": "default"
+            },
+            "parametersBuffer": {
+              "$type": "entEntityParametersBuffer",
+              "parameterBuffers": []
+            },
+            "parentAppearance": {
+              "$type": "CName",
+              "$storage": "string",
+              "$value": "None"
+            },
+            "partsMasks": [],
+            "partsOverrides": [],
+            "partsValues": [],
+            "proxyMesh": {
+              "DepotPath": {
+                "$type": "ResourcePath",
+                "$storage": "uint64",
+                "$value": "0"
+              },
+              "Flags": "Soft"
+            },
+            "proxyMeshAppearance": {
+              "$type": "CName",
+              "$storage": "string",
+              "$value": "None"
+            },
+            "resolvedDependencies": [
+              {
+                "DepotPath": {
+                  "$type": "ResourcePath",
+                  "$storage": "string",
+                  "$value": "base\\weapons\\firearms\\attachments\\scope\\w_att__scope_sniper_01\\entities\\meshes\\w_att__scope_sniper_01_01.mesh"
+                },
+                "Flags": "Soft"
+              },
+              {
+                "DepotPath": {
+                  "$type": "ResourcePath",
+                  "$storage": "string",
+                  "$value": "base\\weapons\\firearms\\attachments\\scope\\w_att__scope_sniper_01\\entities\\meshes\\w_att__scope_sniper_01_01_cap.mesh"
+                },
+                "Flags": "Soft"
+              },
+              {
+                "DepotPath": {
+                  "$type": "ResourcePath",
+                  "$storage": "string",
+                  "$value": "base\\weapons\\firearms\\attachments\\scope\\w_att__scope_sniper_01\\entities\\meshes\\w_att__scope_sniper_01_01_tube.mesh"
+                },
+                "Flags": "Soft"
+              },
+              {
+                "DepotPath": {
+                  "$type": "ResourcePath",
+                  "$storage": "string",
+                  "$value": "base\\weapons\\firearms\\attachments\\scope\\w_att__scope_sniper_01\\entities\\meshes\\w_att__scope_sniper_01_01_indicator_front.mesh"
+                },
+                "Flags": "Soft"
+              },
+              {
+                "DepotPath": {
+                  "$type": "ResourcePath",
+                  "$storage": "string",
+                  "$value": "base\\weapons\\firearms\\attachments\\scope\\w_att__scope_sniper_01\\entities\\meshes\\w_att__scope_sniper_01_01_indicator_rear.mesh"
+                },
+                "Flags": "Soft"
+              },
+              {
+                "DepotPath": {
+                  "$type": "ResourcePath",
+                  "$storage": "string",
+                  "$value": "base\\weapons\\firearms\\attachments\\scope\\w_att__scope_sniper_01\\entities\\meshes\\w_att__scope_sniper_01_01_shadow.mesh"
+                },
+                "Flags": "Soft"
+              },
+              {
+                "DepotPath": {
+                  "$type": "ResourcePath",
+                  "$storage": "string",
+                  "$value": "base\\weapons\\firearms\\attachments\\scope\\w_att__scope_sniper_01\\entities\\meshes\\w_att__scope_sniper_01_01_decal_laser.mesh"
+                },
+                "Flags": "Soft"
+              }
+            ],
+            "visualTags": {
+              "$type": "redTagList",
+              "tags": []
+            }
+          }
+        }
+      ],
+      "baseEntity": {
+        "DepotPath": {
+          "$type": "ResourcePath",
+          "$storage": "uint64",
+          "$value": "0"
+        },
+        "Flags": "Soft"
+      },
+      "baseEntityType": {
+        "$type": "CName",
+        "$storage": "string",
+        "$value": "Attachment"
+      },
+      "baseType": {
+        "$type": "CName",
+        "$storage": "string",
+        "$value": "None"
+      },
+      "censorshipMapping": [],
+      "commonCookData": null,
+      "cookingPlatform": "PLATFORM_PC",
+      "DismEffects": [],
+      "DismWoundConfig": {
+        "$type": "entdismembermentWoundsConfigSet",
+        "Configs": [
+          {
+            "HandleId": "239",
+            "Data": {
+              "$type": "entdismembermentWoundConfigContainer",
+              "AppearanceName": {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "breakthrough"
+              },
+              "Wounds": []
+            }
+          },
+          {
+            "HandleId": "240",
+            "Data": {
+              "$type": "entdismembermentWoundConfigContainer",
+              "AppearanceName": {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "buck"
+              },
+              "Wounds": []
+            }
+          },
+          {
+            "HandleId": "241",
+            "Data": {
+              "$type": "entdismembermentWoundConfigContainer",
+              "AppearanceName": {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "default"
+              },
+              "Wounds": []
+            }
+          },
+          {
+            "HandleId": "242",
+            "Data": {
+              "$type": "entdismembermentWoundConfigContainer",
+              "AppearanceName": {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "military1"
+              },
+              "Wounds": []
+            }
+          },
+          {
+            "HandleId": "243",
+            "Data": {
+              "$type": "entdismembermentWoundConfigContainer",
+              "AppearanceName": {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "military2"
+              },
+              "Wounds": []
+            }
+          },
+          {
+            "HandleId": "244",
+            "Data": {
+              "$type": "entdismembermentWoundConfigContainer",
+              "AppearanceName": {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "military_1"
+              },
+              "Wounds": []
+            }
+          },
+          {
+            "HandleId": "245",
+            "Data": {
+              "$type": "entdismembermentWoundConfigContainer",
+              "AppearanceName": {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "military_2"
+              },
+              "Wounds": []
+            }
+          },
+          {
+            "HandleId": "246",
+            "Data": {
+              "$type": "entdismembermentWoundConfigContainer",
+              "AppearanceName": {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "neon1"
+              },
+              "Wounds": []
+            }
+          },
+          {
+            "HandleId": "247",
+            "Data": {
+              "$type": "entdismembermentWoundConfigContainer",
+              "AppearanceName": {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "neon2"
+              },
+              "Wounds": []
+            }
+          },
+          {
+            "HandleId": "248",
+            "Data": {
+              "$type": "entdismembermentWoundConfigContainer",
+              "AppearanceName": {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "neon_1"
+              },
+              "Wounds": []
+            }
+          },
+          {
+            "HandleId": "249",
+            "Data": {
+              "$type": "entdismembermentWoundConfigContainer",
+              "AppearanceName": {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "neon_2"
+              },
+              "Wounds": []
+            }
+          },
+          {
+            "HandleId": "250",
+            "Data": {
+              "$type": "entdismembermentWoundConfigContainer",
+              "AppearanceName": {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "panam"
+              },
+              "Wounds": []
+            }
+          },
+          {
+            "HandleId": "251",
+            "Data": {
+              "$type": "entdismembermentWoundConfigContainer",
+              "AppearanceName": {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "pimp1"
+              },
+              "Wounds": []
+            }
+          },
+          {
+            "HandleId": "252",
+            "Data": {
+              "$type": "entdismembermentWoundConfigContainer",
+              "AppearanceName": {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "pimp2"
+              },
+              "Wounds": []
+            }
+          },
+          {
+            "HandleId": "253",
+            "Data": {
+              "$type": "entdismembermentWoundConfigContainer",
+              "AppearanceName": {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "pimp_1"
+              },
+              "Wounds": []
+            }
+          },
+          {
+            "HandleId": "254",
+            "Data": {
+              "$type": "entdismembermentWoundConfigContainer",
+              "AppearanceName": {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "pimp_2"
+              },
+              "Wounds": []
+            }
+          }
+        ]
+      },
+      "forceCompileProxy": 0,
+      "generatePlayerBlockingCollisionForProxy": 0,
+      "partType": {
+        "$type": "CName",
+        "$storage": "string",
+        "$value": "Scope"
+      },
+      "preset": {
+        "$type": "CName",
+        "$storage": "string",
+        "$value": "None"
+      },
+      "proxyPolyCount": 1400,
+      "Wounds": []
+    },
+    "EmbeddedFiles": []
+  }
+}

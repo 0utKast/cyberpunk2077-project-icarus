@@ -1,0 +1,513 @@
+# Proyecto Ícaro (Project Icarus) — TweakXL Definitions
+
+Items.IcarusGravFieldUIData:
+  $type: gamedataGameplayLogicPackageUIData_Record
+  localizedDescription: LocKey#icarus_implant_ability
+
+Items.IcarusGravFieldLogicPackage:
+  $type: gamedataGameplayLogicPackage_Record
+  UIData: Items.IcarusGravFieldUIData
+  stats:
+    - $type: gamedataConstantStatModifier_Record
+      modifierType: Additive
+      statType: BaseStats.FallDamageReduction
+      value: 1.0
+
+Items.IcarusGravFieldImplant:
+  $base: Items.AdvancedNervousSystemModule
+  displayName: LocKey#icarus_implant_name
+  localizedDescription: LocKey#icarus_implant_lore
+  iconPath: cw_nervoussystem_kerenzikov
+  quality: Quality.Legendary
+  variants:
+    - Variants.Humanity8Cost
+  tags:
+    - !append-once IconicWeapon
+  OnEquip:
+    - !append-once Items.IcarusGravFieldLogicPackage
+  statModifiers:
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Additive
+      statType: BaseStats.IsItemIconic
+      value: 1.0
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Additive
+      statType: BaseStats.Armor
+      value: 80.0
+
+Vendors.IcarusViktorStockItem:
+  $type: gamedataVendorItem_Record
+  item: Items.IcarusGravFieldImplant
+  quantity:
+    - Vendors.Always_Present
+
+Vendors.wat_lch_ripperdoc_01:
+  itemStock:
+    - !append-once Vendors.IcarusViktorStockItem
+
+AttachmentSlots.IcarusHead:
+  $type: gamedataAttachmentSlot_Record
+  entitySlotName: Head
+  localizedName: ''
+
+Character.Player_Puppet_Base:
+  attachmentSlots:
+    - !append-once AttachmentSlots.IcarusHead
+
+Items.IcarusTppHead:
+  $base: Items.PlayerMaTppHead
+  entityName: icarus_tpp_head
+  appearanceName: default
+  appearanceSuffixes: []
+  placementSlots:
+    - AttachmentSlots.IcarusHead
+  tags:
+    - !append-once TppHead
+    - !append-once HideInUI
+    - !append-once SkipActivityLog
+    - !append-once DontShowLooted
+
+Items.IcarusFppHead:
+  $base: Items.PlayerMaTppHead
+  entityName: icarus_fpp_head
+  appearanceName: default
+  appearanceSuffixes: []
+  placementSlots:
+    - AttachmentSlots.IcarusHead
+  tags:
+    - !append-once TppHead
+    - !append-once HideInUI
+    - !append-once SkipActivityLog
+    - !append-once DontShowLooted
+
+Items.IcarusAerialCarbineBlueprint_Mod2:
+  $type: gamedataItemBlueprintElement_Record
+  slot: AttachmentSlots.Power_AR_SMG_LMG_WeaponMod2
+  childElements: []
+
+Items.IcarusAerialCarbineBlueprint_Mod1:
+  $type: gamedataItemBlueprintElement_Record
+  slot: AttachmentSlots.Power_AR_SMG_LMG_WeaponMod1
+  childElements: []
+
+Items.IcarusAerialCarbineBlueprint_Iconic:
+  $type: gamedataItemBlueprintElement_Record
+  slot: AttachmentSlots.IconicWeaponModLegendary
+  childElements: []
+
+Items.IcarusAerialCarbineBlueprint_Muzzle:
+  $type: gamedataItemBlueprintElement_Record
+  slot: AttachmentSlots.PowerModule
+  childElements: []
+
+Items.IcarusAerialCarbineBlueprint_Scope:
+  $type: gamedataItemBlueprintElement_Record
+  slot: AttachmentSlots.Scope
+  childElements: []
+
+Items.IcarusAerialCarbineBlueprint_MagEmpty:
+  $type: gamedataItemBlueprintElement_Record
+  slot: AttachmentSlots.MagazineEmpty
+  childElements: []
+
+Items.IcarusAerialCarbineBlueprint_Mag:
+  $type: gamedataItemBlueprintElement_Record
+  slot: AttachmentSlots.Magazine
+  childElements: []
+
+Items.IcarusAerialCarbineBlueprint_Barrel:
+  $type: gamedataItemBlueprintElement_Record
+  slot: AttachmentSlots.Barrel
+  childElements: []
+
+Items.IcarusAerialCarbineBlueprint_Root:
+  $type: gamedataItemBlueprintElement_Record
+  slot: AttachmentSlots.Receiver
+  childElements:
+    - Items.IcarusAerialCarbineBlueprint_Barrel
+    - Items.IcarusAerialCarbineBlueprint_Mag
+    - Items.IcarusAerialCarbineBlueprint_MagEmpty
+    - Items.IcarusAerialCarbineBlueprint_Scope
+    - Items.IcarusAerialCarbineBlueprint_Muzzle
+    - Items.IcarusAerialCarbineBlueprint_Iconic
+    - Items.IcarusAerialCarbineBlueprint_Mod1
+    - Items.IcarusAerialCarbineBlueprint_Mod2
+
+Items.IcarusAerialCarbineBlueprint:
+  $type: gamedataItemBlueprint_Record
+  rootElement: Items.IcarusAerialCarbineBlueprint_Root
+
+Items.IcarusValkyrie9_Base1:
+  $base: Items.w_rifle_assault__tsunami_kyubi__base1
+  appearanceResourceName: icarus_valkyrie9_base1_app
+
+Items.IcarusValkyrie9_Mag:
+  $base: Items.w_rifle_assault__tsunami_kyubi__mag_std
+  appearanceResourceName: icarus_valkyrie9_mag_app
+
+Items.IcarusValkyrie9_MagEmpty:
+  $base: Items.w_rifle_assault__tsunami_kyubi__mag_stdr
+  appearanceResourceName: icarus_valkyrie9_mag_empty_app
+
+Items.IcarusAerialScope:
+  $base: Items.w_att_scope_sniper_01
+  displayName: LocKey#icarus_scope_name
+  localizedDescription: LocKey#icarus_scope_lore
+  quality: Quality.Legendary
+  appearanceResourceName: icarus_valkyrie9_scope_app
+  placementSlots:
+    - AttachmentSlots.Scope
+  tags:
+    - !append-once LongScope
+    - !append-once ShortScope
+    - !append-once SniperScope
+  statModifiers:
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Additive
+      statType: BaseStats.ZoomLevel
+      value: 2.5
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Multiplier
+      statType: BaseStats.AimInTime
+      value: 0.80
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Multiplier
+      statType: BaseStats.EffectiveRange
+      value: 1.35
+
+Items.IcarusAerialSilencer:
+  $base: Items.w_silencer_04
+  displayName: LocKey#icarus_silencer_name
+  localizedDescription: LocKey#icarus_silencer_lore
+  quality: Quality.Legendary
+  appearanceResourceName: icarus_valkyrie9_silencer_app
+  placementSlots:
+    - AttachmentSlots.PowerModule
+  statModifiers:
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Multiplier
+      statType: BaseStats.WeaponNoise
+      value: 0.0
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Additive
+      statType: BaseStats.HeadshotDamageMultiplier
+      value: 0.35
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Multiplier
+      statType: BaseStats.DamagePerHit
+      value: 1.15
+
+Items.IcarusAerialCarbineIconicAbility:
+  $base: Items.IconicWeaponModAbilityBase
+  UIData:
+    $type: gamedataGameplayLogicPackageUIData_Record
+    localizedDescription: LocKey#icarus_carbine_ability
+
+Items.IcarusAerialCarbineIconicMod:
+  $base: Items.IconicWeaponModBase
+  OnAttach:
+    - Items.IcarusAerialCarbineIconicAbility
+  statModifiers:
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Multiplier
+      statType: BaseStats.DamagePerHit
+      value: 2.35
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Additive
+      statType: BaseStats.HeadshotDamageMultiplier
+      value: 1.15
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Additive
+      statType: BaseStats.CritChance
+      value: 30.0
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Additive
+      statType: BaseStats.CritDamage
+      value: 50.0
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Additive
+      statType: BaseStats.ArmorPenetrationBonus
+      value: 0.35
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Multiplier
+      statType: BaseStats.EffectiveRange
+      value: 2.2
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Multiplier
+      statType: BaseStats.MaximumRange
+      value: 2.2
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Multiplier
+      statType: BaseStats.Sway
+      value: 0.0
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Multiplier
+      statType: BaseStats.SwayCenterMaximumAngleOffset
+      value: 0.0
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Multiplier
+      statType: BaseStats.SwaySideMaximumAngleDistance
+      value: 0.0
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Multiplier
+      statType: BaseStats.RecoilKickMax
+      value: 0.28
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Multiplier
+      statType: BaseStats.RecoilKickMin
+      value: 0.28
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Multiplier
+      statType: BaseStats.RecoilKickMaxADS
+      value: 0.28
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Multiplier
+      statType: BaseStats.RecoilKickMinADS
+      value: 0.28
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Multiplier
+      statType: BaseStats.SpreadAdsDefaultX
+      value: 0.08
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Multiplier
+      statType: BaseStats.SpreadAdsDefaultY
+      value: 0.08
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Multiplier
+      statType: BaseStats.SpreadAdsMaxX
+      value: 0.08
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Multiplier
+      statType: BaseStats.SpreadAdsMaxY
+      value: 0.08
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Multiplier
+      statType: BaseStats.AimInTime
+      value: 0.75
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Multiplier
+      statType: BaseStats.ReloadTime
+      value: 0.80
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Additive
+      statType: BaseStats.MagazineCapacity
+      value: 4.0
+
+Items.IcarusAerialCarbine:
+  $base: Items.Preset_Kyubi_Default
+  displayName: LocKey#icarus_carbine_name
+  localizedDescription: LocKey#icarus_carbine_lore
+  quality: Quality.Legendary
+  iconPath: weapon_Preset_Kyubi_Default_None__Military
+  appearanceResourceName: icarus_valkyrie9_app
+  appearanceName: default
+  blueprint: Items.IcarusAerialCarbineBlueprint
+  tags:
+    - !append-once IconicWeapon
+    - !append-once IcarusAerialWeapon
+  statModifiers:
+    - !append-once Quality.IconicItem
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Additive
+      statType: BaseStats.IsItemIconic
+      value: 1.0
+  statModifierGroups:
+    - !remove Items.QualityRandomization
+    - !remove Items.ItemPlusRandomizer_MaxQuality
+    - !remove Items.ItemPlusRandomizer_Below_MaxQuality
+    - !remove Items.WeaponModsWeights_On_Tier2Plus
+    - !remove Items.WeaponModsWeights_On_Tier3Plus
+    - !remove Items.WeaponModsWeights_On_Tier4Plus
+    - !remove Items.WeaponModsWeights_On_Tier5Plus
+    - !remove Items.WeaponModsWeights_On_Tier5PlusPlus
+    - !append-once Items.IconicQualityRandomization
+  slotPartListPreset:
+    - $type: gamedataSlotItemPartPreset_Record
+      slot: AttachmentSlots.Receiver
+      itemPartPreset: Items.w_rifle_assault__tsunami_kyubi__rcv1
+    - $type: gamedataSlotItemPartPreset_Record
+      slot: AttachmentSlots.Barrel
+      itemPartPreset: Items.IcarusValkyrie9_Base1
+    - $type: gamedataSlotItemPartPreset_Record
+      slot: AttachmentSlots.Magazine
+      itemPartPreset: Items.IcarusValkyrie9_Mag
+    - $type: gamedataSlotItemPartPreset_Record
+      slot: AttachmentSlots.MagazineEmpty
+      itemPartPreset: Items.IcarusValkyrie9_MagEmpty
+    - $type: gamedataSlotItemPartPreset_Record
+      slot: AttachmentSlots.Scope
+      itemPartPreset: Items.IcarusAerialScope
+    - $type: gamedataSlotItemPartPreset_Record
+      slot: AttachmentSlots.PowerModule
+      itemPartPreset: Items.IcarusAerialSilencer
+    - $type: gamedataSlotItemPartPreset_Record
+      slot: AttachmentSlots.IconicWeaponModLegendary
+      itemPartPreset: Items.IcarusAerialCarbineIconicMod
+
+Items.IcarusAerialSniperIconicAbility:
+  $base: Items.IconicWeaponModAbilityBase
+  UIData:
+    $type: gamedataGameplayLogicPackageUIData_Record
+    localizedDescription: LocKey#icarus_sniper_ability
+
+Items.IcarusAerialSniperIconicMod:
+  $base: Items.IconicWeaponModBase
+  OnAttach:
+    - Items.IcarusAerialSniperIconicAbility
+
+Items.IcarusAerialSniper:
+  $base: Items.Preset_Grad_Panam
+  displayName: LocKey#icarus_sniper_name
+  localizedDescription: LocKey#icarus_sniper_lore
+  quality: Quality.Legendary
+  tags:
+    - !append-once IconicWeapon
+    - !append-once IcarusAerialWeapon
+
+Vendors.IcarusAerialCarbineStockItem:
+  $type: gamedataVendorItem_Record
+  item: Items.IcarusAerialCarbine
+  quantity:
+    - Vendors.Always_Present
+
+Items.IcarusAerialArmCannonUIData:
+  $type: gamedataGameplayLogicPackageUIData_Record
+  localizedDescription: LocKey#icarus_armcannon_ability
+
+Items.IcarusAerialArmCannonLogicPackage:
+  $type: gamedataGameplayLogicPackage_Record
+  UIData: Items.IcarusAerialArmCannonUIData
+  stats:
+    - $type: gamedataConstantStatModifier_Record
+      modifierType: Additive
+      statType: BaseStats.ProjectileLauncherMaxCharges
+      value: 2.0
+    - $type: gamedataConstantStatModifier_Record
+      modifierType: Multiplier
+      statType: BaseStats.ProjectileLauncherRechargeDuration
+      value: 0.45
+    - $type: gamedataConstantStatModifier_Record
+      modifierType: Additive
+      statType: BaseStats.ProjectileLauncherChargesRegenMult
+      value: 0.50
+    - $type: gamedataConstantStatModifier_Record
+      modifierType: Additive
+      statType: BaseStats.Armor
+      value: 45.0
+
+Attacks.IcarusArmCannonEMPQuick:
+  $base: Attacks.EMPProjectile
+  range: 5.5
+  statModifiers:
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Multiplier
+      statType: BaseStats.ElectricDamage
+      value: 3.20
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Additive
+      statType: BaseStats.ElectricDamage
+      value: 180.0
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Additive
+      statType: BaseStats.PhysicalDamage
+      value: 90.0
+
+Attacks.IcarusArmCannonEMPCharged:
+  $base: Attacks.EMPProjectileCharged
+  range: 6.5
+  statModifiers:
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Multiplier
+      statType: BaseStats.ElectricDamage
+      value: 2.80
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Additive
+      statType: BaseStats.ElectricDamage
+      value: 140.0
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Additive
+      statType: BaseStats.PhysicalDamage
+      value: 70.0
+
+Items.IcarusAerialArmCannon:
+  $base: Items.AdvancedProjectileLauncherElectricLegendary
+  displayName: LocKey#icarus_armcannon_name
+  localizedDescription: LocKey#icarus_armcannon_lore
+  iconPath: cw_arms_projectilelauncher
+  quality: Quality.Legendary
+  variants:
+    - Variants.Humanity8Cost
+  tags:
+    - !append-once IconicWeapon
+    - !append-once IcarusAerialWeapon
+    - !append-once IcarusArmCannon
+  OnEquip:
+    - !append-once Items.IcarusAerialArmCannonLogicPackage
+  statModifiers:
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Additive
+      statType: BaseStats.IsItemIconic
+      value: 1.0
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Multiplier
+      statType: BaseStats.ChargeTime
+      value: 0.70
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Multiplier
+      statType: BaseStats.EffectiveRange
+      value: 2.0
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Multiplier
+      statType: BaseStats.ProjectileLauncherQualityMult
+      value: 2.0
+
+Vendors.IcarusAerialArmCannonStockItem:
+  $type: gamedataVendorItem_Record
+  item: Items.IcarusAerialArmCannon
+  quantity:
+    - Vendors.Always_Present
+
+Vendors.wat_lch_ripperdoc_01:
+  itemStock:
+    - !append-once Vendors.IcarusAerialCarbineStockItem
+    - !append-once Vendors.IcarusAerialArmCannonStockItem

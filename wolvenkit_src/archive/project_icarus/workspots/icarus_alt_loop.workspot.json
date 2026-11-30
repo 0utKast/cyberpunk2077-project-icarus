@@ -1,0 +1,485 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.1.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-11-29T08:46:34.4323664Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "project_icarus\\workspots\\icarus_alt_loop.workspot"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "workWorkspotResource",
+      "additionalAnimDatabases": [],
+      "animFeatures": [
+        {
+          "$type": "animAnimFeatureEntry",
+          "className": {
+            "$type": "CName",
+            "$storage": "string",
+            "$value": "animAnimFeatureUpdateWorkspot"
+          },
+          "debugEnabled": 0,
+          "forceAllocate": 0,
+          "name": {
+            "$type": "CName",
+            "$storage": "string",
+            "$value": "UpdateWorkspot"
+          }
+        }
+      ],
+      "cookingPlatform": "PLATFORM_PC",
+      "hackAlwaysSample": 0,
+      "hasMixerSlot": 0,
+      "isPaused": 0,
+      "jsonFilesDirectory": "",
+      "nodesToInit": [
+        {
+          "HandleId": "0",
+          "Data": {
+            "$type": "animAnimNode_Root",
+            "debugName": {
+              "$type": "CName",
+              "$storage": "string",
+              "$value": "None"
+            },
+            "id": 4294967295,
+            "nodes": [
+              {
+                "HandleId": "1",
+                "Data": {
+                  "$type": "animAnimNode_Output",
+                  "debugName": {
+                    "$type": "CName",
+                    "$storage": "string",
+                    "$value": "None"
+                  },
+                  "id": 4294967295,
+                  "node": {
+                    "$type": "animPoseLink",
+                    "node": {
+                      "HandleId": "2",
+                      "Data": {
+                        "$type": "animAnimNode_WorkspotHub",
+                        "additionalLinkIds": [],
+                        "additionalLinks": [],
+                        "animLoopEventName": {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "None"
+                        },
+                        "debugName": {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "None"
+                        },
+                        "emotionalExpression": {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "None"
+                        },
+                        "eventFilterType": "Default",
+                        "facialIdleFemaleAnimation": {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "idle__neutral__female"
+                        },
+                        "facialIdleKey_FemaleAnimation": {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "None"
+                        },
+                        "facialIdleKey_MaleAnimation": {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "None"
+                        },
+                        "facialIdleMaleAnimation": {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "idle__neutral__male"
+                        },
+                        "facialKeyWeight": 1,
+                        "id": 4294967295,
+                        "isCoverHubHack": 0,
+                        "mainEmotionalState": {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "None"
+                        },
+                        "poseInfoLogger": null,
+                        "visAxes": 0,
+                        "visMask": null,
+                        "visNames": 0,
+                        "visPostPose": 0,
+                        "visPostPoseColor": {
+                          "$type": "Color",
+                          "Alpha": 0,
+                          "Blue": 0,
+                          "Green": 0,
+                          "Red": 0
+                        },
+                        "visPrePose": 0,
+                        "visPrePoseColor": {
+                          "$type": "Color",
+                          "Alpha": 0,
+                          "Blue": 0,
+                          "Green": 0,
+                          "Red": 0
+                        },
+                        "visRigPartMask": {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "None"
+                        },
+                        "visWhenActive": 0
+                      }
+                    }
+                  },
+                  "poseInfoLogger": null,
+                  "visAxes": 0,
+                  "visMask": null,
+                  "visNames": 0,
+                  "visPostPose": 0,
+                  "visPostPoseColor": {
+                    "$type": "Color",
+                    "Alpha": 0,
+                    "Blue": 0,
+                    "Green": 0,
+                    "Red": 0
+                  },
+                  "visPrePose": 0,
+                  "visPrePoseColor": {
+                    "$type": "Color",
+                    "Alpha": 0,
+                    "Blue": 0,
+                    "Green": 0,
+                    "Red": 0
+                  },
+                  "visRigPartMask": {
+                    "$type": "CName",
+                    "$storage": "string",
+                    "$value": "None"
+                  },
+                  "visWhenActive": 0
+                }
+              }
+            ],
+            "outputNode": {
+              "$type": "animPoseLink",
+              "node": null
+            },
+            "poseInfoLogger": null,
+            "visAxes": 0,
+            "visMask": null,
+            "visNames": 0,
+            "visPostPose": 0,
+            "visPostPoseColor": {
+              "$type": "Color",
+              "Alpha": 0,
+              "Blue": 0,
+              "Green": 0,
+              "Red": 0
+            },
+            "visPrePose": 0,
+            "visPrePoseColor": {
+              "$type": "Color",
+              "Alpha": 0,
+              "Blue": 0,
+              "Green": 0,
+              "Red": 0
+            },
+            "visRigPartMask": {
+              "$type": "CName",
+              "$storage": "string",
+              "$value": "None"
+            },
+            "visWhenActive": 0
+          }
+        },
+        {
+          "HandleRefId": "1"
+        },
+        {
+          "HandleRefId": "2"
+        }
+      ],
+      "oneFrameToggle": 0,
+      "rootNode": {
+        "HandleRefId": "0"
+      },
+      "staticCommandsRig": {
+        "DepotPath": {
+          "$type": "ResourcePath",
+          "$storage": "uint64",
+          "$value": "0"
+        },
+        "Flags": "Default"
+      },
+      "timeDeltaMultiplier": 1,
+      "useAnimCommands": 0,
+      "useAnimCommandsForCrowd": 0,
+      "useAnimStaticCommands": 0,
+      "useLunaticMode": 0,
+      "variables": {
+        "HandleId": "3",
+        "Data": {
+          "$type": "animAnimVariableContainer",
+          "boolVariables": [],
+          "floatVariables": [],
+          "intVariables": [],
+          "quaternionVariables": [],
+          "transformVariables": [],
+          "vectorVariables": []
+        }
+      },
+      "workspotTree": {
+        "HandleId": "4",
+        "Data": {
+          "$type": "workWorkspotTree",
+          "animGraphSlotName": {
+            "$type": "CName",
+            "$storage": "string",
+            "$value": "WORKSPOT"
+          },
+          "autoTransitionBlendTime": 0.5,
+          "blacklistVisualTags": {
+            "$type": "redTagList",
+            "tags": [
+              {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "Chubby"
+              },
+              {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "Fat"
+              }
+            ]
+          },
+          "blendOutTime": 0,
+          "censorshipFlags": "0",
+          "customTransitionAnims": [],
+          "disableAutoAnimsetGeneraion": 0,
+          "dontInjectWorkspotGraph": 0,
+          "finalAnimsets": [
+            {
+              "$type": "workWorkspotAnimsetEntry",
+              "animations": {
+                "$type": "animAnimSetup",
+                "cinematics": [
+                  {
+                    "$type": "animAnimSetupEntry",
+                    "animSet": {
+                      "DepotPath": {
+                        "$type": "ResourcePath",
+                        "$storage": "string",
+                        "$value": "base\\animations\\npc\\main_characters\\alt\\interacive_scene\\alt__stand__2h_on_sides__01.anims"
+                      },
+                      "Flags": "Default"
+                    },
+                    "priority": 200,
+                    "variableNames": []
+                  }
+                ],
+                "gameplay": [],
+                "hash": "10510221839779722471"
+              },
+              "loadingHandles": [
+                {
+                  "DepotPath": {
+                    "$type": "ResourcePath",
+                    "$storage": "string",
+                    "$value": "base\\animations\\npc\\main_characters\\alt\\interacive_scene\\alt__stand__2h_on_sides__01.anims"
+                  },
+                  "Flags": "Default"
+                }
+              ],
+              "rig": {
+                "DepotPath": {
+                  "$type": "ResourcePath",
+                  "$storage": "string",
+                  "$value": "base\\characters\\base_entities\\woman_base\\woman_base.rig"
+                },
+                "Flags": "Soft"
+              }
+            }
+          ],
+          "frezeAtTheLastFrame_UseWithCaution": 0,
+          "globalProps": [],
+          "idCounter": 21,
+          "inertializationDurationEnter": 0.5,
+          "inertializationDurationExitForced": 0.200000003,
+          "inertializationDurationExitNatural": 0.5,
+          "initialActions": [],
+          "initialCanUseExits": 1,
+          "itemsPolicy": "ItemPolicy_SpawnItemOnIdleChange, ItemPolicy_DespawnItemOnIdleChange, ItemPolicy_DespawnItemOnReaction",
+          "propsPlaySyncAnim": 0,
+          "rootEntry": {
+            "HandleId": "7",
+            "Data": {
+              "$type": "workSequence",
+              "category": "Any",
+              "disableAutoTransition": 0,
+              "flags": 0,
+              "id": {
+                "$type": "workWorkEntryId",
+                "id": 1
+              },
+              "idleAnim": {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "None"
+              },
+              "list": [
+                {
+                  "HandleId": "8",
+                  "Data": {
+                    "$type": "workSequence",
+                    "category": "Any",
+                    "disableAutoTransition": 0,
+                    "flags": 0,
+                    "id": {
+                      "$type": "workWorkEntryId",
+                      "id": 2
+                    },
+                    "idleAnim": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "alt__flies__2h_on_sides__01"
+                    },
+                    "list": [
+                      {
+                        "HandleId": "9",
+                        "Data": {
+                          "$type": "workRandomList",
+                          "disableAutoTransition": 0,
+                          "dontRepeatLastAnims": 1,
+                          "flags": 0,
+                          "id": {
+                            "$type": "workWorkEntryId",
+                            "id": 3
+                          },
+                          "idleAnim": {
+                            "$type": "CName",
+                            "$storage": "string",
+                            "$value": "None"
+                          },
+                          "list": [
+                            {
+                              "HandleId": "5",
+                              "Data": {
+                                "$type": "workAnimClip",
+                                "animName": {
+                                  "$type": "CName",
+                                  "$storage": "string",
+                                  "$value": "alt__flies__2h_on_sides__01"
+                                },
+                                "blendOutTime": 0.5,
+                                "flags": 2,
+                                "id": {
+                                  "$type": "workWorkEntryId",
+                                  "id": 4
+                                }
+                              }
+                            }
+                          ],
+                          "maxClips": 2,
+                          "minClips": 1,
+                          "pauseBetweenLength": 1.2,
+                          "pauseBlendOutTime": 0.5,
+                          "pauseLengthDeviation": 0.6,
+                          "weights": [
+                            1.0
+                          ]
+                        }
+                      }
+                    ],
+                    "loopInfinitely": 1,
+                    "previousLoopInfinitely": 1
+                  }
+                },
+                {
+                  "HandleId": "10",
+                  "Data": {
+                    "$type": "workRandomList",
+                    "disableAutoTransition": 0,
+                    "dontRepeatLastAnims": 1,
+                    "flags": 0,
+                    "id": {
+                      "$type": "workWorkEntryId",
+                      "id": 20
+                    },
+                    "idleAnim": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "alt__flies__2h_on_sides__01"
+                    },
+                    "list": [
+                      {
+                        "HandleId": "6",
+                        "Data": {
+                          "$type": "workAnimClip",
+                          "animName": {
+                            "$type": "CName",
+                            "$storage": "string",
+                            "$value": "alt__flies__2h_on_sides__01"
+                          },
+                          "blendOutTime": 0.5,
+                          "flags": 2,
+                          "id": {
+                            "$type": "workWorkEntryId",
+                            "id": 21
+                          }
+                        }
+                      }
+                    ],
+                    "maxClips": 1,
+                    "minClips": 1,
+                    "pauseBetweenLength": 0.0,
+                    "pauseBlendOutTime": 0.5,
+                    "pauseLengthDeviation": 0.0,
+                    "weights": [
+                      1.0
+                    ]
+                  }
+                }
+              ],
+              "loopInfinitely": 1,
+              "previousLoopInfinitely": 1
+            }
+          },
+          "sequencesTimeLimit": 1,
+          "snapToTerrain": 0,
+          "statusEffectID": {
+            "$type": "TweakDBID",
+            "$storage": "uint64",
+            "$value": "0"
+          },
+          "tags": {
+            "$type": "redTagList",
+            "tags": []
+          },
+          "unmountBodyCarry": 1,
+          "useTimeLimitForSequences": 0,
+          "whitelistVisualTags": {
+            "$type": "redTagList",
+            "tags": []
+          },
+          "workspotRig": {
+            "DepotPath": {
+              "$type": "ResourcePath",
+              "$storage": "uint64",
+              "$value": "0"
+            },
+            "Flags": "Soft"
+          }
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

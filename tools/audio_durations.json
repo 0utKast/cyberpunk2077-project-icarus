@@ -1,0 +1,604 @@
+{
+  "voices": {
+    "icarus_p0_call_salgado_01": {
+      "en": 10.92,
+      "es": 9.68,
+      "max": 10.92
+    },
+    "icarus_p0_call_v_01": {
+      "en_fem": 6.96,
+      "es_fem": 6.92,
+      "en_male": 5.8,
+      "es_male": 6.6,
+      "max": 6.96
+    },
+    "icarus_p0_call_salgado_02": {
+      "en": 8.48,
+      "es": 11.25,
+      "max": 11.25
+    },
+    "icarus_p0_call_v_ask_why": {
+      "en_fem": 4.66,
+      "es_fem": 5.25,
+      "en_male": 4.72,
+      "es_male": 4.98,
+      "max": 5.25
+    },
+    "icarus_p0_call_salgado_ans_why": {
+      "en": 10.04,
+      "es": 8.58,
+      "max": 10.04
+    },
+    "icarus_p0_call_v_ask_2022": {
+      "en_fem": 6.61,
+      "es_fem": 7.72,
+      "en_male": 6.18,
+      "es_male": 7.06,
+      "max": 7.72
+    },
+    "icarus_p0_call_salgado_ans_2022": {
+      "en": 10.5,
+      "es": 10.53,
+      "max": 10.53
+    },
+    "icarus_p0_call_v_accept": {
+      "en_fem": 5.87,
+      "es_fem": 6.76,
+      "en_male": 6.42,
+      "es_male": 6.28,
+      "max": 6.76
+    },
+    "icarus_p0_call_salgado_accept": {
+      "en": 8.8,
+      "es": 8.24,
+      "max": 8.8
+    },
+    "icarus_a1_s1_narrator_01": {
+      "es": 25.89,
+      "max": 25.89,
+      "en": 21.41
+    },
+    "icarus_a1_s1_dante_intro": {
+      "es": 23.63,
+      "max": 23.63,
+      "en": 19.92
+    },
+    "icarus_a1_s1_v_ask_merc": {
+      "es_fem": 9.8,
+      "es_male": 9.24,
+      "max": 9.8,
+      "en_fem": 8.58,
+      "en_male": 8.34
+    },
+    "icarus_a1_s1_dante_ans_merc": {
+      "es": 25.36,
+      "max": 25.36,
+      "en": 17.33
+    },
+    "icarus_a1_s1_v_ask_krash": {
+      "es_fem": 6.36,
+      "es_male": 6.12,
+      "max": 6.66,
+      "en_fem": 6.66,
+      "en_male": 6.52
+    },
+    "icarus_a1_s1_dante_ans_krash": {
+      "es": 24.45,
+      "max": 24.45,
+      "en": 22.0
+    },
+    "icarus_a1_s1_v_go_workshop": {
+      "es_fem": 7.8,
+      "es_male": 7.24,
+      "max": 7.8,
+      "en_fem": 7.2,
+      "en_male": 7.01
+    },
+    "icarus_a1_s1_dante_go_workshop": {
+      "es": 11.62,
+      "max": 11.62,
+      "en": 11.17
+    },
+    "icarus_a1_s2_salgado_intro": {
+      "es": 23.8,
+      "max": 23.8,
+      "en": 22.99
+    },
+    "icarus_a1_s2_v_intro": {
+      "es_fem": 15.88,
+      "es_male": 14.84,
+      "max": 15.88,
+      "en_fem": 13.46,
+      "en_male": 12.66
+    },
+    "icarus_a1_s2_salgado_explains": {
+      "es": 27.08,
+      "max": 27.08,
+      "en": 21.56
+    },
+    "icarus_a1_s2_v_ask_reprogram": {
+      "es_fem": 12.21,
+      "es_male": 11.28,
+      "max": 12.21,
+      "en_fem": 11.6,
+      "en_male": 11.14
+    },
+    "icarus_a1_s2_salgado_ans_reprogram": {
+      "es": 28.74,
+      "max": 28.74,
+      "en": 22.53
+    },
+    "icarus_a1_s2_dante_ask_bartmoss": {
+      "es": 11.86,
+      "max": 11.86,
+      "en": 10.27
+    },
+    "icarus_a1_s2_salgado_ans_bartmoss_1": {
+      "es": 28.63,
+      "max": 28.63,
+      "en": 18.77
+    },
+    "icarus_a1_s2_v_ask_bartmoss_2": {
+      "es_fem": 2.69,
+      "es_male": 2.42,
+      "max": 2.74,
+      "en_fem": 2.74,
+      "en_male": 2.64
+    },
+    "icarus_a1_s2_salgado_ans_bartmoss_2": {
+      "es": 26.99,
+      "max": 26.99,
+      "en": 21.5
+    },
+    "icarus_a1_s2_v_ask_lead": {
+      "es_fem": 7.24,
+      "es_male": 6.74,
+      "max": 7.24,
+      "en_fem": 6.24,
+      "en_male": 6.32
+    },
+    "icarus_a1_s2_salgado_ans_lead": {
+      "es": 23.11,
+      "max": 23.11,
+      "en": 17.86
+    },
+    "icarus_a1_s2_v_accept": {
+      "es_fem": 9.78,
+      "es_male": 9.4,
+      "max": 9.78,
+      "en_fem": 9.06,
+      "en_male": 8.42
+    },
+    "icarus_a1_s2_salgado_accept": {
+      "es": 13.24,
+      "max": 13.24,
+      "en": 11.94
+    },
+    "icarus_a1_s3_narrator_01": {
+      "es": 21.47,
+      "max": 21.47,
+      "en": 20.78
+    },
+    "icarus_a1_s3_dante_bingo": {
+      "es": 23.33,
+      "max": 23.33,
+      "en": 20.42
+    },
+    "icarus_a1_s3_v_blackwall": {
+      "es_fem": 8.53,
+      "es_male": 8.05,
+      "max": 8.53,
+      "en_fem": 8.1,
+      "en_male": 7.92
+    },
+    "icarus_a1_s3_dante_ines_lead": {
+      "es": 14.99,
+      "max": 14.99,
+      "en": 13.66
+    },
+    "icarus_a1_s3_dante_brief_01": {
+      "es": 14.85,
+      "max": 14.85,
+      "en": 13.31
+    },
+    "icarus_a1_s3_v_brief_reply": {
+      "es_fem": 8.44,
+      "es_male": 7.8,
+      "max": 8.44,
+      "en_fem": 7.0,
+      "en_male": 6.92
+    },
+    "icarus_a1_s3_dante_brief_02": {
+      "es": 4.69,
+      "max": 4.84,
+      "en": 4.84
+    },
+    "icarus_a2_s1_narrator_01": {
+      "es": 20.21,
+      "max": 20.21,
+      "en": 17.41
+    },
+    "icarus_a2_s1_ines_intro": {
+      "es": 19.38,
+      "max": 19.38,
+      "en": 15.25
+    },
+    "icarus_a2_s1_salgado_intro": {
+      "es": 13.56,
+      "max": 13.56,
+      "en": 12.05
+    },
+    "icarus_a2_s1_v_ask_2044": {
+      "es_fem": 11.86,
+      "es_male": 10.76,
+      "max": 11.86,
+      "en_fem": 10.34,
+      "en_male": 10.18
+    },
+    "icarus_a2_s1_ines_ans_2044_1": {
+      "es": 26.42,
+      "max": 26.42,
+      "en": 16.13
+    },
+    "icarus_a2_s1_dante_ask_2044": {
+      "es": 5.84,
+      "max": 5.84,
+      "en": 5.01
+    },
+    "icarus_a2_s1_ines_ans_2044_2": {
+      "es": 23.92,
+      "max": 23.92,
+      "en": 17.31
+    },
+    "icarus_a2_s1_v_ask_ice": {
+      "es_fem": 11.32,
+      "es_male": 10.28,
+      "max": 11.32,
+      "en_fem": 9.06,
+      "en_male": 8.74
+    },
+    "icarus_a2_s1_ines_ans_ice": {
+      "es": 23.95,
+      "max": 23.95,
+      "en": 16.99
+    },
+    "icarus_a2_s1_v_ask_dante": {
+      "es_fem": 8.08,
+      "es_male": 7.78,
+      "max": 8.08,
+      "en_fem": 7.7,
+      "en_male": 7.28
+    },
+    "icarus_a2_s1_dante_ans_2044": {
+      "es": 16.96,
+      "max": 16.96,
+      "en": 13.07
+    },
+    "icarus_a2_s1_v_accept": {
+      "es_fem": 12.92,
+      "es_male": 12.02,
+      "max": 12.92,
+      "en_fem": 10.9,
+      "en_male": 10.66
+    },
+    "icarus_a2_s1_ines_accept": {
+      "es": 21.7,
+      "max": 21.7,
+      "en": 17.3
+    },
+    "icarus_a2_s2_narrator_01": {
+      "es": 16.36,
+      "max": 16.36,
+      "en": 16.11
+    },
+    "icarus_a2_s2_ines_open": {
+      "es": 15.86,
+      "max": 15.86,
+      "en": 13.63
+    },
+    "icarus_a2_s2_dante_spike": {
+      "es": 11.88,
+      "max": 11.88,
+      "en": 10.52
+    },
+    "icarus_a2_s2_narrator_limbo": {
+      "es": 19.17,
+      "max": 19.17,
+      "en": 17.28
+    },
+    "icarus_a2_s2_alt_intro": {
+      "es": 24.1,
+      "max": 24.1,
+      "en": 21.38
+    },
+    "icarus_a2_s2_v_ask_who": {
+      "es_fem": 10.82,
+      "es_male": 10.08,
+      "max": 10.82,
+      "en_fem": 10.56,
+      "en_male": 9.89
+    },
+    "icarus_a2_s2_alt_ans_who": {
+      "es": 30.86,
+      "max": 30.86,
+      "en": 27.88
+    },
+    "icarus_a2_s2_v_ask_beyond": {
+      "es_fem": 9.71,
+      "es_male": 8.68,
+      "max": 10.74,
+      "en_fem": 10.74,
+      "en_male": 9.7
+    },
+    "icarus_a2_s2_alt_ans_beyond_1": {
+      "es": 33.6,
+      "max": 33.6,
+      "en": 23.98
+    },
+    "icarus_a2_s2_v_ask_ghost_world": {
+      "es_fem": 3.39,
+      "es_male": 3.16,
+      "max": 3.49,
+      "en_fem": 3.44,
+      "en_male": 3.49
+    },
+    "icarus_a2_s2_alt_ans_beyond_2": {
+      "es": 37.58,
+      "max": 37.58,
+      "en": 28.61
+    },
+    "icarus_a2_s2_v_ask_why_icarus": {
+      "es_fem": 8.66,
+      "es_male": 7.96,
+      "max": 8.66,
+      "en_fem": 7.62,
+      "en_male": 7.38
+    },
+    "icarus_a2_s2_alt_ans_why_1": {
+      "es": 29.7,
+      "max": 29.7,
+      "en": 25.76
+    },
+    "icarus_a2_s2_v_ask_why_fly": {
+      "es_fem": 4.37,
+      "es_male": 4.08,
+      "max": 4.5,
+      "en_fem": 4.5,
+      "en_male": 4.34
+    },
+    "icarus_a2_s2_alt_ans_why_2": {
+      "es": 20.56,
+      "max": 20.56,
+      "en": 19.24
+    },
+    "icarus_a2_s2_v_accept_limbo": {
+      "es_fem": 10.68,
+      "es_male": 10.12,
+      "max": 10.68,
+      "en_fem": 9.32,
+      "en_male": 8.96
+    },
+    "icarus_a2_s2_alt_ans_accept": {
+      "es": 12.79,
+      "max": 12.79,
+      "en": 11.89
+    },
+    "icarus_a2_s2_dante_wake": {
+      "es": 8.19,
+      "max": 8.79,
+      "en": 8.79
+    },
+    "icarus_a2_s2_ines_wake": {
+      "es": 16.86,
+      "max": 16.86,
+      "en": 15.69
+    },
+    "icarus_a2_s3_salgado_compile": {
+      "es": 23.7,
+      "max": 23.7,
+      "en": 21.46
+    },
+    "icarus_a2_s3_ines_alarm": {
+      "es": 11.61,
+      "max": 11.88,
+      "en": 11.88
+    },
+    "icarus_a2_s3_v_sky": {
+      "es_fem": 2.32,
+      "es_male": 2.24,
+      "max": 2.58,
+      "en_fem": 2.58,
+      "en_male": 2.34
+    },
+    "icarus_a2_s3_narrator_takeoff": {
+      "es": 19.46,
+      "max": 19.46,
+      "en": 18.45
+    },
+    "icarus_a3_s1_salgado_brief": {
+      "es": 18.94,
+      "max": 18.94,
+      "en": 17.41
+    },
+    "icarus_a3_s1_v_found": {
+      "es_fem": 18.92,
+      "es_male": 17.4,
+      "max": 18.92,
+      "en_fem": 18.02,
+      "en_male": 17.22
+    },
+    "icarus_a3_s1_salgado_valkyrie": {
+      "es": 17.19,
+      "max": 17.19,
+      "en": 14.69
+    },
+    "icarus_a3_s1_log_2022": {
+      "es": 22.08,
+      "max": 22.08,
+      "en": 19.79
+    },
+    "icarus_a3_s1_dante_date": {
+      "es": 16.56,
+      "max": 16.56,
+      "en": 16.03
+    },
+    "icarus_a3_s2_ines_intercept": {
+      "es": 15.04,
+      "max": 16.16,
+      "en": 16.16
+    },
+    "icarus_a3_s2_narrator_watch": {
+      "es": 18.44,
+      "max": 18.44,
+      "en": 17.53
+    },
+    "icarus_a3_s2_v_beacon": {
+      "es_fem": 13.78,
+      "es_male": 13.08,
+      "max": 13.78,
+      "en_fem": 12.85,
+      "en_male": 12.37
+    },
+    "icarus_a3_s2_ines_platform": {
+      "es": 16.58,
+      "max": 16.58,
+      "en": 16.12
+    },
+    "icarus_a4_s1_narrator_clouds": {
+      "es": 15.61,
+      "max": 15.61,
+      "en": 14.99
+    },
+    "icarus_a4_s1_salgado_typhoon": {
+      "es": 15.56,
+      "max": 15.56,
+      "en": 12.91
+    },
+    "icarus_a4_s2_vera_open": {
+      "es": 14.41,
+      "max": 14.41,
+      "en": 12.91
+    },
+    "icarus_a4_s2_v_blink": {
+      "es_fem": 12.92,
+      "es_male": 11.8,
+      "max": 12.92,
+      "en_fem": 12.26,
+      "en_male": 11.64
+    },
+    "icarus_a4_s2_vera_blink_1": {
+      "es": 14.04,
+      "max": 14.56,
+      "en": 14.56
+    },
+    "icarus_a4_s2_v_what_is_it": {
+      "es_fem": 2.1,
+      "es_male": 2.13,
+      "max": 2.13,
+      "en_fem": 1.7,
+      "en_male": 1.62
+    },
+    "icarus_a4_s2_vera_blink_2": {
+      "es": 23.73,
+      "max": 23.73,
+      "en": 21.97
+    },
+    "icarus_a4_s2_v_control": {
+      "es_fem": 7.72,
+      "es_male": 7.16,
+      "max": 7.72,
+      "en_fem": 7.3,
+      "en_male": 7.3
+    },
+    "icarus_a4_s2_vera_control": {
+      "es": 21.54,
+      "max": 21.54,
+      "en": 15.74
+    },
+    "icarus_a4_s2_v_why_hunt": {
+      "es_fem": 10.52,
+      "es_male": 9.96,
+      "max": 10.52,
+      "en_fem": 9.14,
+      "en_male": 8.66
+    },
+    "icarus_a4_s2_vera_why_hunt": {
+      "es": 16.76,
+      "max": 16.76,
+      "en": 15.25
+    },
+    "icarus_a4_s2_v_leave": {
+      "es_fem": 10.36,
+      "es_male": 9.64,
+      "max": 10.68,
+      "en_fem": 10.68,
+      "en_male": 10.36
+    },
+    "icarus_a4_s2_vera_leave": {
+      "es": 12.27,
+      "max": 12.27,
+      "en": 11.31
+    },
+    "icarus_a5_s1_narrator_reunion": {
+      "es": 17.44,
+      "max": 17.44,
+      "en": 14.72
+    },
+    "icarus_a5_s1_salgado_consolidate": {
+      "es": 19.19,
+      "max": 19.19,
+      "en": 17.53
+    },
+    "icarus_a5_s1_ines_warning": {
+      "es": 13.25,
+      "max": 13.25,
+      "en": 11.71
+    },
+    "icarus_a5_s1_v_ask_ines": {
+      "es_fem": 6.44,
+      "es_male": 5.88,
+      "max": 6.44,
+      "en_fem": 5.78,
+      "en_male": 5.72
+    },
+    "icarus_a5_s1_ines_metadata": {
+      "es": 20.11,
+      "max": 20.11,
+      "en": 18.72
+    },
+    "icarus_a5_s1_dante_orbit": {
+      "es": 15.51,
+      "max": 15.51,
+      "en": 12.68
+    },
+    "icarus_a5_s1_salgado_orbit": {
+      "es": 8.88,
+      "max": 9.14,
+      "en": 9.14
+    },
+    "icarus_a5_s1_v_legacy": {
+      "es_fem": 13.48,
+      "es_male": 12.52,
+      "max": 13.48,
+      "en_fem": 12.02,
+      "en_male": 11.96
+    },
+    "icarus_a5_s2_v_epilogue": {
+      "es_fem": 14.16,
+      "es_male": 13.0,
+      "max": 14.16,
+      "en_fem": 12.96,
+      "en_male": 12.82
+    },
+    "icarus_a5_s2_alt_whisper": {
+      "es": 7.86,
+      "max": 7.86,
+      "en": 7.04
+    },
+    "icarus_a5_s2_narrator_finale": {
+      "es": 13.86,
+      "max": 13.86,
+      "en": 12.61
+    }
+  }
+}

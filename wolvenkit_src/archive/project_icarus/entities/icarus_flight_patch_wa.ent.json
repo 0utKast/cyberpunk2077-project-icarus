@@ -1,0 +1,102 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.1.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-11-27T13:04:39.9573834Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "project_icarus\\entities\\icarus_flight_patch_wa.ent"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "entEntityTemplate",
+      "appearances": [],
+      "backendDataOverrides": [],
+      "bindingOverrides": [],
+      "compiledData": null,
+      "compiledEntityLODFlags": 0,
+      "componentResolveSettings": [],
+      "components": [
+        {
+          "$type": "entAnimationSetupExtensionComponent",
+          "animations": {
+            "$type": "animAnimSetup",
+            "cinematics": [],
+            "gameplay": [
+              {
+                "$type": "animAnimSetupEntry",
+                "animSet": {
+                  "DepotPath": {
+                    "$type": "ResourcePath",
+                    "$storage": "string",
+                    "$value": "project_icarus\\animations\\icarus_flight_wa.anims"
+                  },
+                  "Flags": "Default"
+                },
+                "priority": 100,
+                "variableNames": []
+              }
+            ]
+          },
+          "controlBinding": {
+            "HandleId": "1",
+            "Data": {
+              "$type": "entAnimationControlBinding",
+              "bindName": {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "root"
+              },
+              "enabled": 1,
+              "enableMask": {
+                "$type": "entTagMask",
+                "excludedTags": {
+                  "$type": "redTagList",
+                  "tags": [
+                    {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "NoBinding"
+                    }
+                  ]
+                },
+                "hardTags": {
+                  "$type": "redTagList",
+                  "tags": []
+                },
+                "softTags": {
+                  "$type": "redTagList",
+                  "tags": []
+                }
+              }
+            }
+          },
+          "id": "884411009911002211",
+          "isOverrideContainer": 0,
+          "isReplicable": 0,
+          "name": {
+            "$type": "CName",
+            "$storage": "string",
+            "$value": "IcarusFlightAnimset"
+          }
+        }
+      ],
+      "cookingPlatform": "PLATFORM_PC",
+      "defaultAppearance": {
+        "$type": "CName",
+        "$storage": "string",
+        "$value": "default"
+      },
+      "entity": null,
+      "includeInstanceBuffer": null,
+      "includes": [],
+      "inplaceResources": [],
+      "localData": null,
+      "resolvedDependencies": [],
+      "visualTagsSchema": null
+    },
+    "EmbeddedFiles": []
+  }
+}

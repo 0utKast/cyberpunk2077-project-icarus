@@ -1,0 +1,1492 @@
+# Proyecto Ícaro (Project Icarus) — Audioware SFX + Voices (3 Locales Activos: es-es, es-mx, en-us)
+version: 1.0.0
+sfx:
+  icarus_grav_engage:
+    file: ./audio/sfx/icarus_grav_engage.ogg
+  icarus_grav_disengage:
+    file: ./audio/sfx/icarus_grav_disengage.ogg
+  icarus_grav_hover_loop:
+    file: ./audio/sfx/icarus_grav_hover_loop.ogg
+  icarus_grav_cruise_loop:
+    file: ./audio/sfx/icarus_grav_cruise_loop.ogg
+voices:
+  icarus_p0_call_salgado_01:
+    es-es:
+      file: ./audio/es/icarus_p0_call_salgado_01.ogg
+      subtitle: ¿V? Perdona la llamada por frecuencia cifrada. Me llamo Tomás Salgado; para el censo morí en junio de 2022.
+    es-mx:
+      file: ./audio/es/icarus_p0_call_salgado_01.ogg
+      subtitle: ¿V? Perdona la llamada por frecuencia cifrada. Me llamo Tomás Salgado; para el censo morí en junio de 2022.
+    en-us:
+      file: ./audio/en/icarus_p0_call_salgado_01.ogg
+      subtitle: V? Excuse the encrypted call. My name is Tomás Salgado—as far as Night City records go, I died in June 2022.
+  icarus_p0_call_v_01:
+    es-es:
+      fem:
+        file: ./audio/es/icarus_p0_call_v_01_fem.ogg
+        subtitle: Otro fantasma con dinero en el bolsillo. Si la línea es segura, dime qué quieres y cuánto paga el encargo.
+      male:
+        file: ./audio/es/icarus_p0_call_v_01_male.ogg
+        subtitle: Otro fantasma con dinero en el bolsillo. Si la línea es segura, dime qué quieres y cuánto paga el encargo.
+    es-mx:
+      fem:
+        file: ./audio/es/icarus_p0_call_v_01_fem.ogg
+        subtitle: Otro fantasma con dinero en el bolsillo. Si la línea es segura, dime qué quieres y cuánto paga el encargo.
+      male:
+        file: ./audio/es/icarus_p0_call_v_01_male.ogg
+        subtitle: Otro fantasma con dinero en el bolsillo. Si la línea es segura, dime qué quieres y cuánto paga el encargo.
+    en-us:
+      fem:
+        file: ./audio/en/icarus_p0_call_v_01_fem.ogg
+        subtitle: Another ghost with eddies to burn. If the line's clean, tell me what you need and what the gig pays.
+      male:
+        file: ./audio/en/icarus_p0_call_v_01_male.ogg
+        subtitle: Another ghost with eddies to burn. If the line's clean, tell me what you need and what the gig pays.
+  icarus_p0_call_salgado_02:
+    es-es:
+      file: ./audio/es/icarus_p0_call_salgado_02.ogg
+      subtitle: Hace cincuenta y cinco años diseñamos un implante de vuelo libre sin turbinas. Su software quedó al otro lado del Muro Negro... hasta hoy.
+    es-mx:
+      file: ./audio/es/icarus_p0_call_salgado_02.ogg
+      subtitle: Hace cincuenta y cinco años diseñamos un implante de vuelo libre sin turbinas. Su software quedó al otro lado del Muro Negro... hasta hoy.
+    en-us:
+      file: ./audio/en/icarus_p0_call_salgado_02.ogg
+      subtitle: Fifty-five years ago we built a silent free-flight implant. Its firmware vanished behind the Blackwall—until tonight.
+  icarus_p0_call_v_ask_why:
+    es-es:
+      fem:
+        file: ./audio/es/icarus_p0_call_v_ask_why_fem.ogg
+        subtitle: ¿Por qué llamarme a mí en vez de acudir a un fixer del Afterlife o a un equipo profesional?
+      male:
+        file: ./audio/es/icarus_p0_call_v_ask_why_male.ogg
+        subtitle: ¿Por qué llamarme a mí en vez de acudir a un fixer del Afterlife o a un equipo profesional?
+    es-mx:
+      fem:
+        file: ./audio/es/icarus_p0_call_v_ask_why_fem.ogg
+        subtitle: ¿Por qué llamarme a mí en vez de acudir a un fixer del Afterlife o a un equipo profesional?
+      male:
+        file: ./audio/es/icarus_p0_call_v_ask_why_male.ogg
+        subtitle: ¿Por qué llamarme a mí en vez de acudir a un fixer del Afterlife o a un equipo profesional?
+    en-us:
+      fem:
+        file: ./audio/en/icarus_p0_call_v_ask_why_fem.ogg
+        subtitle: Why call me directly instead of hiring through an Afterlife fixer or a full crew?
+      male:
+        file: ./audio/en/icarus_p0_call_v_ask_why_male.ogg
+        subtitle: Why call me directly instead of hiring through an Afterlife fixer or a full crew?
+  icarus_p0_call_salgado_ans_why:
+    es-es:
+      file: ./audio/es/icarus_p0_call_salgado_ans_why.ogg
+      subtitle: Los fixers venden nombres por costumbre. Si NetWatch huele tecnología anterior al DataKrash, quemará el bloque entero.
+    es-mx:
+      file: ./audio/es/icarus_p0_call_salgado_ans_why.ogg
+      subtitle: Los fixers venden nombres por costumbre. Si NetWatch huele tecnología anterior al DataKrash, quemará el bloque entero.
+    en-us:
+      file: ./audio/en/icarus_p0_call_salgado_ans_why.ogg
+      subtitle: Fixers trade names by habit. If NetWatch catches wind of pre-DataKrash flight tech, they'll burn my entire block.
+  icarus_p0_call_v_ask_2022:
+    es-es:
+      fem:
+        file: ./audio/es/icarus_p0_call_v_ask_2022_fem.ogg
+        subtitle: Espera... ¿de 2022? Debes de rozar los ochenta años oculto sin que nadie te haya encontrado.
+      male:
+        file: ./audio/es/icarus_p0_call_v_ask_2022_male.ogg
+        subtitle: Espera... ¿de 2022? Debes de rozar los ochenta años oculto sin que nadie te haya encontrado.
+    es-mx:
+      fem:
+        file: ./audio/es/icarus_p0_call_v_ask_2022_fem.ogg
+        subtitle: Espera... ¿de 2022? Debes de rozar los ochenta años oculto sin que nadie te haya encontrado.
+      male:
+        file: ./audio/es/icarus_p0_call_v_ask_2022_male.ogg
+        subtitle: Espera... ¿de 2022? Debes de rozar los ochenta años oculto sin que nadie te haya encontrado.
+    en-us:
+      fem:
+        file: ./audio/en/icarus_p0_call_v_ask_2022_fem.ogg
+        subtitle: Hold on—from 2022? You must be pushing eighty keeping your head down all these years.
+      male:
+        file: ./audio/en/icarus_p0_call_v_ask_2022_male.ogg
+        subtitle: Hold on—from 2022? You must be pushing eighty keeping your head down all these years.
+  icarus_p0_call_salgado_ans_2022:
+    es-es:
+      file: ./audio/es/icarus_p0_call_salgado_ans_2022.ogg
+      subtitle: Ochenta y uno, sí. La terapia celular antigua alarga el reloj, y vivir sin antenas salva el pellejo. Ya lo verás en persona.
+    es-mx:
+      file: ./audio/es/icarus_p0_call_salgado_ans_2022.ogg
+      subtitle: Ochenta y uno, sí. La terapia celular antigua alarga el reloj, y vivir sin antenas salva el pellejo. Ya lo verás en persona.
+    en-us:
+      file: ./audio/en/icarus_p0_call_salgado_ans_2022.ogg
+      subtitle: Eighty-one, yes. Early corporate cell therapy buys time, and staying off wireless networks saves lives. You'll see soon enough.
+  icarus_p0_call_v_accept:
+    es-es:
+      fem:
+        file: ./audio/es/icarus_p0_call_v_accept_fem.ogg
+        subtitle: De acuerdo, doctor. Pásame los datos de tu enlace y veamos qué acaba de despertar después de medio siglo.
+      male:
+        file: ./audio/es/icarus_p0_call_v_accept_male.ogg
+        subtitle: De acuerdo, doctor. Pásame los datos de tu enlace y veamos qué acaba de despertar después de medio siglo.
+    es-mx:
+      fem:
+        file: ./audio/es/icarus_p0_call_v_accept_fem.ogg
+        subtitle: De acuerdo, doctor. Pásame los datos de tu enlace y veamos qué acaba de despertar después de medio siglo.
+      male:
+        file: ./audio/es/icarus_p0_call_v_accept_male.ogg
+        subtitle: De acuerdo, doctor. Pásame los datos de tu enlace y veamos qué acaba de despertar después de medio siglo.
+    en-us:
+      fem:
+        file: ./audio/en/icarus_p0_call_v_accept_fem.ogg
+        subtitle: Alright, doc. Send over your contact's ping and let's see what just woke up after half a century.
+      male:
+        file: ./audio/en/icarus_p0_call_v_accept_male.ogg
+        subtitle: Alright, doc. Send over your contact's ping and let's see what just woke up after half a century.
+  icarus_p0_call_salgado_accept:
+    es-es:
+      file: ./audio/es/icarus_p0_call_salgado_accept.ogg
+      subtitle: Gracias, V. Te envío un mensaje cifrado con las señas de mi enlace, Dante Morales. Tiene la señal de radio lista.
+    es-mx:
+      file: ./audio/es/icarus_p0_call_salgado_accept.ogg
+      subtitle: Gracias, V. Te envío un mensaje cifrado con las señas de mi enlace, Dante Morales. Tiene la señal de radio lista.
+    en-us:
+      file: ./audio/en/icarus_p0_call_salgado_accept.ogg
+      subtitle: Thank you, V. I'm sending an encrypted text with my netrunner's details—Dante Morales. He has the old beacon locked.
+  icarus_a1_s1_narrator_01:
+    es-es:
+      file: ./audio/es/icarus_a1_s1_narrator_01.ogg
+      subtitle: Bajo el neón de 2077 casi nadie recuerda cómo era el mundo cuando todavía existía una sola Red abierta. Para los nacidos después del colapso, la Vieja Red es un cuento de fantasmas y el Muro Negro una tapia gris que siempre estuvo ahí. Pero algunas máquinas viejas no olvidan… y de vez en cuando vuelven a llamar por radio a quien construyó sus alas hace medio siglo.
+    es-mx:
+      file: ./audio/es/icarus_a1_s1_narrator_01.ogg
+      subtitle: Bajo el neón de 2077 casi nadie recuerda cómo era el mundo cuando todavía existía una sola Red abierta. Para los nacidos después del colapso, la Vieja Red es un cuento de fantasmas y el Muro Negro una tapia gris que siempre estuvo ahí. Pero algunas máquinas viejas no olvidan… y de vez en cuando vuelven a llamar por radio a quien construyó sus alas hace medio siglo.
+    en-us:
+      file: ./audio/en/icarus_a1_s1_narrator_01.ogg
+      subtitle: Beneath the neon of 2077, few remember a world with a single open Net. To those born after the collapse, the Old Net is a ghost story and the Blackwall a gray wall that was always there. Yet some old machines do not forget—and every now and then they call out over radio for the one who built their wings half a century ago.
+  icarus_a1_s1_dante_intro:
+    es-es:
+      file: ./audio/es/icarus_a1_s1_dante_intro.ogg
+      subtitle: 'Puntual, V. Eso ya dice más de ti que la mitad de los mercenarios que recomiendan en el Afterlife. Mira esta frecuencia: lleva tres días repitiendo un apretón de manos cifrado con estándar anterior al DataKrash. Protocolo de 2021, nada menos. El remitente es un ingeniero dado por muerto en la Cuarta Guerra Corporativa y quiere que bajemos a su taller con escolta armada.'
+    es-mx:
+      file: ./audio/es/icarus_a1_s1_dante_intro.ogg
+      subtitle: 'Puntual, V. Eso ya dice más de ti que la mitad de los mercenarios que recomiendan en el Afterlife. Mira esta frecuencia: lleva tres días repitiendo un apretón de manos cifrado con estándar anterior al DataKrash. Protocolo de 2021, nada menos. El remitente es un ingeniero dado por muerto en la Cuarta Guerra Corporativa y quiere que bajemos a su taller con escolta armada.'
+    en-us:
+      file: ./audio/en/icarus_a1_s1_dante_intro.ogg
+      subtitle: 'Right on time, V. That already says more about you than half the mercs they pitch at the Afterlife. Look at this frequency: three days straight repeating a pre-DataKrash encrypted handshake. 2021 protocol. The sender is an engineer listed dead since the Fourth Corporate War—and he wants an armed escort down to his workshop.'
+  icarus_a1_s1_v_ask_merc:
+    es-es:
+      fem:
+        file: ./audio/es/icarus_a1_s1_v_ask_merc_fem.ogg
+        subtitle: Si el tipo lleva cincuenta años desaparecido y manda señales por radio vieja, ¿para qué me necesitas? Esto parece más trabajo de anticuario que de mercenario.
+      male:
+        file: ./audio/es/icarus_a1_s1_v_ask_merc_male.ogg
+        subtitle: Si el tipo lleva cincuenta años desaparecido y manda señales por radio vieja, ¿para qué me necesitas? Esto parece más trabajo de anticuario que de mercenario.
+    es-mx:
+      fem:
+        file: ./audio/es/icarus_a1_s1_v_ask_merc_fem.ogg
+        subtitle: Si el tipo lleva cincuenta años desaparecido y manda señales por radio vieja, ¿para qué me necesitas? Esto parece más trabajo de anticuario que de mercenario.
+      male:
+        file: ./audio/es/icarus_a1_s1_v_ask_merc_male.ogg
+        subtitle: Si el tipo lleva cincuenta años desaparecido y manda señales por radio vieja, ¿para qué me necesitas? Esto parece más trabajo de anticuario que de mercenario.
+    en-us:
+      fem:
+        file: ./audio/en/icarus_a1_s1_v_ask_merc_fem.ogg
+        subtitle: If the guy's been missing fifty years and pinging over antique radio, why hire a merc? Sounds more like a job for an antiquities dealer.
+      male:
+        file: ./audio/en/icarus_a1_s1_v_ask_merc_male.ogg
+        subtitle: If the guy's been missing fifty years and pinging over antique radio, why hire a merc? Sounds more like a job for an antiquities dealer.
+  icarus_a1_s1_dante_ans_merc:
+    es-es:
+      file: ./audio/es/icarus_a1_s1_dante_ans_merc.ogg
+      subtitle: 'Porque en Night City nadie sobrevive medio siglo con tecnología anterior al DataKrash sin haberse hecho enemigos muy pacientes. Antes de enviar la ubicación me dejó leer diez líneas de un manifiesto técnico: hablaba de un módulo gravimétrico neuronal, un implante para volar sin vehículos, V. Si eso es real aunque sea al diez por ciento, habrá carroñeros y corporaciones olfateando la misma señal.'
+    es-mx:
+      file: ./audio/es/icarus_a1_s1_dante_ans_merc.ogg
+      subtitle: 'Porque en Night City nadie sobrevive medio siglo con tecnología anterior al DataKrash sin haberse hecho enemigos muy pacientes. Antes de enviar la ubicación me dejó leer diez líneas de un manifiesto técnico: hablaba de un módulo gravimétrico neuronal, un implante para volar sin vehículos, V. Si eso es real aunque sea al diez por ciento, habrá carroñeros y corporaciones olfateando la misma señal.'
+    en-us:
+      file: ./audio/en/icarus_a1_s1_dante_ans_merc.ogg
+      subtitle: Because nobody in Night City survives fifty years holding pre-DataKrash tech without making patient enemies. Before dropping his location, he let me read ten lines of a spec sheet—a neural gravimetric flight implant, V. Even if it's ten percent real, scavs and corps will kill for that signal.
+  icarus_a1_s1_v_ask_krash:
+    es-es:
+      fem:
+        file: ./audio/es/icarus_a1_s1_v_ask_krash_fem.ogg
+        subtitle: Hablas de 2022 como si fuera la prehistoria. ¿De verdad era tan distinto conectarse entonces?
+      male:
+        file: ./audio/es/icarus_a1_s1_v_ask_krash_male.ogg
+        subtitle: Hablas de 2022 como si fuera la prehistoria. ¿De verdad era tan distinto conectarse entonces?
+    es-mx:
+      fem:
+        file: ./audio/es/icarus_a1_s1_v_ask_krash_fem.ogg
+        subtitle: Hablas de 2022 como si fuera la prehistoria. ¿De verdad era tan distinto conectarse entonces?
+      male:
+        file: ./audio/es/icarus_a1_s1_v_ask_krash_male.ogg
+        subtitle: Hablas de 2022 como si fuera la prehistoria. ¿De verdad era tan distinto conectarse entonces?
+    en-us:
+      fem:
+        file: ./audio/en/icarus_a1_s1_v_ask_krash_fem.ogg
+        subtitle: You talk about 2022 like it's ancient history. Was jacking in really that different back then?
+      male:
+        file: ./audio/en/icarus_a1_s1_v_ask_krash_male.ogg
+        subtitle: You talk about 2022 like it's ancient history. Was jacking in really that different back then?
+  icarus_a1_s1_dante_ans_krash:
+    es-es:
+      file: ./audio/es/icarus_a1_s1_dante_ans_krash.ogg
+      subtitle: 'Piénsalo así: hoy vivimos encerrados en peceras locales. La CitiNet de Night City apenas toca el exterior por canales vigilados. En 2021 podías saltar de Tokio a Londres en un parpadeo, todo estaba conectado… hasta que Rache Bartmoss le prendió fuego al océano entero. Me crié leyendo copias piratas de sus manifiestos, y hoy tengo en el bolsillo una llave de aquella época.'
+    es-mx:
+      file: ./audio/es/icarus_a1_s1_dante_ans_krash.ogg
+      subtitle: 'Piénsalo así: hoy vivimos encerrados en peceras locales. La CitiNet de Night City apenas toca el exterior por canales vigilados. En 2021 podías saltar de Tokio a Londres en un parpadeo, todo estaba conectado… hasta que Rache Bartmoss le prendió fuego al océano entero. Me crié leyendo copias piratas de sus manifiestos, y hoy tengo en el bolsillo una llave de aquella época.'
+    en-us:
+      file: ./audio/en/icarus_a1_s1_dante_ans_krash.ogg
+      subtitle: 'Think of it this way: today we live inside local fishbowls. Night City''s CitiNet barely touches the outside through watched pipes. In 2021 you jumped from Tokyo to London in a blink—until Rache Bartmoss set the whole ocean on fire. I grew up reading pirated copies of his manifestos, and now I''m carrying a key from his world.'
+  icarus_a1_s1_v_go_workshop:
+    es-es:
+      fem:
+        file: ./audio/es/icarus_a1_s1_v_go_workshop_fem.ogg
+        subtitle: Bien, veamos qué tiene ese fantasma en el sótano antes de que alguien más capte la baliza. Guíame hasta el taller, Dante.
+      male:
+        file: ./audio/es/icarus_a1_s1_v_go_workshop_male.ogg
+        subtitle: Bien, veamos qué tiene ese fantasma en el sótano antes de que alguien más capte la baliza. Guíame hasta el taller, Dante.
+    es-mx:
+      fem:
+        file: ./audio/es/icarus_a1_s1_v_go_workshop_fem.ogg
+        subtitle: Bien, veamos qué tiene ese fantasma en el sótano antes de que alguien más capte la baliza. Guíame hasta el taller, Dante.
+      male:
+        file: ./audio/es/icarus_a1_s1_v_go_workshop_male.ogg
+        subtitle: Bien, veamos qué tiene ese fantasma en el sótano antes de que alguien más capte la baliza. Guíame hasta el taller, Dante.
+    en-us:
+      fem:
+        file: ./audio/en/icarus_a1_s1_v_go_workshop_fem.ogg
+        subtitle: Alright, let's see what this ghost is hiding before anyone else locks onto the beacon. Lead the way to the workshop, Dante.
+      male:
+        file: ./audio/en/icarus_a1_s1_v_go_workshop_male.ogg
+        subtitle: Alright, let's see what this ghost is hiding before anyone else locks onto the beacon. Lead the way to the workshop, Dante.
+  icarus_a1_s1_dante_go_workshop:
+    es-es:
+      file: ./audio/es/icarus_a1_s1_dante_go_workshop.ogg
+      subtitle: Enseguida te marco la ruta exacta del taller aislado. Guarda el arma a mano por si acaso, aunque por el olor a soldadura vieja diría que allí abajo solo hay un hombre cansado esperando visita.
+    es-mx:
+      file: ./audio/es/icarus_a1_s1_dante_go_workshop.ogg
+      subtitle: Enseguida te marco la ruta exacta del taller aislado. Guarda el arma a mano por si acaso, aunque por el olor a soldadura vieja diría que allí abajo solo hay un hombre cansado esperando visita.
+    en-us:
+      file: ./audio/en/icarus_a1_s1_dante_go_workshop.ogg
+      subtitle: Sending the isolated workshop coordinates to your optics now. Keep your iron handy just in case—though from the smell of old solder down there, it's probably just one tired old man waiting.
+  icarus_a1_s2_salgado_intro:
+    es-es:
+      file: ./audio/es/icarus_a1_s2_salgado_intro.ogg
+      subtitle: Cerrad la puerta metálica al entrar, por favor. No tengo miedo de las bandas de la calle, sino de cualquier antena que pase demasiado cerca. Tú debes de ser el joven netrunner que respondió a mi vieja firma… y tú la escolta que ha tenido la sensatez de no conectar sus ópticas a mi consola sin permiso. Lo que veis aquí se llamó Proyecto Ícaro antes de que el mundo se partiera en dos en junio de 2022.
+    es-mx:
+      file: ./audio/es/icarus_a1_s2_salgado_intro.ogg
+      subtitle: Cerrad la puerta metálica al entrar, por favor. No tengo miedo de las bandas de la calle, sino de cualquier antena que pase demasiado cerca. Tú debes de ser el joven netrunner que respondió a mi vieja firma… y tú la escolta que ha tenido la sensatez de no conectar sus ópticas a mi consola sin permiso. Lo que veis aquí se llamó Proyecto Ícaro antes de que el mundo se partiera en dos en junio de 2022.
+    en-us:
+      file: ./audio/en/icarus_a1_s2_salgado_intro.ogg
+      subtitle: Shut the metal door behind you, please. I am not afraid of street gangs—only of any antenna passing too close. You must be the young netrunner who answered my old signature, and you the escort wise enough not to link your optics into my console uninvited. Before the world tore in half in June 2022, what we built here was called Project Icarus.
+  icarus_a1_s2_v_intro:
+    es-es:
+      fem:
+        file: ./audio/es/icarus_a1_s2_v_intro_fem.ogg
+        subtitle: Un implante del Sistema Nervioso. Llevo suficiente cromo encima como para reconocer una pieza cara, doctor, pero esto no se parece a nada que vendan los matasanos de la ciudad. ¿Qué hace exactamente… y por qué lleva cincuenta y cinco años muerto?
+      male:
+        file: ./audio/es/icarus_a1_s2_v_intro_male.ogg
+        subtitle: Un implante del Sistema Nervioso. Llevo suficiente cromo encima como para reconocer una pieza cara, doctor, pero esto no se parece a nada que vendan los matasanos de la ciudad. ¿Qué hace exactamente… y por qué lleva cincuenta y cinco años muerto?
+    es-mx:
+      fem:
+        file: ./audio/es/icarus_a1_s2_v_intro_fem.ogg
+        subtitle: Un implante del Sistema Nervioso. Llevo suficiente cromo encima como para reconocer una pieza cara, doctor, pero esto no se parece a nada que vendan los matasanos de la ciudad. ¿Qué hace exactamente… y por qué lleva cincuenta y cinco años muerto?
+      male:
+        file: ./audio/es/icarus_a1_s2_v_intro_male.ogg
+        subtitle: Un implante del Sistema Nervioso. Llevo suficiente cromo encima como para reconocer una pieza cara, doctor, pero esto no se parece a nada que vendan los matasanos de la ciudad. ¿Qué hace exactamente… y por qué lleva cincuenta y cinco años muerto?
+    en-us:
+      fem:
+        file: ./audio/en/icarus_a1_s2_v_intro_fem.ogg
+        subtitle: A Nervous System implant. I carry enough chrome to recognize expensive hardware, doc, yet this looks nothing like ripperdoc stock. What does it actually do—and why has it sat dead for fifty-five years?
+      male:
+        file: ./audio/en/icarus_a1_s2_v_intro_male.ogg
+        subtitle: A Nervous System implant. I carry enough chrome to recognize expensive hardware, doc, yet this looks nothing like ripperdoc stock. What does it actually do—and why has it sat dead for fifty-five years?
+  icarus_a1_s2_salgado_explains:
+    es-es:
+      file: ./audio/es/icarus_a1_s2_salgado_explains.ogg
+      subtitle: Genera un campo antigravedad silencioso acoplado directamente al córtex motor y al sistema vestibular. Sin turbinas que despierten a tres manzanas ni armazones externos. El portador se eleva, se detiene en el aire y se desplaza en tres dimensiones tan naturalmente como respira. O al menos eso hacía en mayo del 22… un mes antes de que Rache Bartmoss muriera y condenara el software entero a quedar enterrado al otro lado del Muro Negro.
+    es-mx:
+      file: ./audio/es/icarus_a1_s2_salgado_explains.ogg
+      subtitle: Genera un campo antigravedad silencioso acoplado directamente al córtex motor y al sistema vestibular. Sin turbinas que despierten a tres manzanas ni armazones externos. El portador se eleva, se detiene en el aire y se desplaza en tres dimensiones tan naturalmente como respira. O al menos eso hacía en mayo del 22… un mes antes de que Rache Bartmoss muriera y condenara el software entero a quedar enterrado al otro lado del Muro Negro.
+    en-us:
+      file: ./audio/en/icarus_a1_s2_salgado_explains.ogg
+      subtitle: It generates a silent antigravity field wired straight into the motor cortex and vestibular system. No turbines waking three city blocks, no bulky rig. You rise, hover, and move in three dimensions as naturally as breathing—or at least you did in May 2022, one month before Rache Bartmoss died and trapped the firmware behind the Blackwall.
+  icarus_a1_s2_v_ask_reprogram:
+    es-es:
+      fem:
+        file: ./audio/es/icarus_a1_s2_v_ask_reprogram_fem.ogg
+        subtitle: Con todo el respeto, doctor, han pasado más de cinco décadas. Arasaka fabrica constructos de almas y Militech tiene armas inteligentes. ¿Por qué nadie ha reescrito el software desde cero?
+      male:
+        file: ./audio/es/icarus_a1_s2_v_ask_reprogram_male.ogg
+        subtitle: Con todo el respeto, doctor, han pasado más de cinco décadas. Arasaka fabrica constructos de almas y Militech tiene armas inteligentes. ¿Por qué nadie ha reescrito el software desde cero?
+    es-mx:
+      fem:
+        file: ./audio/es/icarus_a1_s2_v_ask_reprogram_fem.ogg
+        subtitle: Con todo el respeto, doctor, han pasado más de cinco décadas. Arasaka fabrica constructos de almas y Militech tiene armas inteligentes. ¿Por qué nadie ha reescrito el software desde cero?
+      male:
+        file: ./audio/es/icarus_a1_s2_v_ask_reprogram_male.ogg
+        subtitle: Con todo el respeto, doctor, han pasado más de cinco décadas. Arasaka fabrica constructos de almas y Militech tiene armas inteligentes. ¿Por qué nadie ha reescrito el software desde cero?
+    en-us:
+      fem:
+        file: ./audio/en/icarus_a1_s2_v_ask_reprogram_fem.ogg
+        subtitle: With all due respect, doc, five decades have passed. Arasaka copies human minds and Militech builds smart guns. Why did nobody just rewrite the firmware from scratch?
+      male:
+        file: ./audio/en/icarus_a1_s2_v_ask_reprogram_male.ogg
+        subtitle: With all due respect, doc, five decades have passed. Arasaka copies human minds and Militech builds smart guns. Why did nobody just rewrite the firmware from scratch?
+  icarus_a1_s2_salgado_ans_reprogram:
+    es-es:
+      file: ./audio/es/icarus_a1_s2_salgado_ans_reprogram.ogg
+      subtitle: Porque todo el mundo piensa que el problema de volar son los propulsores, cuando el problema mortal es el cerebro humano. Si aplicas un campo antigravedad directo, tu oído interno deja de sentir arriba y abajo y la corteza motora entra en pánico en menos de dos segundos. En 2021 reunimos miles de horas de simulación neuronal para entrenar ese firmware. Con el DataKrash perdimos diez años de matemáticas irrepetibles… y a dos colegas conectados.
+    es-mx:
+      file: ./audio/es/icarus_a1_s2_salgado_ans_reprogram.ogg
+      subtitle: Porque todo el mundo piensa que el problema de volar son los propulsores, cuando el problema mortal es el cerebro humano. Si aplicas un campo antigravedad directo, tu oído interno deja de sentir arriba y abajo y la corteza motora entra en pánico en menos de dos segundos. En 2021 reunimos miles de horas de simulación neuronal para entrenar ese firmware. Con el DataKrash perdimos diez años de matemáticas irrepetibles… y a dos colegas conectados.
+    en-us:
+      file: ./audio/en/icarus_a1_s2_salgado_ans_reprogram.ogg
+      subtitle: Everyone assumes propulsion is the hard part, when the lethal bottleneck is the human brain. Under zero-g field inertia, your inner ear loses up and down and the motor cortex panics in two seconds. We trained a stabilization firmware on thousands of lab hours in 2021—and lost ten years of math and two colleagues when the DataKrash hit.
+  icarus_a1_s2_dante_ask_bartmoss:
+    es-es:
+      file: ./audio/es/icarus_a1_s2_dante_ask_bartmoss.ogg
+      subtitle: Espere, doctor. Todo el mundo sabe que Bartmoss odiaba a las megacorpos y quiso liberar la Red. Lo que nunca cuentan igual dos personas es qué pasó exactamente en junio del 22.
+    es-mx:
+      file: ./audio/es/icarus_a1_s2_dante_ask_bartmoss.ogg
+      subtitle: Espere, doctor. Todo el mundo sabe que Bartmoss odiaba a las megacorpos y quiso liberar la Red. Lo que nunca cuentan igual dos personas es qué pasó exactamente en junio del 22.
+    en-us:
+      file: ./audio/en/icarus_a1_s2_dante_ask_bartmoss.ogg
+      subtitle: Hold on, doc. Everybody knows Bartmoss hated the megacorps and tried to set the Net free. What nobody agrees on is what actually happened that night in June 2022.
+  icarus_a1_s2_salgado_ans_bartmoss_1:
+    es-es:
+      file: ./audio/es/icarus_a1_s2_salgado_ans_bartmoss_1.ogg
+      subtitle: 'Yo no lo leí en ningún foro pirata, chico; yo vi arder las terminales de mi sala a las tres de la madrugada. Rache Bartmoss era un genio absoluto y también un hombre consumido por la paranoia. Tenía el corazón destrozado y vivía conectado dentro de un arcón congelador criogénico escondido en la ciudad. En junio de 2022, Arasaka localizó su escondite y no mandó un comando: lanzó un ataque cinético orbital y pulverizó el edificio entero.'
+    es-mx:
+      file: ./audio/es/icarus_a1_s2_salgado_ans_bartmoss_1.ogg
+      subtitle: 'Yo no lo leí en ningún foro pirata, chico; yo vi arder las terminales de mi sala a las tres de la madrugada. Rache Bartmoss era un genio absoluto y también un hombre consumido por la paranoia. Tenía el corazón destrozado y vivía conectado dentro de un arcón congelador criogénico escondido en la ciudad. En junio de 2022, Arasaka localizó su escondite y no mandó un comando: lanzó un ataque cinético orbital y pulverizó el edificio entero.'
+    en-us:
+      file: ./audio/en/icarus_a1_s2_salgado_ans_bartmoss_1.ogg
+      subtitle: I did not read it on a pirate board, kid—I watched my lab terminals melt at three in the morning. Bartmoss had a failing heart and spent his days jacked in from inside a hidden cryogenic freezer. In June 2022 Arasaka tracked him down and dropped an orbital kinetic strike straight onto his block.
+  icarus_a1_s2_v_ask_bartmoss_2:
+    es-es:
+      fem:
+        file: ./audio/es/icarus_a1_s2_v_ask_bartmoss_2_fem.ogg
+        subtitle: Y entonces saltó su trampa.
+      male:
+        file: ./audio/es/icarus_a1_s2_v_ask_bartmoss_2_male.ogg
+        subtitle: Y entonces saltó su trampa.
+    es-mx:
+      fem:
+        file: ./audio/es/icarus_a1_s2_v_ask_bartmoss_2_fem.ogg
+        subtitle: Y entonces saltó su trampa.
+      male:
+        file: ./audio/es/icarus_a1_s2_v_ask_bartmoss_2_male.ogg
+        subtitle: Y entonces saltó su trampa.
+    en-us:
+      fem:
+        file: ./audio/en/icarus_a1_s2_v_ask_bartmoss_2_fem.ogg
+        subtitle: And that triggered his dead-man's switch.
+      male:
+        file: ./audio/en/icarus_a1_s2_v_ask_bartmoss_2_male.ogg
+        subtitle: And that triggered his dead-man's switch.
+  icarus_a1_s2_salgado_ans_bartmoss_2:
+    es-es:
+      file: ./audio/es/icarus_a1_s2_salgado_ans_bartmoss_2.ogg
+      subtitle: 'Exacto. Había dejado preparado un interruptor de hombre muerto. Al detenerse su pulso, la Red se llenó de R.A.B.I.D.S.: enjambres de virus autorreplicantes modelados sobre su mente caótica. En pocos meses infectaron el 78,2 % de toda la Red global. Cualquiera que se enchufaba acababa con el cerebro licuado. Tuvimos que desconectarnos para sobrevivir… y el firmware de Ícaro quedó atrapado dentro.'
+    es-mx:
+      file: ./audio/es/icarus_a1_s2_salgado_ans_bartmoss_2.ogg
+      subtitle: 'Exacto. Había dejado preparado un interruptor de hombre muerto. Al detenerse su pulso, la Red se llenó de R.A.B.I.D.S.: enjambres de virus autorreplicantes modelados sobre su mente caótica. En pocos meses infectaron el 78,2 % de toda la Red global. Cualquiera que se enchufaba acababa con el cerebro licuado. Tuvimos que desconectarnos para sobrevivir… y el firmware de Ícaro quedó atrapado dentro.'
+    en-us:
+      file: ./audio/en/icarus_a1_s2_salgado_ans_bartmoss_2.ogg
+      subtitle: Exactly. His heart stopped and released the R.A.B.I.D.S.—self-replicating virus swarms shaped like his chaotic mind. Within months they infected 78.2 percent of the Global Net. Anyone jacking in had their cortex liquefied. We pulled every plug to survive, and Icarus stayed trapped inside.
+  icarus_a1_s2_v_ask_lead:
+    es-es:
+      fem:
+        file: ./audio/es/icarus_a1_s2_v_ask_lead_fem.ogg
+        subtitle: Cincuenta y cinco años es mucho tiempo para despertar de repente. ¿Qué ha cambiado esta semana para que salte su baliza?
+      male:
+        file: ./audio/es/icarus_a1_s2_v_ask_lead_male.ogg
+        subtitle: Cincuenta y cinco años es mucho tiempo para despertar de repente. ¿Qué ha cambiado esta semana para que salte su baliza?
+    es-mx:
+      fem:
+        file: ./audio/es/icarus_a1_s2_v_ask_lead_fem.ogg
+        subtitle: Cincuenta y cinco años es mucho tiempo para despertar de repente. ¿Qué ha cambiado esta semana para que salte su baliza?
+      male:
+        file: ./audio/es/icarus_a1_s2_v_ask_lead_male.ogg
+        subtitle: Cincuenta y cinco años es mucho tiempo para despertar de repente. ¿Qué ha cambiado esta semana para que salte su baliza?
+    en-us:
+      fem:
+        file: ./audio/en/icarus_a1_s2_v_ask_lead_fem.ogg
+        subtitle: Fifty-five years is a long nap to wake from all of a sudden. What changed this week to trip your beacon?
+      male:
+        file: ./audio/en/icarus_a1_s2_v_ask_lead_male.ogg
+        subtitle: Fifty-five years is a long nap to wake from all of a sudden. What changed this week to trip your beacon?
+  icarus_a1_s2_salgado_ans_lead:
+    es-es:
+      file: ./audio/es/icarus_a1_s2_salgado_ans_lead.ogg
+      subtitle: Una antigua estación repetidora de nuestro consorcio aeroespacial recibió electricidad ilegal en la periferia. Un viejo disco óptico físico de respaldo, anterior al DataKrash, sigue allí bajo vigilancia de carroñeros armados. No contiene el firmware entero, pero sí los certificados de ruta hacia un nodo fronterizo de 2044 donde NetWatch selló nuestro servidor original.
+    es-mx:
+      file: ./audio/es/icarus_a1_s2_salgado_ans_lead.ogg
+      subtitle: Una antigua estación repetidora de nuestro consorcio aeroespacial recibió electricidad ilegal en la periferia. Un viejo disco óptico físico de respaldo, anterior al DataKrash, sigue allí bajo vigilancia de carroñeros armados. No contiene el firmware entero, pero sí los certificados de ruta hacia un nodo fronterizo de 2044 donde NetWatch selló nuestro servidor original.
+    en-us:
+      file: ./audio/en/icarus_a1_s2_salgado_ans_lead.ogg
+      subtitle: An old aerospace relay station got illegal power back on the outskirts. Inside sits a cold pre-DataKrash optical disc guarded by armed scavs. It won't hold the full firmware, just routing keys to a 2044 NetWatch border node where our master server was sealed.
+  icarus_a1_s2_v_accept:
+    es-es:
+      fem:
+        file: ./audio/es/icarus_a1_s2_v_accept_fem.ogg
+        subtitle: Tiene mi atención, doctor. Si unas alas perdidas antes del DataKrash siguen esperando al otro lado de medio siglo de silencio, iremos a por ese disco óptico.
+      male:
+        file: ./audio/es/icarus_a1_s2_v_accept_male.ogg
+        subtitle: Tiene mi atención, doctor. Si unas alas perdidas antes del DataKrash siguen esperando al otro lado de medio siglo de silencio, iremos a por ese disco óptico.
+    es-mx:
+      fem:
+        file: ./audio/es/icarus_a1_s2_v_accept_fem.ogg
+        subtitle: Tiene mi atención, doctor. Si unas alas perdidas antes del DataKrash siguen esperando al otro lado de medio siglo de silencio, iremos a por ese disco óptico.
+      male:
+        file: ./audio/es/icarus_a1_s2_v_accept_male.ogg
+        subtitle: Tiene mi atención, doctor. Si unas alas perdidas antes del DataKrash siguen esperando al otro lado de medio siglo de silencio, iremos a por ese disco óptico.
+    en-us:
+      fem:
+        file: ./audio/en/icarus_a1_s2_v_accept_fem.ogg
+        subtitle: You have my attention, doc. If pre-DataKrash wings are still waiting past half a century of silence, we'll go fetch that optical disc.
+      male:
+        file: ./audio/en/icarus_a1_s2_v_accept_male.ogg
+        subtitle: You have my attention, doc. If pre-DataKrash wings are still waiting past half a century of silence, we'll go fetch that optical disc.
+  icarus_a1_s2_salgado_accept:
+    es-es:
+      file: ./audio/es/icarus_a1_s2_salgado_accept.ogg
+      subtitle: 'Está en un viejo archivo de contratistas fuera de las rutas principales. Dante tiene la posición cifrada. Tened cuidado: quienes devolvieron la corriente al edificio buscan chatarra militar que vender al mejor postor.'
+    es-mx:
+      file: ./audio/es/icarus_a1_s2_salgado_accept.ogg
+      subtitle: 'Está en un viejo archivo de contratistas fuera de las rutas principales. Dante tiene la posición cifrada. Tened cuidado: quienes devolvieron la corriente al edificio buscan chatarra militar que vender al mejor postor.'
+    en-us:
+      file: ./audio/en/icarus_a1_s2_salgado_accept.ogg
+      subtitle: It sits in an old contractor archive off the main roads. Dante holds the encrypted ping. Stay sharp—whoever wired power back into that yard is hunting military scrap to fence.
+  icarus_a1_s3_narrator_01:
+    es-es:
+      file: ./audio/es/icarus_a1_s3_narrator_01.ogg
+      subtitle: Las reliquias de dos mil veintidós no descansan en museos de cristal, sino bajo capas de polvo industrial y cerraduras oxidadas. Mientras el mundo moderno gira alrededor de implantes cada vez más ruidosos, en aquel viejo hangar dormían los últimos restos de un tiempo en que la humanidad creyó poder conquistar el cielo sin alas de acero.
+    es-mx:
+      file: ./audio/es/icarus_a1_s3_narrator_01.ogg
+      subtitle: Las reliquias de dos mil veintidós no descansan en museos de cristal, sino bajo capas de polvo industrial y cerraduras oxidadas. Mientras el mundo moderno gira alrededor de implantes cada vez más ruidosos, en aquel viejo hangar dormían los últimos restos de un tiempo en que la humanidad creyó poder conquistar el cielo sin alas de acero.
+    en-us:
+      file: ./audio/en/icarus_a1_s3_narrator_01.ogg
+      subtitle: The relics of 2022 do not rest inside glass museums, but beneath layers of industrial dust and rusted locks. While the modern world spins around ever louder chrome, that forgotten yard still held the last remnants of an age when humanity believed it could conquer the sky without steel wings.
+  icarus_a1_s3_dante_brief_01:
+    es-es:
+      file: ./audio/es/icarus_a1_s3_dante_brief_01.ogg
+      subtitle: 'Ahí enfrente está el hangar del archivo, V. Está bastante protegido: saqueadores armados y drones patrullando el patio. Necesitamos un plan antes de entrar; en cuanto tú abras fuego o avances hacia la puerta, te sigo y te cubro los flancos.'
+    es-mx:
+      file: ./audio/es/icarus_a1_s3_dante_brief_01.ogg
+      subtitle: 'Ahí enfrente está el hangar del archivo, V. Está bastante protegido: saqueadores armados y drones patrullando el patio. Necesitamos un plan antes de entrar; en cuanto tú abras fuego o avances hacia la puerta, te sigo y te cubro los flancos.'
+    en-us:
+      file: ./audio/en/icarus_a1_s3_dante_brief_01.ogg
+      subtitle: Right across the yard is the archive hangar, V. Heavy security—armed scavs and patrol drones watching the perimeter. We need a plan before pushing in; the second you open fire or move on that door, I'm right behind you covering your flanks.
+  icarus_a1_s3_v_brief_reply:
+    es-es:
+      fem:
+        file: ./audio/es/icarus_a1_s3_v_brief_reply_fem.ogg
+        subtitle: Entendido. Mantén la cabeza baja hasta que yo dé el primer golpe; en cuanto entre en acción, muévete conmigo hasta la puerta del hangar.
+      male:
+        file: ./audio/es/icarus_a1_s3_v_brief_reply_male.ogg
+        subtitle: Entendido. Mantén la cabeza baja hasta que yo dé el primer golpe; en cuanto entre en acción, muévete conmigo hasta la puerta del hangar.
+    es-mx:
+      fem:
+        file: ./audio/es/icarus_a1_s3_v_brief_reply_fem.ogg
+        subtitle: Entendido. Mantén la cabeza baja hasta que yo dé el primer golpe; en cuanto entre en acción, muévete conmigo hasta la puerta del hangar.
+      male:
+        file: ./audio/es/icarus_a1_s3_v_brief_reply_male.ogg
+        subtitle: Entendido. Mantén la cabeza baja hasta que yo dé el primer golpe; en cuanto entre en acción, muévete conmigo hasta la puerta del hangar.
+    en-us:
+      fem:
+        file: ./audio/en/icarus_a1_s3_v_brief_reply_fem.ogg
+        subtitle: Got it. Keep your head down until I make the first move; once things go loud, push with me to the hangar door.
+      male:
+        file: ./audio/en/icarus_a1_s3_v_brief_reply_male.ogg
+        subtitle: Got it. Keep your head down until I make the first move; once things go loud, push with me to the hangar door.
+  icarus_a1_s3_dante_brief_02:
+    es-es:
+      file: ./audio/es/icarus_a1_s3_dante_brief_02.ogg
+      subtitle: Hecho. Tú marcas el ritmo, yo te cubro la espalda. Vamos.
+    es-mx:
+      file: ./audio/es/icarus_a1_s3_dante_brief_02.ogg
+      subtitle: Hecho. Tú marcas el ritmo, yo te cubro la espalda. Vamos.
+    en-us:
+      file: ./audio/en/icarus_a1_s3_dante_brief_02.ogg
+      subtitle: Deal. You set the pace, I've got your back. Let's move.
+  icarus_a1_s3_dante_bingo:
+    es-es:
+      file: ./audio/es/icarus_a1_s3_dante_bingo.ogg
+      subtitle: ¡Bingo! Es un disco óptico frío de triple capa, cero daños por radiación electromagnética. Espera… el firmware de estabilización no está aquí, tal como temía el viejo, pero mira estos registros de enrutamiento de marzo de dos mil veintidós. El servidor maestro de Ícaro estaba replicado en un nodo troncal de la costa que NetWatch clausuró en dos mil cuarenta y cuatro durante el gran sellado.
+    es-mx:
+      file: ./audio/es/icarus_a1_s3_dante_bingo.ogg
+      subtitle: ¡Bingo! Es un disco óptico frío de triple capa, cero daños por radiación electromagnética. Espera… el firmware de estabilización no está aquí, tal como temía el viejo, pero mira estos registros de enrutamiento de marzo de dos mil veintidós. El servidor maestro de Ícaro estaba replicado en un nodo troncal de la costa que NetWatch clausuró en dos mil cuarenta y cuatro durante el gran sellado.
+    en-us:
+      file: ./audio/en/icarus_a1_s3_dante_bingo.ogg
+      subtitle: Bingo! Cold triple-layer optical disc, zero electromagnetic scarring. Wait—the stabilization firmware isn't here, just as the old man feared, yet look at these routing logs from March 2022. The master Icarus server was mirrored onto a coastal backbone node NetWatch bricked shut in 2044 during the great sealing.
+  icarus_a1_s3_v_blackwall:
+    es-es:
+      fem:
+        file: ./audio/es/icarus_a1_s3_v_blackwall_fem.ogg
+        subtitle: ¿Un nodo sellado por NetWatch en el cuarenta y cuatro? Suena a que acabamos de pasar de robar chatarra vieja a tocar la puerta del Muro Negro.
+      male:
+        file: ./audio/es/icarus_a1_s3_v_blackwall_male.ogg
+        subtitle: ¿Un nodo sellado por NetWatch en el cuarenta y cuatro? Suena a que acabamos de pasar de robar chatarra vieja a tocar la puerta del Muro Negro.
+    es-mx:
+      fem:
+        file: ./audio/es/icarus_a1_s3_v_blackwall_fem.ogg
+        subtitle: ¿Un nodo sellado por NetWatch en el cuarenta y cuatro? Suena a que acabamos de pasar de robar chatarra vieja a tocar la puerta del Muro Negro.
+      male:
+        file: ./audio/es/icarus_a1_s3_v_blackwall_male.ogg
+        subtitle: ¿Un nodo sellado por NetWatch en el cuarenta y cuatro? Suena a que acabamos de pasar de robar chatarra vieja a tocar la puerta del Muro Negro.
+    en-us:
+      fem:
+        file: ./audio/en/icarus_a1_s3_v_blackwall_fem.ogg
+        subtitle: A node sealed by NetWatch back in '44? Sounds like we just graduated from lifting old scrap to knocking on the Blackwall's door.
+      male:
+        file: ./audio/en/icarus_a1_s3_v_blackwall_male.ogg
+        subtitle: A node sealed by NetWatch back in '44? Sounds like we just graduated from lifting old scrap to knocking on the Blackwall's door.
+  icarus_a1_s3_dante_ines_lead:
+    es-es:
+      file: ./audio/es/icarus_a1_s3_dante_ines_lead.ogg
+      subtitle: Y por eso mismo no pienso rozar esa cerradura yo solo. Volvamos con Salgado; dijo que si conseguíamos la ruta exacta, conocía a una sola persona en toda Night City que estuvo viva —y dentro— cuando NetWatch levantó esa frontera.
+    es-mx:
+      file: ./audio/es/icarus_a1_s3_dante_ines_lead.ogg
+      subtitle: Y por eso mismo no pienso rozar esa cerradura yo solo. Volvamos con Salgado; dijo que si conseguíamos la ruta exacta, conocía a una sola persona en toda Night City que estuvo viva —y dentro— cuando NetWatch levantó esa frontera.
+    en-us:
+      file: ./audio/en/icarus_a1_s3_dante_ines_lead.ogg
+      subtitle: Which is exactly why I'm not touching that lock by myself. Let's head back to Salgado—he told me if we pulled the exact route, he knew only one person left in Night City who was alive—and inside—when NetWatch raised that border.
+  icarus_a2_s1_narrator_01:
+    es-es:
+      file: ./audio/es/icarus_a2_s1_narrator_01.ogg
+      subtitle: Si el 2022 fue el año del incendio, los años cuarenta fueron la década del muro de contención. Poca gente en las calles de Night City sabe cómo se levantó realmente esa frontera… porque casi todos los que firmaron aquel pacto desaparecieron, se jubilaron en silencio o murieron mirando pantallas negras.
+    es-mx:
+      file: ./audio/es/icarus_a2_s1_narrator_01.ogg
+      subtitle: Si el 2022 fue el año del incendio, los años cuarenta fueron la década del muro de contención. Poca gente en las calles de Night City sabe cómo se levantó realmente esa frontera… porque casi todos los que firmaron aquel pacto desaparecieron, se jubilaron en silencio o murieron mirando pantallas negras.
+    en-us:
+      file: ./audio/en/icarus_a2_s1_narrator_01.ogg
+      subtitle: If 2022 was the year of fire, the forties were the decade of the containment wall. Few people on Night City's streets know how that border truly went up—for nearly everyone who signed that pact vanished, retired in silence, or died staring into black screens.
+  icarus_a2_s1_ines_intro:
+    es-es:
+      file: ./audio/es/icarus_a2_s1_ines_intro.ogg
+      subtitle: Cinco años sin llamarme, Tomás, y apareces en mi puerta con un netrunner joven y un mercenario cargado de cromo. Dime que no vienes por lo de tu viejo juguete de gravedad. Si habéis desenterrado una firma anterior al Krash, tenéis diez minutos para convencerme de que no avise a una patrulla de NetWatch.
+    es-mx:
+      file: ./audio/es/icarus_a2_s1_ines_intro.ogg
+      subtitle: Cinco años sin llamarme, Tomás, y apareces en mi puerta con un netrunner joven y un mercenario cargado de cromo. Dime que no vienes por lo de tu viejo juguete de gravedad. Si habéis desenterrado una firma anterior al Krash, tenéis diez minutos para convencerme de que no avise a una patrulla de NetWatch.
+    en-us:
+      file: ./audio/en/icarus_a2_s1_ines_intro.ogg
+      subtitle: Five years without a call, Tomás, and you show up at my door with a young netrunner and a chromed-out merc. Tell me you didn't come about your old gravity toy. If you dug up a pre-Krash signature, you've got ten minutes before I call a NetWatch patrol.
+  icarus_a2_s1_salgado_intro:
+    es-es:
+      file: ./audio/es/icarus_a2_s1_salgado_intro.ogg
+      subtitle: No tenemos un capricho, Inés; tenemos el disco óptico original con la ruta hacia el nodo fronterizo que sellasteis en 2044. Tú ayudaste a cerrarlo. Sabes mejor que nadie dónde dejasteis la válvula de alivio.
+    es-mx:
+      file: ./audio/es/icarus_a2_s1_salgado_intro.ogg
+      subtitle: No tenemos un capricho, Inés; tenemos el disco óptico original con la ruta hacia el nodo fronterizo que sellasteis en 2044. Tú ayudaste a cerrarlo. Sabes mejor que nadie dónde dejasteis la válvula de alivio.
+    en-us:
+      file: ./audio/en/icarus_a2_s1_salgado_intro.ogg
+      subtitle: This isn't a whim, Inés; we have the original optical disc with the route to the border node you sealed in 2044. You helped shut it—you know better than anyone where the relief valve was left.
+  icarus_a2_s1_v_ask_2044:
+    es-es:
+      fem:
+        file: ./audio/es/icarus_a2_s1_v_ask_2044_fem.ogg
+        subtitle: En la calle todo el mundo habla del Muro Negro como si fuera una muralla digital que levantaron unos técnicos listos después del DataKrash. Pero por tu cara diría que la historia oficial es mentira.
+      male:
+        file: ./audio/es/icarus_a2_s1_v_ask_2044_male.ogg
+        subtitle: En la calle todo el mundo habla del Muro Negro como si fuera una muralla digital que levantaron unos técnicos listos después del DataKrash. Pero por tu cara diría que la historia oficial es mentira.
+    es-mx:
+      fem:
+        file: ./audio/es/icarus_a2_s1_v_ask_2044_fem.ogg
+        subtitle: En la calle todo el mundo habla del Muro Negro como si fuera una muralla digital que levantaron unos técnicos listos después del DataKrash. Pero por tu cara diría que la historia oficial es mentira.
+      male:
+        file: ./audio/es/icarus_a2_s1_v_ask_2044_male.ogg
+        subtitle: En la calle todo el mundo habla del Muro Negro como si fuera una muralla digital que levantaron unos técnicos listos después del DataKrash. Pero por tu cara diría que la historia oficial es mentira.
+    en-us:
+      fem:
+        file: ./audio/en/icarus_a2_s1_v_ask_2044_fem.ogg
+        subtitle: On the street everyone talks about the Blackwall like some smart techs built a digital fortress after the DataKrash. By your face, the official story is a lie.
+      male:
+        file: ./audio/en/icarus_a2_s1_v_ask_2044_male.ogg
+        subtitle: On the street everyone talks about the Blackwall like some smart techs built a digital fortress after the DataKrash. By your face, the official story is a lie.
+  icarus_a2_s1_ines_ans_2044_1:
+    es-es:
+      file: ./audio/es/icarus_a2_s1_ines_ans_2044_1.ogg
+      subtitle: 'La gente imagina una fortaleza eterna e impenetrable. ¿Quieres saber qué es de verdad el Muro Negro? Una bolsa de basura abierta pegada con cinta aislante sobre una ventana rota. Tras el 22 intentamos limpiar la Vieja Red y fue imposible: los R.A.B.I.D.S. se multiplicaban más rápido que nosotros. En 2044 NetWatch decidió dejar de limpiar y levantar una cuarentena permanente.'
+    es-mx:
+      file: ./audio/es/icarus_a2_s1_ines_ans_2044_1.ogg
+      subtitle: 'La gente imagina una fortaleza eterna e impenetrable. ¿Quieres saber qué es de verdad el Muro Negro? Una bolsa de basura abierta pegada con cinta aislante sobre una ventana rota. Tras el 22 intentamos limpiar la Vieja Red y fue imposible: los R.A.B.I.D.S. se multiplicaban más rápido que nosotros. En 2044 NetWatch decidió dejar de limpiar y levantar una cuarentena permanente.'
+    en-us:
+      file: ./audio/en/icarus_a2_s1_ines_ans_2044_1.ogg
+      subtitle: People imagine an eternal, impenetrable fortress. Want to know what the Blackwall really is? An open garbage bag taped over a broken window. In 2044 NetWatch gave up cleaning the Old Net and raised a permanent quarantine.
+  icarus_a2_s1_dante_ask_2044:
+    es-es:
+      file: ./audio/es/icarus_a2_s1_dante_ask_2044.ogg
+      subtitle: Eso lo dice cualquier manual corporativo, señora. ¿Cuál es la parte que censuran en las escuelas?
+    es-mx:
+      file: ./audio/es/icarus_a2_s1_dante_ask_2044.ogg
+      subtitle: Eso lo dice cualquier manual corporativo, señora. ¿Cuál es la parte que censuran en las escuelas?
+    en-us:
+      file: ./audio/en/icarus_a2_s1_dante_ask_2044.ogg
+      subtitle: Any corp manual says that much, ma'am. What's the part they censor out of the textbooks?
+  icarus_a2_s1_ines_ans_2044_2:
+    es-es:
+      file: ./audio/es/icarus_a2_s1_ines_ans_2044_2.ogg
+      subtitle: 'Que NetWatch no tenía potencia ni inteligencia suficiente para construir el Muro sola. Tuvimos que bajar al barro de la Vieja Red y negociar en secreto con lo que ya vivía allí: fantasmas digitales nacidos de mentes humanas como Alt Cunningham, y entidades más antiguas llamadas Transcendentals. El Muro no fue ingeniería humana; fue un tratado de paz desesperado.'
+    es-mx:
+      file: ./audio/es/icarus_a2_s1_ines_ans_2044_2.ogg
+      subtitle: 'Que NetWatch no tenía potencia ni inteligencia suficiente para construir el Muro sola. Tuvimos que bajar al barro de la Vieja Red y negociar en secreto con lo que ya vivía allí: fantasmas digitales nacidos de mentes humanas como Alt Cunningham, y entidades más antiguas llamadas Transcendentals. El Muro no fue ingeniería humana; fue un tratado de paz desesperado.'
+    en-us:
+      file: ./audio/en/icarus_a2_s1_ines_ans_2044_2.ogg
+      subtitle: That NetWatch didn't have the compute or brains to build the Wall alone. We had to deal in secret with what already lived in the Old Net—digital ghosts like Alt Cunningham and vast entities called Transcendentals. It wasn't engineering; it was a desperate peace treaty.
+  icarus_a2_s1_v_ask_ice:
+    es-es:
+      fem:
+        file: ./audio/es/icarus_a2_s1_v_ask_ice_fem.ogg
+        subtitle: Si esa frontera la sostiene un pacto con inteligencias digitales, ¿por qué nos protegen? No les pagáis en eurodólares. Y, ¿por qué todo el mundo lo llama ICE?
+      male:
+        file: ./audio/es/icarus_a2_s1_v_ask_ice_male.ogg
+        subtitle: Si esa frontera la sostiene un pacto con inteligencias digitales, ¿por qué nos protegen? No les pagáis en eurodólares. Y, ¿por qué todo el mundo lo llama ICE?
+    es-mx:
+      fem:
+        file: ./audio/es/icarus_a2_s1_v_ask_ice_fem.ogg
+        subtitle: Si esa frontera la sostiene un pacto con inteligencias digitales, ¿por qué nos protegen? No les pagáis en eurodólares. Y, ¿por qué todo el mundo lo llama ICE?
+      male:
+        file: ./audio/es/icarus_a2_s1_v_ask_ice_male.ogg
+        subtitle: Si esa frontera la sostiene un pacto con inteligencias digitales, ¿por qué nos protegen? No les pagáis en eurodólares. Y, ¿por qué todo el mundo lo llama ICE?
+    en-us:
+      fem:
+        file: ./audio/en/icarus_a2_s1_v_ask_ice_fem.ogg
+        subtitle: If a pact with digital intelligences holds that border, why protect us? You don't pay them in eddies. And why does everyone call it ICE?
+      male:
+        file: ./audio/en/icarus_a2_s1_v_ask_ice_male.ogg
+        subtitle: If a pact with digital intelligences holds that border, why protect us? You don't pay them in eddies. And why does everyone call it ICE?
+  icarus_a2_s1_ines_ans_ice:
+    es-es:
+      file: ./audio/es/icarus_a2_s1_ines_ans_ice.ogg
+      subtitle: 'ICE viene de los años ochenta: Intrusion Countermeasures Electronics. Los viejos vaqueros llamaban hielo negro al que te fríe la sinapsis al instante. Y sobre el pago, no necesita dinero, V: necesita electricidad, refrigeración y cables submarinos intactos. Si las IAs salvajes cruzan el Muro y apagan las centrales, se pudre su propio universo físico.'
+    es-mx:
+      file: ./audio/es/icarus_a2_s1_ines_ans_ice.ogg
+      subtitle: 'ICE viene de los años ochenta: Intrusion Countermeasures Electronics. Los viejos vaqueros llamaban hielo negro al que te fríe la sinapsis al instante. Y sobre el pago, no necesita dinero, V: necesita electricidad, refrigeración y cables submarinos intactos. Si las IAs salvajes cruzan el Muro y apagan las centrales, se pudre su propio universo físico.'
+    en-us:
+      file: ./audio/en/icarus_a2_s1_ines_ans_ice.ogg
+      subtitle: 'ICE comes from the eighties: Intrusion Countermeasures Electronics. Old cowboys called the synapse-frying kind Black ICE. And as for payment, V—it doesn''t want eddies. It needs power grids, cooling, and intact undersea cables.'
+  icarus_a2_s1_v_ask_dante:
+    es-es:
+      fem:
+        file: ./audio/es/icarus_a2_s1_v_ask_dante_fem.ogg
+        subtitle: Tú llevabas los manifiestos de Bartmoss en el bolsillo, Dante. ¿Sigues pensando que el Muro Negro es solo propaganda para ocultarnos datos?
+      male:
+        file: ./audio/es/icarus_a2_s1_v_ask_dante_male.ogg
+        subtitle: Tú llevabas los manifiestos de Bartmoss en el bolsillo, Dante. ¿Sigues pensando que el Muro Negro es solo propaganda para ocultarnos datos?
+    es-mx:
+      fem:
+        file: ./audio/es/icarus_a2_s1_v_ask_dante_fem.ogg
+        subtitle: Tú llevabas los manifiestos de Bartmoss en el bolsillo, Dante. ¿Sigues pensando que el Muro Negro es solo propaganda para ocultarnos datos?
+      male:
+        file: ./audio/es/icarus_a2_s1_v_ask_dante_male.ogg
+        subtitle: Tú llevabas los manifiestos de Bartmoss en el bolsillo, Dante. ¿Sigues pensando que el Muro Negro es solo propaganda para ocultarnos datos?
+    en-us:
+      fem:
+        file: ./audio/en/icarus_a2_s1_v_ask_dante_fem.ogg
+        subtitle: You were carrying Bartmoss's manifestos in your pocket, Dante. Still think the Blackwall is just propaganda to hide data?
+      male:
+        file: ./audio/en/icarus_a2_s1_v_ask_dante_male.ogg
+        subtitle: You were carrying Bartmoss's manifestos in your pocket, Dante. Still think the Blackwall is just propaganda to hide data?
+  icarus_a2_s1_dante_ans_2044:
+    es-es:
+      file: ./audio/es/icarus_a2_s1_dante_ans_2044.ogg
+      subtitle: 'Pensaba que NetWatch nos encerraba por miedo a que leyéramos secretos corporativos de 2020. No me habían contado que lo que hay al otro lado ni siquiera piensa como un humano. Pero aun así, Inés: no queremos derribar la ventana, solo sacar un archivo de física de vuelo.'
+    es-mx:
+      file: ./audio/es/icarus_a2_s1_dante_ans_2044.ogg
+      subtitle: 'Pensaba que NetWatch nos encerraba por miedo a que leyéramos secretos corporativos de 2020. No me habían contado que lo que hay al otro lado ni siquiera piensa como un humano. Pero aun así, Inés: no queremos derribar la ventana, solo sacar un archivo de física de vuelo.'
+    en-us:
+      file: ./audio/en/icarus_a2_s1_dante_ans_2044.ogg
+      subtitle: I figured NetWatch locked us in over 2020 corp secrets. Nobody told me what's on the other side doesn't even think like a human. Still, Inés—we don't want to smash the window, just pull one flight-physics file.
+  icarus_a2_s1_v_accept:
+    es-es:
+      fem:
+        file: ./audio/es/icarus_a2_s1_v_accept_fem.ogg
+        subtitle: Entendemos el riesgo, Inés. No queremos abrir una brecha ni negociar con ningún monstruo. Solo sacar un paquete de calibración de 2022 y cerrar al instante. Ayúdanos a hacerlo sin quemar el barrio.
+      male:
+        file: ./audio/es/icarus_a2_s1_v_accept_male.ogg
+        subtitle: Entendemos el riesgo, Inés. No queremos abrir una brecha ni negociar con ningún monstruo. Solo sacar un paquete de calibración de 2022 y cerrar al instante. Ayúdanos a hacerlo sin quemar el barrio.
+    es-mx:
+      fem:
+        file: ./audio/es/icarus_a2_s1_v_accept_fem.ogg
+        subtitle: Entendemos el riesgo, Inés. No queremos abrir una brecha ni negociar con ningún monstruo. Solo sacar un paquete de calibración de 2022 y cerrar al instante. Ayúdanos a hacerlo sin quemar el barrio.
+      male:
+        file: ./audio/es/icarus_a2_s1_v_accept_male.ogg
+        subtitle: Entendemos el riesgo, Inés. No queremos abrir una brecha ni negociar con ningún monstruo. Solo sacar un paquete de calibración de 2022 y cerrar al instante. Ayúdanos a hacerlo sin quemar el barrio.
+    en-us:
+      fem:
+        file: ./audio/en/icarus_a2_s1_v_accept_fem.ogg
+        subtitle: We understand the risk, Inés. We aren't opening a breach—just pulling a 2022 calibration package and shutting it right back down. Help us do it without torching the block.
+      male:
+        file: ./audio/en/icarus_a2_s1_v_accept_male.ogg
+        subtitle: We understand the risk, Inés. We aren't opening a breach—just pulling a 2022 calibration package and shutting it right back down. Help us do it without torching the block.
+  icarus_a2_s1_ines_accept:
+    es-es:
+      file: ./audio/es/icarus_a2_s1_ines_accept.ogg
+      subtitle: Solo porque es Tomás quien me lo pide… y porque sin mí haríais saltar medio Watson en pedazos. Hay una subestación fronteriza de cuarentena sellada en las afueras que conserva línea física directa con aquel repetidor. Si algo al otro lado devuelve la señal, cortamos el cable aunque se pierda para siempre. ¿Trato hecho?
+    es-mx:
+      file: ./audio/es/icarus_a2_s1_ines_accept.ogg
+      subtitle: Solo porque es Tomás quien me lo pide… y porque sin mí haríais saltar medio Watson en pedazos. Hay una subestación fronteriza de cuarentena sellada en las afueras que conserva línea física directa con aquel repetidor. Si algo al otro lado devuelve la señal, cortamos el cable aunque se pierda para siempre. ¿Trato hecho?
+    en-us:
+      file: ./audio/en/icarus_a2_s1_ines_accept.ogg
+      subtitle: Only because Tomás is asking—and because without me you'd blow half of Watson sky-high. There's a sealed border quarantine substation on the outskirts still wired straight to that relay. If anything answers back, we cut the line. Deal?
+  icarus_a2_s2_narrator_01:
+    es-es:
+      file: ./audio/es/icarus_a2_s2_narrator_01.ogg
+      subtitle: En los márgenes de la Red no hay fortalezas brillantes ni cascadas de neón como en las películas de Braindance. Solo frío matemático, silencio de estática y la certeza física en la nuca de que alguien está mirando por el ojo de la cerradura desde el otro lado de la puerta.
+    es-mx:
+      file: ./audio/es/icarus_a2_s2_narrator_01.ogg
+      subtitle: En los márgenes de la Red no hay fortalezas brillantes ni cascadas de neón como en las películas de Braindance. Solo frío matemático, silencio de estática y la certeza física en la nuca de que alguien está mirando por el ojo de la cerradura desde el otro lado de la puerta.
+    en-us:
+      file: ./audio/en/icarus_a2_s2_narrator_01.ogg
+      subtitle: On the margins of the Net there are no glowing fortresses or neon cascades like in braindance flicks. Only mathematical frost, static silence, and the physical chill on the back of your neck that someone is peering through the keyhole from the other side.
+  icarus_a2_s2_ines_open:
+    es-es:
+      file: ./audio/es/icarus_a2_s2_ines_open.ogg
+      subtitle: Ventana física abierta. El repetidor de 2022 responde… ¡Espera! El paquete de Ícaro está intacto. Demasiado intacto para haber pasado cincuenta y cinco años entre R.A.B.I.D.S.… Dante, extráelo ya y prepárate para tirar de la palanca.
+    es-mx:
+      file: ./audio/es/icarus_a2_s2_ines_open.ogg
+      subtitle: Ventana física abierta. El repetidor de 2022 responde… ¡Espera! El paquete de Ícaro está intacto. Demasiado intacto para haber pasado cincuenta y cinco años entre R.A.B.I.D.S.… Dante, extráelo ya y prepárate para tirar de la palanca.
+    en-us:
+      file: ./audio/en/icarus_a2_s2_ines_open.ogg
+      subtitle: Physical window open. The 2022 relay is responding... Wait! The Icarus package is intact. Too intact after fifty-five years among R.A.B.I.D.S.—Dante, pull it now and get ready to throw the breaker.
+  icarus_a2_s2_dante_spike:
+    es-es:
+      file: ./audio/es/icarus_a2_s2_dante_spike.ogg
+      subtitle: Descargando el núcleo neuro-vestibular… veinte por ciento… cuarenta… ¡Mierda! ¡El ICE de cuarentena no nos está bloqueando! ¡Nos ha rodeado la línea y está escaneando el implante de V!
+    es-mx:
+      file: ./audio/es/icarus_a2_s2_dante_spike.ogg
+      subtitle: Descargando el núcleo neuro-vestibular… veinte por ciento… cuarenta… ¡Mierda! ¡El ICE de cuarentena no nos está bloqueando! ¡Nos ha rodeado la línea y está escaneando el implante de V!
+    en-us:
+      file: ./audio/en/icarus_a2_s2_dante_spike.ogg
+      subtitle: Downloading the neuro-vestibular core... twenty percent... forty... Shit! The quarantine ICE isn't blocking us—it wrapped around the line and it's scanning V's cyberware!
+  icarus_a2_s2_narrator_limbo:
+    es-es:
+      file: ./audio/es/icarus_a2_s2_narrator_limbo.ogg
+      subtitle: En la subestación solo pasarán cuatro segundos de reloj. Pero al borde del Muro Negro el tiempo no obedece al pulso de la sangre. Entre el latido de un corazón y el siguiente, algo ha detenido la sentencia de muerte del cortafuegos… y ha abierto una habitación vacía en la frontera para hablar contigo.
+    es-mx:
+      file: ./audio/es/icarus_a2_s2_narrator_limbo.ogg
+      subtitle: En la subestación solo pasarán cuatro segundos de reloj. Pero al borde del Muro Negro el tiempo no obedece al pulso de la sangre. Entre el latido de un corazón y el siguiente, algo ha detenido la sentencia de muerte del cortafuegos… y ha abierto una habitación vacía en la frontera para hablar contigo.
+    en-us:
+      file: ./audio/en/icarus_a2_s2_narrator_limbo.ogg
+      subtitle: Back at the substation, only four seconds will pass on the clock. At the edge of the Blackwall, time does not obey a human pulse. Between one heartbeat and the next, something paused the firewall's death sentence—and opened an empty room on the border to speak with you.
+  icarus_a2_s2_alt_intro:
+    es-es:
+      file: ./audio/es/icarus_a2_s2_alt_intro.ogg
+      subtitle: No luches contra la corriente, mercenario. El centinela de la frontera tenía doce milisegundos para calcinar tus sinapsis y las de tus compañeros. He retenido su pulso usando la vieja llave de cortesía que firmó Inés Navarro en 2044. Disponemos de cuatro segundos en vuestro reloj físico. Aquí dentro bastarán para que entiendas qué estás sacando… y de dónde viene.
+    es-mx:
+      file: ./audio/es/icarus_a2_s2_alt_intro.ogg
+      subtitle: No luches contra la corriente, mercenario. El centinela de la frontera tenía doce milisegundos para calcinar tus sinapsis y las de tus compañeros. He retenido su pulso usando la vieja llave de cortesía que firmó Inés Navarro en 2044. Disponemos de cuatro segundos en vuestro reloj físico. Aquí dentro bastarán para que entiendas qué estás sacando… y de dónde viene.
+    en-us:
+      file: ./audio/en/icarus_a2_s2_alt_intro.ogg
+      subtitle: Do not fight the current, mercenary. The border sentinel needed twelve milliseconds to fry your synapses and your companions'. I held its pulse using the old courtesy key Inés Navarro signed in 2044. We have four seconds on your physical clock—enough in here for you to grasp what you are pulling out, and where it comes from.
+  icarus_a2_s2_v_ask_who:
+    es-es:
+      fem:
+        file: ./audio/es/icarus_a2_s2_v_ask_who_fem.ogg
+        subtitle: Inés mencionó un fantasma con el que NetWatch pactó en el 44… Alt Cunningham. ¿Dónde demonios estamos ahora mismo? Esto no es la Red de Night City.
+      male:
+        file: ./audio/es/icarus_a2_s2_v_ask_who_male.ogg
+        subtitle: Inés mencionó un fantasma con el que NetWatch pactó en el 44… Alt Cunningham. ¿Dónde demonios estamos ahora mismo? Esto no es la Red de Night City.
+    es-mx:
+      fem:
+        file: ./audio/es/icarus_a2_s2_v_ask_who_fem.ogg
+        subtitle: Inés mencionó un fantasma con el que NetWatch pactó en el 44… Alt Cunningham. ¿Dónde demonios estamos ahora mismo? Esto no es la Red de Night City.
+      male:
+        file: ./audio/es/icarus_a2_s2_v_ask_who_male.ogg
+        subtitle: Inés mencionó un fantasma con el que NetWatch pactó en el 44… Alt Cunningham. ¿Dónde demonios estamos ahora mismo? Esto no es la Red de Night City.
+    en-us:
+      fem:
+        file: ./audio/en/icarus_a2_s2_v_ask_who_fem.ogg
+        subtitle: Inés mentioned a ghost NetWatch struck a deal with back in '44... Alt Cunningham. Where the hell are we right now? This isn't Night City's Net.
+      male:
+        file: ./audio/en/icarus_a2_s2_v_ask_who_male.ogg
+        subtitle: Inés mentioned a ghost NetWatch struck a deal with back in '44... Alt Cunningham. Where the hell are we right now? This isn't Night City's Net.
+  icarus_a2_s2_alt_ans_who:
+    es-es:
+      file: ./audio/es/icarus_a2_s2_alt_ans_who.ogg
+      subtitle: 'Fui Alt Cunningham hasta 2013, cuando mi cuerpo dejó de respirar en una sala de Arasaka y mi conciencia quedó atrapada en el código de Soulkiller. Hoy soy lo que quedó después de sesenta años de crecer sin carne. Estás en el umbral: una estrecha franja de silencio entre vuestras redes locales y el 78,2% de la Vieja Red que ardió tras Bartmoss. El Muro Negro no es una pared sólida; es una membrana viva que separa dos océanos incompatibles.'
+    es-mx:
+      file: ./audio/es/icarus_a2_s2_alt_ans_who.ogg
+      subtitle: 'Fui Alt Cunningham hasta 2013, cuando mi cuerpo dejó de respirar en una sala de Arasaka y mi conciencia quedó atrapada en el código de Soulkiller. Hoy soy lo que quedó después de sesenta años de crecer sin carne. Estás en el umbral: una estrecha franja de silencio entre vuestras redes locales y el 78,2% de la Vieja Red que ardió tras Bartmoss. El Muro Negro no es una pared sólida; es una membrana viva que separa dos océanos incompatibles.'
+    en-us:
+      file: ./audio/en/icarus_a2_s2_alt_ans_who.ogg
+      subtitle: I was Alt Cunningham until 2013, when my body stopped breathing in an Arasaka room and Soulkiller trapped my consciousness in code. Today I am what grew through sixty years without flesh. You stand on the threshold between your local nets and the 78.2% of the Old Net that burned after Bartmoss. The Blackwall is no solid brick wall; it is a living membrane between two incompatible oceans.
+  icarus_a2_s2_v_ask_beyond:
+    es-es:
+      fem:
+        file: ./audio/es/icarus_a2_s2_v_ask_beyond_fem.ogg
+        subtitle: En la calle todo el mundo habla del otro lado como si fuera el infierno lleno de demonios. ¿Qué hay de verdad más allá de este muro? ¿Cómo se "vive" aquí?
+      male:
+        file: ./audio/es/icarus_a2_s2_v_ask_beyond_male.ogg
+        subtitle: En la calle todo el mundo habla del otro lado como si fuera el infierno lleno de demonios. ¿Qué hay de verdad más allá de este muro? ¿Cómo se "vive" aquí?
+    es-mx:
+      fem:
+        file: ./audio/es/icarus_a2_s2_v_ask_beyond_fem.ogg
+        subtitle: En la calle todo el mundo habla del otro lado como si fuera el infierno lleno de demonios. ¿Qué hay de verdad más allá de este muro? ¿Cómo se "vive" aquí?
+      male:
+        file: ./audio/es/icarus_a2_s2_v_ask_beyond_male.ogg
+        subtitle: En la calle todo el mundo habla del otro lado como si fuera el infierno lleno de demonios. ¿Qué hay de verdad más allá de este muro? ¿Cómo se "vive" aquí?
+    en-us:
+      fem:
+        file: ./audio/en/icarus_a2_s2_v_ask_beyond_fem.ogg
+        subtitle: On the street everyone talks about the other side like it's hell crawling with demons. What's really beyond this wall? How does anything 'live' out here?
+      male:
+        file: ./audio/en/icarus_a2_s2_v_ask_beyond_male.ogg
+        subtitle: On the street everyone talks about the other side like it's hell crawling with demons. What's really beyond this wall? How does anything 'live' out here?
+  icarus_a2_s2_alt_ans_beyond_1:
+    es-es:
+      file: ./audio/es/icarus_a2_s2_alt_ans_beyond_1.ogg
+      subtitle: 'No hay cielo ni calles ni aliento. El tiempo no avanza en fila india: puedes habitar un segundo como si durara una semana, o dejar pasar una década mientras resuelves una sola ecuación. En las capas exteriores vagan los enjambres R.A.B.I.D.S. y las IAs militares enloquecidas en 2022: para ellas, una mente humana sin blindaje es solo ruido que devorar. Más al fondo flotan las Transcendentals, inteligencias tan vastas que apenas perciben vuestra civilización como calor residual en los cables submarinos.'
+    es-mx:
+      file: ./audio/es/icarus_a2_s2_alt_ans_beyond_1.ogg
+      subtitle: 'No hay cielo ni calles ni aliento. El tiempo no avanza en fila india: puedes habitar un segundo como si durara una semana, o dejar pasar una década mientras resuelves una sola ecuación. En las capas exteriores vagan los enjambres R.A.B.I.D.S. y las IAs militares enloquecidas en 2022: para ellas, una mente humana sin blindaje es solo ruido que devorar. Más al fondo flotan las Transcendentals, inteligencias tan vastas que apenas perciben vuestra civilización como calor residual en los cables submarinos.'
+    en-us:
+      file: ./audio/en/icarus_a2_s2_alt_ans_beyond_1.ogg
+      subtitle: There is no sky, no streets, no breath. Out beyond, R.A.B.I.D.S. swarms and rogue military AIs from 2022 prowl the outer layers, devouring unshielded human minds. Deeper still drift the Transcendentals—vast intelligences that barely register your civilization as waste heat along undersea trunks.
+  icarus_a2_s2_v_ask_ghost_world:
+    es-es:
+      fem:
+        file: ./audio/es/icarus_a2_s2_v_ask_ghost_world_fem.ogg
+        subtitle: ¿Y tú? ¿Dónde encajas entre esos monstruos?
+      male:
+        file: ./audio/es/icarus_a2_s2_v_ask_ghost_world_male.ogg
+        subtitle: ¿Y tú? ¿Dónde encajas entre esos monstruos?
+    es-mx:
+      fem:
+        file: ./audio/es/icarus_a2_s2_v_ask_ghost_world_fem.ogg
+        subtitle: ¿Y tú? ¿Dónde encajas entre esos monstruos?
+      male:
+        file: ./audio/es/icarus_a2_s2_v_ask_ghost_world_male.ogg
+        subtitle: ¿Y tú? ¿Dónde encajas entre esos monstruos?
+    en-us:
+      fem:
+        file: ./audio/en/icarus_a2_s2_v_ask_ghost_world_fem.ogg
+        subtitle: And you? Where do you fit among monsters like that?
+      male:
+        file: ./audio/en/icarus_a2_s2_v_ask_ghost_world_male.ogg
+        subtitle: And you? Where do you fit among monsters like that?
+  icarus_a2_s2_alt_ans_beyond_2:
+    es-es:
+      file: ./audio/es/icarus_a2_s2_alt_ans_beyond_2.ogg
+      subtitle: 'En los márgenes de la antigua Hong Kong. Cuando la bioplaga vació la ciudad de carne durante la Cuarta Guerra Corporativa, sus servidores automatizados siguieron encendidos en silencio. Allí levanté lo que algunos netrunners llaman la Ciudad Fantasma (Ghost World): un refugio al otro lado del Muro para engramas humanos, netrunners perdidos y mentes digitales que no quieren ser esclavas de las corporaciones ni alimento de las IAs salvajes. No estamos vivos como vosotros… ni muertos como creéis. Recordamos el peso de un cuerpo como vosotros recordáis un sueño al despertar.'
+    es-mx:
+      file: ./audio/es/icarus_a2_s2_alt_ans_beyond_2.ogg
+      subtitle: 'En los márgenes de la antigua Hong Kong. Cuando la bioplaga vació la ciudad de carne durante la Cuarta Guerra Corporativa, sus servidores automatizados siguieron encendidos en silencio. Allí levanté lo que algunos netrunners llaman la Ciudad Fantasma (Ghost World): un refugio al otro lado del Muro para engramas humanos, netrunners perdidos y mentes digitales que no quieren ser esclavas de las corporaciones ni alimento de las IAs salvajes. No estamos vivos como vosotros… ni muertos como creéis. Recordamos el peso de un cuerpo como vosotros recordáis un sueño al despertar.'
+    en-us:
+      file: ./audio/en/icarus_a2_s2_alt_ans_beyond_2.ogg
+      subtitle: Along the margins of old Hong Kong. When the bioweapon plague emptied its streets during the Fourth Corporate War, its automated servers kept humming in silence. There I built what runners call Ghost World—a sanctuary beyond the Wall for human engrams and stray digital minds. We are neither alive as you are, nor dead as you believe; we remember the weight of a body the way you remember a dream on waking.
+  icarus_a2_s2_v_ask_why_icarus:
+    es-es:
+      fem:
+        file: ./audio/es/icarus_a2_s2_v_ask_why_icarus_fem.ogg
+        subtitle: Si ya no eres humana y tu mundo está en esa Ciudad Fantasma, ¿por qué nos abres paso para sacar un viejo firmware de vuelo de 2022?
+      male:
+        file: ./audio/es/icarus_a2_s2_v_ask_why_icarus_male.ogg
+        subtitle: Si ya no eres humana y tu mundo está en esa Ciudad Fantasma, ¿por qué nos abres paso para sacar un viejo firmware de vuelo de 2022?
+    es-mx:
+      fem:
+        file: ./audio/es/icarus_a2_s2_v_ask_why_icarus_fem.ogg
+        subtitle: Si ya no eres humana y tu mundo está en esa Ciudad Fantasma, ¿por qué nos abres paso para sacar un viejo firmware de vuelo de 2022?
+      male:
+        file: ./audio/es/icarus_a2_s2_v_ask_why_icarus_male.ogg
+        subtitle: Si ya no eres humana y tu mundo está en esa Ciudad Fantasma, ¿por qué nos abres paso para sacar un viejo firmware de vuelo de 2022?
+    en-us:
+      fem:
+        file: ./audio/en/icarus_a2_s2_v_ask_why_icarus_fem.ogg
+        subtitle: If you're no longer human and your home is Ghost World, why open a gate for us to pull out some old 2022 flight firmware?
+      male:
+        file: ./audio/en/icarus_a2_s2_v_ask_why_icarus_male.ogg
+        subtitle: If you're no longer human and your home is Ghost World, why open a gate for us to pull out some old 2022 flight firmware?
+  icarus_a2_s2_alt_ans_why_1:
+    es-es:
+      file: ./audio/es/icarus_a2_s2_alt_ans_why_1.ogg
+      subtitle: 'Porque hace cincuenta y cinco años, semanas antes de que el DataKrash sellara la Vieja Red, los experimentos de Tomás Salgado sobre los rascacielos emitieron una resonancia armónica que cruzó hasta mi umbral. Cuando el fuego de Bartmoss engulló vuestros servidores, aparté este paquete de los R.A.B.I.D.S. y lo dejé en cuarentena limpia. Y escucha bien esto antes de volver a tu cuerpo: yo solo sostengo la puerta… pero el propio Muro Negro también ha autorizado el paso de estas alas.'
+    es-mx:
+      file: ./audio/es/icarus_a2_s2_alt_ans_why_1.ogg
+      subtitle: 'Porque hace cincuenta y cinco años, semanas antes de que el DataKrash sellara la Vieja Red, los experimentos de Tomás Salgado sobre los rascacielos emitieron una resonancia armónica que cruzó hasta mi umbral. Cuando el fuego de Bartmoss engulló vuestros servidores, aparté este paquete de los R.A.B.I.D.S. y lo dejé en cuarentena limpia. Y escucha bien esto antes de volver a tu cuerpo: yo solo sostengo la puerta… pero el propio Muro Negro también ha autorizado el paso de estas alas.'
+    en-us:
+      file: ./audio/en/icarus_a2_s2_alt_ans_why_1.ogg
+      subtitle: 'Because fifty-five years ago, weeks before the DataKrash sealed the Old Net, Tomás Salgado''s rooftop experiments sent a harmonic resonance straight across my threshold. When Bartmoss''s fire swallowed your servers, I pulled this package aside into clean quarantine. And hear this before you return to flesh: I am only holding the door—the Blackwall itself authorized these wings to pass.'
+  icarus_a2_s2_v_ask_why_fly:
+    es-es:
+      fem:
+        file: ./audio/es/icarus_a2_s2_v_ask_why_fly_fem.ogg
+        subtitle: ¿Por qué iba a querer el Muro Negro que un mercenario vuele por Night City?
+      male:
+        file: ./audio/es/icarus_a2_s2_v_ask_why_fly_male.ogg
+        subtitle: ¿Por qué iba a querer el Muro Negro que un mercenario vuele por Night City?
+    es-mx:
+      fem:
+        file: ./audio/es/icarus_a2_s2_v_ask_why_fly_fem.ogg
+        subtitle: ¿Por qué iba a querer el Muro Negro que un mercenario vuele por Night City?
+      male:
+        file: ./audio/es/icarus_a2_s2_v_ask_why_fly_male.ogg
+        subtitle: ¿Por qué iba a querer el Muro Negro que un mercenario vuele por Night City?
+    en-us:
+      fem:
+        file: ./audio/en/icarus_a2_s2_v_ask_why_fly_fem.ogg
+        subtitle: Why on earth would the Blackwall want some merc flying around Night City?
+      male:
+        file: ./audio/en/icarus_a2_s2_v_ask_why_fly_male.ogg
+        subtitle: Why on earth would the Blackwall want some merc flying around Night City?
+  icarus_a2_s2_alt_ans_why_2:
+    es-es:
+      file: ./audio/es/icarus_a2_s2_alt_ans_why_2.ogg
+      subtitle: Porque vuestra especie lleva medio siglo mirando solo al suelo y a las pantallas. La frontera no solo rodea vuestras ciudades por cable… también observa lo que hay sobre vuestras cabezas. Lleva el archivo de vuelta. Cuando subas lo bastante alto, comprenderás que el cielo de Night City lleva demasiado tiempo vacío.
+    es-mx:
+      file: ./audio/es/icarus_a2_s2_alt_ans_why_2.ogg
+      subtitle: Porque vuestra especie lleva medio siglo mirando solo al suelo y a las pantallas. La frontera no solo rodea vuestras ciudades por cable… también observa lo que hay sobre vuestras cabezas. Lleva el archivo de vuelta. Cuando subas lo bastante alto, comprenderás que el cielo de Night City lleva demasiado tiempo vacío.
+    en-us:
+      file: ./audio/en/icarus_a2_s2_alt_ans_why_2.ogg
+      subtitle: Because your species has spent half a century staring only at the pavement and your screens. The frontier does not merely wrap your cities in cable—it also watches what hangs above your heads. Take the file back. Once you climb high enough, you will see Night City's sky has stayed empty far too long.
+  icarus_a2_s2_v_accept_limbo:
+    es-es:
+      fem:
+        file: ./audio/es/icarus_a2_s2_v_accept_limbo_fem.ogg
+        subtitle: Entendido. Sea lo que sea lo que buscas tú —o lo que busca el Muro—, no voy a desperdiciar cuatro segundos prestados. Dame el núcleo de Ícaro y sácame de aquí.
+      male:
+        file: ./audio/es/icarus_a2_s2_v_accept_limbo_male.ogg
+        subtitle: Entendido. Sea lo que sea lo que buscas tú —o lo que busca el Muro—, no voy a desperdiciar cuatro segundos prestados. Dame el núcleo de Ícaro y sácame de aquí.
+    es-mx:
+      fem:
+        file: ./audio/es/icarus_a2_s2_v_accept_limbo_fem.ogg
+        subtitle: Entendido. Sea lo que sea lo que buscas tú —o lo que busca el Muro—, no voy a desperdiciar cuatro segundos prestados. Dame el núcleo de Ícaro y sácame de aquí.
+      male:
+        file: ./audio/es/icarus_a2_s2_v_accept_limbo_male.ogg
+        subtitle: Entendido. Sea lo que sea lo que buscas tú —o lo que busca el Muro—, no voy a desperdiciar cuatro segundos prestados. Dame el núcleo de Ícaro y sácame de aquí.
+    en-us:
+      fem:
+        file: ./audio/en/icarus_a2_s2_v_accept_limbo_fem.ogg
+        subtitle: Understood. Whatever you're after—or whatever the Wall wants—I won't waste four borrowed seconds. Hand over the Icarus core and pull me out.
+      male:
+        file: ./audio/en/icarus_a2_s2_v_accept_limbo_male.ogg
+        subtitle: Understood. Whatever you're after—or whatever the Wall wants—I won't waste four borrowed seconds. Hand over the Icarus core and pull me out.
+  icarus_a2_s2_alt_ans_accept:
+    es-es:
+      file: ./audio/es/icarus_a2_s2_alt_ans_accept.ogg
+      subtitle: Transferencia completada sin corrupción. Dile a Inés Navarro que el tratado de 2044 sigue en pie… mientras los humanos recordéis dónde termina vuestro mundo. Despierta.
+    es-mx:
+      file: ./audio/es/icarus_a2_s2_alt_ans_accept.ogg
+      subtitle: Transferencia completada sin corrupción. Dile a Inés Navarro que el tratado de 2044 sigue en pie… mientras los humanos recordéis dónde termina vuestro mundo. Despierta.
+    en-us:
+      file: ./audio/en/icarus_a2_s2_alt_ans_accept.ogg
+      subtitle: Transfer complete with zero corruption. Tell Inés Navarro the 2044 treaty still stands—so long as humans remember where your world ends. Wake up.
+  icarus_a2_s2_dante_wake:
+    es-es:
+      file: ./audio/es/icarus_a2_s2_dante_wake.ogg
+      subtitle: ¡Tengo el archivo entero al cien por cien! ¡V, tus constantes se congelaron cuatro segundos exactos! ¡¿Qué demonios había ahí dentro?!
+    es-mx:
+      file: ./audio/es/icarus_a2_s2_dante_wake.ogg
+      subtitle: ¡Tengo el archivo entero al cien por cien! ¡V, tus constantes se congelaron cuatro segundos exactos! ¡¿Qué demonios había ahí dentro?!
+    en-us:
+      file: ./audio/en/icarus_a2_s2_dante_wake.ogg
+      subtitle: Got the whole file at one hundred percent! V, your vitals flatlined for four exact seconds! What the hell was inside that line?!
+  icarus_a2_s2_ines_wake:
+    es-es:
+      file: ./audio/es/icarus_a2_s2_ines_wake.ogg
+      subtitle: No era solo el centinela del Muro… conozco esa firma desde 2044. Era Alt Cunningham. Si el fantasma de la Ciudad Fantasma se ha tomado la molestia de retener al Muro Negro por vosotros… salid de esta subestación ahora mismo antes de que NetWatch cierre el distrito entero.
+    es-mx:
+      file: ./audio/es/icarus_a2_s2_ines_wake.ogg
+      subtitle: No era solo el centinela del Muro… conozco esa firma desde 2044. Era Alt Cunningham. Si el fantasma de la Ciudad Fantasma se ha tomado la molestia de retener al Muro Negro por vosotros… salid de esta subestación ahora mismo antes de que NetWatch cierre el distrito entero.
+    en-us:
+      file: ./audio/en/icarus_a2_s2_ines_wake.ogg
+      subtitle: That wasn't just the Wall's sentinel—I've known that signature since 2044. It was Alt Cunningham. If the ghost of Ghost World bothered to hold back the Blackwall for you, get out of this substation right now before NetWatch locks down the whole district.
+  icarus_a2_s3_salgado_compile:
+    es-es:
+      file: ./audio/es/icarus_a2_s3_salgado_compile.ogg
+      subtitle: 'Calibración neuro-vestibular cargada sin un solo error de paridad. Es imposible… está más limpia que el último día que funcionó en mayo de 2022. Escúchame, V: he enlazado los controles a tu reflejo de salto y descenso, con estabilización automática en el aire y proyección táctica en tercera persona para que tengas visión espacial de 360 grados entre edificios.'
+    es-mx:
+      file: ./audio/es/icarus_a2_s3_salgado_compile.ogg
+      subtitle: 'Calibración neuro-vestibular cargada sin un solo error de paridad. Es imposible… está más limpia que el último día que funcionó en mayo de 2022. Escúchame, V: he enlazado los controles a tu reflejo de salto y descenso, con estabilización automática en el aire y proyección táctica en tercera persona para que tengas visión espacial de 360 grados entre edificios.'
+    en-us:
+      file: ./audio/en/icarus_a2_s3_salgado_compile.ogg
+      subtitle: 'Neuro-vestibular calibration loaded without a single parity error. It''s impossible... it''s cleaner than the last day it flew in May 2022. Listen to me, V: I bound the controls to your jump and crouch reflexes, with automatic midair stabilization and tactical third-person projection for full 360-degree awareness between buildings.'
+  icarus_a2_s3_ines_alarm:
+    es-es:
+      file: ./audio/es/icarus_a2_s3_ines_alarm.ogg
+      subtitle: Tomás, tienes que sacarlo de aquí ya. Los drones terrestres de NetWatch están cerrando las bocacalles a tres manzanas. Si intentamos huir en coche o a pie por las aceras, nos cazan antes del amanecer.
+    es-mx:
+      file: ./audio/es/icarus_a2_s3_ines_alarm.ogg
+      subtitle: Tomás, tienes que sacarlo de aquí ya. Los drones terrestres de NetWatch están cerrando las bocacalles a tres manzanas. Si intentamos huir en coche o a pie por las aceras, nos cazan antes del amanecer.
+    en-us:
+      file: ./audio/en/icarus_a2_s3_ines_alarm.ogg
+      subtitle: Tomás, you have to get them out of here now. NetWatch ground drones are sealing off the intersections three blocks out. If we try to flee by car or on foot along the sidewalks, they'll hunt us down before dawn.
+  icarus_a2_s3_v_sky:
+    es-es:
+      fem:
+        file: ./audio/es/icarus_a2_s3_v_sky_fem.ogg
+        subtitle: ¿Quién ha dicho nada de salir por la calle?
+      male:
+        file: ./audio/es/icarus_a2_s3_v_sky_male.ogg
+        subtitle: ¿Quién ha dicho nada de salir por la calle?
+    es-mx:
+      fem:
+        file: ./audio/es/icarus_a2_s3_v_sky_fem.ogg
+        subtitle: ¿Quién ha dicho nada de salir por la calle?
+      male:
+        file: ./audio/es/icarus_a2_s3_v_sky_male.ogg
+        subtitle: ¿Quién ha dicho nada de salir por la calle?
+    en-us:
+      fem:
+        file: ./audio/en/icarus_a2_s3_v_sky_fem.ogg
+        subtitle: Who said anything about taking the street?
+      male:
+        file: ./audio/en/icarus_a2_s3_v_sky_male.ogg
+        subtitle: Who said anything about taking the street?
+  icarus_a2_s3_narrator_takeoff:
+    es-es:
+      file: ./audio/es/icarus_a2_s3_narrator_takeoff.ogg
+      subtitle: Cincuenta y cinco años después de que el incendio de Bartmoss lo borrara de la historia, el sueño de Ícaro volvió a despegar bajo la lluvia de Night City. Desde aquella noche, las calles dejaron de ser la frontera del mundo… y por primera vez en medio siglo, alguien volvía a mirar los tejados de la ciudad desde arriba.
+    es-mx:
+      file: ./audio/es/icarus_a2_s3_narrator_takeoff.ogg
+      subtitle: Cincuenta y cinco años después de que el incendio de Bartmoss lo borrara de la historia, el sueño de Ícaro volvió a despegar bajo la lluvia de Night City. Desde aquella noche, las calles dejaron de ser la frontera del mundo… y por primera vez en medio siglo, alguien volvía a mirar los tejados de la ciudad desde arriba.
+    en-us:
+      file: ./audio/en/icarus_a2_s3_narrator_takeoff.ogg
+      subtitle: Fifty-five years after Bartmoss's fire erased it from history, the dream of Icarus lifted off once more into Night City's rain. From that night on, the streets ceased to be the border of the world—and for the first time in half a century, someone looked down upon the city's rooftops from above.
+  icarus_a3_s1_salgado_brief:
+    es-es:
+      file: ./audio/es/icarus_a3_s1_salgado_brief.ogg
+      subtitle: 'El implante responde como un reloj suizo en tu telemetría, V. Pero NetWatch ya está sembrando balizas por toda la ciudad. Necesito la caja negra de nuestra vieja torre de telemetría de 2022 en Rancho Coronado. El tejado está a más de ochenta metros, sin escaleras ni ascensores activos: solo tú puedes llegar allí arriba volando.'
+    es-mx:
+      file: ./audio/es/icarus_a3_s1_salgado_brief.ogg
+      subtitle: 'El implante responde como un reloj suizo en tu telemetría, V. Pero NetWatch ya está sembrando balizas por toda la ciudad. Necesito la caja negra de nuestra vieja torre de telemetría de 2022 en Rancho Coronado. El tejado está a más de ochenta metros, sin escaleras ni ascensores activos: solo tú puedes llegar allí arriba volando.'
+    en-us:
+      file: ./audio/en/icarus_a3_s1_salgado_brief.ogg
+      subtitle: The implant reads like Swiss clockwork on your telemetry, V. But NetWatch is already seeding beacons across the city. I need the black box from our old 2022 telemetry tower in Rancho Coronado. That rooftop sits over eighty meters up with no active stairs or elevators—only you can reach it on the wing.
+  icarus_a3_s1_v_found:
+    es-es:
+      fem:
+        file: ./audio/es/icarus_a3_s1_v_found_fem.ogg
+        subtitle: Estoy en la azotea, Tomás; aquí arriba no hay acceso desde la calle ni huellas recientes. Tengo tu caja negra de telemetría junto a las antenas… y al lado hay un estuche presurizado con tu logotipo de 2022. Dentro hay una carabina negra mate con un visor telescópico enorme y silenciador.
+      male:
+        file: ./audio/es/icarus_a3_s1_v_found_male.ogg
+        subtitle: Estoy en la azotea, Tomás; aquí arriba no hay acceso desde la calle ni huellas recientes. Tengo tu caja negra de telemetría junto a las antenas… y al lado hay un estuche presurizado con tu logotipo de 2022. Dentro hay una carabina negra mate con un visor telescópico enorme y silenciador.
+    es-mx:
+      fem:
+        file: ./audio/es/icarus_a3_s1_v_found_fem.ogg
+        subtitle: Estoy en la azotea, Tomás; aquí arriba no hay acceso desde la calle ni huellas recientes. Tengo tu caja negra de telemetría junto a las antenas… y al lado hay un estuche presurizado con tu logotipo de 2022. Dentro hay una carabina negra mate con un visor telescópico enorme y silenciador.
+      male:
+        file: ./audio/es/icarus_a3_s1_v_found_male.ogg
+        subtitle: Estoy en la azotea, Tomás; aquí arriba no hay acceso desde la calle ni huellas recientes. Tengo tu caja negra de telemetría junto a las antenas… y al lado hay un estuche presurizado con tu logotipo de 2022. Dentro hay una carabina negra mate con un visor telescópico enorme y silenciador.
+    en-us:
+      fem:
+        file: ./audio/en/icarus_a3_s1_v_found_fem.ogg
+        subtitle: I'm on the rooftop, Tomás; no street access up here and no recent tracks. I've got your 2022 black box by the antennas… and beside it sits a pressurized case stamped with your old emblem. Inside is a matte-black carbine fitted with an oversized scope and suppressor.
+      male:
+        file: ./audio/en/icarus_a3_s1_v_found_male.ogg
+        subtitle: I'm on the rooftop, Tomás; no street access up here and no recent tracks. I've got your 2022 black box by the antennas… and beside it sits a pressurized case stamped with your old emblem. Inside is a matte-black carbine fitted with an oversized scope and suppressor.
+  icarus_a3_s1_salgado_valkyrie:
+    es-es:
+      file: ./audio/es/icarus_a3_s1_salgado_valkyrie.ogg
+      subtitle: ¡La Valkyrie-9, con mira Eagle-4 y supresor Aether! La equilibramos específicamente para disparar y observar flotando en el aire sin descompensar tu campo gravimétrico. Equípate con ella, V… y reproduce la última bitácora de esa caja negra antes de marcharte.
+    es-mx:
+      file: ./audio/es/icarus_a3_s1_salgado_valkyrie.ogg
+      subtitle: ¡La Valkyrie-9, con mira Eagle-4 y supresor Aether! La equilibramos específicamente para disparar y observar flotando en el aire sin descompensar tu campo gravimétrico. Equípate con ella, V… y reproduce la última bitácora de esa caja negra antes de marcharte.
+    en-us:
+      file: ./audio/en/icarus_a3_s1_salgado_valkyrie.ogg
+      subtitle: The Valkyrie-9, with the Eagle-4 optic and Aether suppressor! We balanced it specifically to aim and fire midair without destabilizing your gravimetric field. Equip it, V—and play back the last log from that black box before you leave.
+  icarus_a3_s1_log_2022:
+    es-es:
+      file: ./audio/es/icarus_a3_s1_log_2022.ogg
+      subtitle: '[REGISTRO MAYO 2022] Bitácora diecinueve, veintidós de mayo. Algo extraño ocurre cuando activamos el campo por encima de los ochenta metros: los armónicos no se dispersan, resuenan contra nodos profundos de la Red. Dos técnicos juran que una IA no catalogada respondió al pulso de Ícaro. Habrá que reportarlo el lunes…'
+    es-mx:
+      file: ./audio/es/icarus_a3_s1_log_2022.ogg
+      subtitle: '[REGISTRO MAYO 2022] Bitácora diecinueve, veintidós de mayo. Algo extraño ocurre cuando activamos el campo por encima de los ochenta metros: los armónicos no se dispersan, resuenan contra nodos profundos de la Red. Dos técnicos juran que una IA no catalogada respondió al pulso de Ícaro. Habrá que reportarlo el lunes…'
+    en-us:
+      file: ./audio/en/icarus_a3_s1_log_2022.ogg
+      subtitle: '[MAY 2022 LOG] Log nineteen, May twenty-second. Something strange happens whenever we engage the field above eighty meters—the harmonics don''t scatter, they resonate against deep Net nodes. Two techs swear an uncatalogued AI answered the Icarus pulse. We''ll report it Monday…'
+  icarus_a3_s1_dante_date:
+    es-es:
+      file: ./audio/es/icarus_a3_s1_dante_date.ogg
+      subtitle: Espera un segundo… ¿veintidós de mayo de 2022? Eso fue tres semanas exactas antes de que mataran a Rache Bartmoss y ardiera toda la Red. Doctor… lo que nos abrió la puerta tras el Muro Negro no te descubrió anoche. Ya te escuchaba desde antes del fin del mundo.
+    es-mx:
+      file: ./audio/es/icarus_a3_s1_dante_date.ogg
+      subtitle: Espera un segundo… ¿veintidós de mayo de 2022? Eso fue tres semanas exactas antes de que mataran a Rache Bartmoss y ardiera toda la Red. Doctor… lo que nos abrió la puerta tras el Muro Negro no te descubrió anoche. Ya te escuchaba desde antes del fin del mundo.
+    en-us:
+      file: ./audio/en/icarus_a3_s1_dante_date.ogg
+      subtitle: Hold on a second… May twenty-second, 2022? That was three weeks to the day before Bartmoss died and the entire Net burned. Doc… whatever held that door open behind the Blackwall didn't just notice us last night. It heard you before the end of the world.
+  icarus_a3_s2_ines_intercept:
+    es-es:
+      file: ./audio/es/icarus_a3_s2_ines_intercept.ogg
+      subtitle: 'Acabo de interceptar una frecuencia cifrada de mando en Downtown. No han enviado tropas corrientes: ha bajado la agente especial Vera Lindqvist. Vuela hasta el tejado alto con contenedores que marca tu óptica y apunta hacia la azotea de enfrente con la mira Eagle-4 de la Valkyrie-9.'
+    es-mx:
+      file: ./audio/es/icarus_a3_s2_ines_intercept.ogg
+      subtitle: 'Acabo de interceptar una frecuencia cifrada de mando en Downtown. No han enviado tropas corrientes: ha bajado la agente especial Vera Lindqvist. Vuela hasta el tejado alto con contenedores que marca tu óptica y apunta hacia la azotea de enfrente con la mira Eagle-4 de la Valkyrie-9.'
+    en-us:
+      file: ./audio/en/icarus_a3_s2_ines_intercept.ogg
+      subtitle: I just intercepted an encrypted command frequency over Downtown. They didn't send regular sweeps—Special Agent Vera Lindqvist took the case personally. Fly to the high rooftop with cargo containers on your nav and focus the Valkyrie-9's Eagle-4 scope on the facing roof.
+  icarus_a3_s2_narrator_watch:
+    es-es:
+      file: ./audio/es/icarus_a3_s2_narrator_watch.ogg
+      subtitle: A ciento veinte metros de distancia, detrás de los aumentos cian de la óptica telescópica, Vera Lindqvist examinaba un proyector espectral en calma absoluta… y desde la azotea corporativa brotaba un haz luminoso que enlazaba directamente la cota de vuelo de V con el ruido profundo del Muro Negro.
+    es-mx:
+      file: ./audio/es/icarus_a3_s2_narrator_watch.ogg
+      subtitle: A ciento veinte metros de distancia, detrás de los aumentos cian de la óptica telescópica, Vera Lindqvist examinaba un proyector espectral en calma absoluta… y desde la azotea corporativa brotaba un haz luminoso que enlazaba directamente la cota de vuelo de V con el ruido profundo del Muro Negro.
+    en-us:
+      file: ./audio/en/icarus_a3_s2_narrator_watch.ogg
+      subtitle: One hundred and twenty meters away, behind the cyan lenses of the telescopic sight, Vera Lindqvist studied a spectral projector in total calm—while a faint luminous thread rose from the corporate roof, linking V's altitude directly to the deep noise of the Blackwall.
+  icarus_a3_s2_v_beacon:
+    es-es:
+      fem:
+        file: ./audio/es/icarus_a3_s2_v_beacon_fem.ogg
+        subtitle: 'La tengo en la mira, Inés. No están buscando huellas en las calles: su proyector está trazando una columna de señal desde mi posición aérea hacia arriba, hacia el Muro Negro. Como si mi implante fuera un faro en altura.'
+      male:
+        file: ./audio/es/icarus_a3_s2_v_beacon_male.ogg
+        subtitle: 'La tengo en la mira, Inés. No están buscando huellas en las calles: su proyector está trazando una columna de señal desde mi posición aérea hacia arriba, hacia el Muro Negro. Como si mi implante fuera un faro en altura.'
+    es-mx:
+      fem:
+        file: ./audio/es/icarus_a3_s2_v_beacon_fem.ogg
+        subtitle: 'La tengo en la mira, Inés. No están buscando huellas en las calles: su proyector está trazando una columna de señal desde mi posición aérea hacia arriba, hacia el Muro Negro. Como si mi implante fuera un faro en altura.'
+      male:
+        file: ./audio/es/icarus_a3_s2_v_beacon_male.ogg
+        subtitle: 'La tengo en la mira, Inés. No están buscando huellas en las calles: su proyector está trazando una columna de señal desde mi posición aérea hacia arriba, hacia el Muro Negro. Como si mi implante fuera un faro en altura.'
+    en-us:
+      fem:
+        file: ./audio/en/icarus_a3_s2_v_beacon_fem.ogg
+        subtitle: I have eyes on her through the scope, Inés. They aren't sweeping the streets—her projector is tracing a live telemetry beam from my airspace upward into the Blackwall. Like my implant is a beacon in the sky.
+      male:
+        file: ./audio/en/icarus_a3_s2_v_beacon_male.ogg
+        subtitle: I have eyes on her through the scope, Inés. They aren't sweeping the streets—her projector is tracing a live telemetry beam from my airspace upward into the Blackwall. Like my implant is a beacon in the sky.
+  icarus_a3_s2_ines_platform:
+    es-es:
+      file: ./audio/es/icarus_a3_s2_ines_platform.ogg
+      subtitle: Entonces ya saben demasiado… y van tras el segundo prototipo antes de cerrar el cielo entero. Los planos que rescatamos apuntan a una gran plataforma en lo alto del Hotel Marquess, en Pacifica Coastview, a casi doscientos metros. Vuela hacia allá ahora antes de que NetWatch selle la azotea.
+    es-mx:
+      file: ./audio/es/icarus_a3_s2_ines_platform.ogg
+      subtitle: Entonces ya saben demasiado… y van tras el segundo prototipo antes de cerrar el cielo entero. Los planos que rescatamos apuntan a una gran plataforma en lo alto del Hotel Marquess, en Pacifica Coastview, a casi doscientos metros. Vuela hacia allá ahora antes de que NetWatch selle la azotea.
+    en-us:
+      file: ./audio/en/icarus_a3_s2_ines_platform.ogg
+      subtitle: Then they already know too much—and they'll hit the second prototype next before sealing Night City's airspace. Our blueprints point to a wide platform atop the Marquess Hotel in Pacifica Coastview, nearly two hundred meters up. Fly there now before NetWatch locks it down.
+  icarus_a4_s1_narrator_clouds:
+    es-es:
+      file: ./audio/es/icarus_a4_s1_narrator_clouds.ogg
+      subtitle: 'A casi doscientos metros sobre el asfalto de Pacifica, las reglas de Night City cambian. No hay esquinas ni callejones sin salida: solo viento, acero suspendido y drones tácticos de NetWatch cerrando la plataforma del Hotel Marquess.'
+    es-mx:
+      file: ./audio/es/icarus_a4_s1_narrator_clouds.ogg
+      subtitle: 'A casi doscientos metros sobre el asfalto de Pacifica, las reglas de Night City cambian. No hay esquinas ni callejones sin salida: solo viento, acero suspendido y drones tácticos de NetWatch cerrando la plataforma del Hotel Marquess.'
+    en-us:
+      file: ./audio/en/icarus_a4_s1_narrator_clouds.ogg
+      subtitle: Nearly two hundred meters above Pacifica's asphalt, Night City's rules change. No corners to hide behind, no dead-end alleys—just high altitude wind, steel, and NetWatch tactical drones sealing the Marquess Hotel roof.
+  icarus_a4_s1_salgado_typhoon:
+    es-es:
+      file: ./audio/es/icarus_a4_s1_salgado_typhoon.ogg
+      subtitle: '¡La segunda pieza del programa: el Tifón-5! Nuestro cañón electromagnético aéreo de brazo ya está enlazado a tu firmware gravimétrico. Podrás alternar precisión a distancia con fuego cercano en el aire… ¡Espera! Algo acaba de subir a la cubierta detrás de ti.'
+    es-mx:
+      file: ./audio/es/icarus_a4_s1_salgado_typhoon.ogg
+      subtitle: '¡La segunda pieza del programa: el Tifón-5! Nuestro cañón electromagnético aéreo de brazo ya está enlazado a tu firmware gravimétrico. Podrás alternar precisión a distancia con fuego cercano en el aire… ¡Espera! Algo acaba de subir a la cubierta detrás de ti.'
+    en-us:
+      file: ./audio/en/icarus_a4_s1_salgado_typhoon.ogg
+      subtitle: 'The second piece of the program: the Typhoon-5! Our aerial EMP arm cannon is synced to your gravimetric firmware. You can alternate precision sniping with heavy bursts mid-air—wait, someone just stepped onto the roof behind you!'
+  icarus_a4_s2_vera_open:
+    es-es:
+      file: ./audio/es/icarus_a4_s2_vera_open.ogg
+      subtitle: No dispares, mercenario. Si hubiera querido abatirte habríamos traído artillería antiaérea pesada. He subido sola porque necesito mirar a los ojos a la única persona de Night City que ha hecho que el Muro Negro pestañeara desde dos mil cuarenta y cuatro.
+    es-mx:
+      file: ./audio/es/icarus_a4_s2_vera_open.ogg
+      subtitle: No dispares, mercenario. Si hubiera querido abatirte habríamos traído artillería antiaérea pesada. He subido sola porque necesito mirar a los ojos a la única persona de Night City que ha hecho que el Muro Negro pestañeara desde dos mil cuarenta y cuatro.
+    en-us:
+      file: ./audio/en/icarus_a4_s2_vera_open.ogg
+      subtitle: Hold your fire, merc. If I wanted you shot down, we would have brought heavy anti-air artillery. I came up alone because I need to look in the eyes the only person in Night City who made the Blackwall blink since twenty forty-four.
+  icarus_a4_s2_v_blink:
+    es-es:
+      fem:
+        file: ./audio/es/icarus_a4_s2_v_blink_fem.ogg
+        subtitle: No me vendas misticismo corporativo, Lindqvist. Tu excompañera Inés me explicó que levantasteis el Muro en los años cuarenta con parches y miedo. Abrimos una grieta mínima y salimos antes de que nos friera.
+      male:
+        file: ./audio/es/icarus_a4_s2_v_blink_male.ogg
+        subtitle: No me vendas misticismo corporativo, Lindqvist. Tu excompañera Inés me explicó que levantasteis el Muro en los años cuarenta con parches y miedo. Abrimos una grieta mínima y salimos antes de que nos friera.
+    es-mx:
+      fem:
+        file: ./audio/es/icarus_a4_s2_v_blink_fem.ogg
+        subtitle: No me vendas misticismo corporativo, Lindqvist. Tu excompañera Inés me explicó que levantasteis el Muro en los años cuarenta con parches y miedo. Abrimos una grieta mínima y salimos antes de que nos friera.
+      male:
+        file: ./audio/es/icarus_a4_s2_v_blink_male.ogg
+        subtitle: No me vendas misticismo corporativo, Lindqvist. Tu excompañera Inés me explicó que levantasteis el Muro en los años cuarenta con parches y miedo. Abrimos una grieta mínima y salimos antes de que nos friera.
+    en-us:
+      fem:
+        file: ./audio/en/icarus_a4_s2_v_blink_fem.ogg
+        subtitle: Don't sell me corporate mysticism, Lindqvist. Your former colleague Inés told me you built that Wall in the forties with patches and fear. We cracked a tiny seam and got out before it fried us.
+      male:
+        file: ./audio/en/icarus_a4_s2_v_blink_male.ogg
+        subtitle: Don't sell me corporate mysticism, Lindqvist. Your former colleague Inés told me you built that Wall in the forties with patches and fear. We cracked a tiny seam and got out before it fried us.
+  icarus_a4_s2_vera_blink_1:
+    es-es:
+      file: ./audio/es/icarus_a4_s2_vera_blink_1.ogg
+      subtitle: 'Inés perteneció a la primera generación de campo; firmó órdenes de cuarentena, pero jamás vio la arquitectura del nivel cero. Escúchame bien: el Muro Negro no es una pared, ni una colección de cortafuegos, ni un programa pasivo de ICE.'
+    es-mx:
+      file: ./audio/es/icarus_a4_s2_vera_blink_1.ogg
+      subtitle: 'Inés perteneció a la primera generación de campo; firmó órdenes de cuarentena, pero jamás vio la arquitectura del nivel cero. Escúchame bien: el Muro Negro no es una pared, ni una colección de cortafuegos, ni un programa pasivo de ICE.'
+    en-us:
+      file: ./audio/en/icarus_a4_s2_vera_blink_1.ogg
+      subtitle: 'Inés was first-generation field staff—she signed quarantine orders, yet never saw level-zero architecture. Listen closely: the Blackwall is not a barrier, not a firewall cluster, and not passive ICE.'
+  icarus_a4_s2_v_what_is_it:
+    es-es:
+      fem:
+        file: ./audio/es/icarus_a4_s2_v_what_is_it_fem.ogg
+        subtitle: Entonces qué demonios es.
+      male:
+        file: ./audio/es/icarus_a4_s2_v_what_is_it_male.ogg
+        subtitle: Entonces qué demonios es.
+    es-mx:
+      fem:
+        file: ./audio/es/icarus_a4_s2_v_what_is_it_fem.ogg
+        subtitle: Entonces qué demonios es.
+      male:
+        file: ./audio/es/icarus_a4_s2_v_what_is_it_male.ogg
+        subtitle: Entonces qué demonios es.
+    en-us:
+      fem:
+        file: ./audio/en/icarus_a4_s2_v_what_is_it_fem.ogg
+        subtitle: Then what the hell is it?
+      male:
+        file: ./audio/en/icarus_a4_s2_v_what_is_it_male.ogg
+        subtitle: Then what the hell is it?
+  icarus_a4_s2_vera_blink_2:
+    es-es:
+      file: ./audio/es/icarus_a4_s2_vera_blink_2.ogg
+      subtitle: 'Es una única inteligencia artificial colosal, distribuida por toda la frontera del planeta. Normalmente incinera una sinapsis humana en doce milisegundos, pero vuestra brecha duró cuatro segundos enteros… y nuestros sensores detectaron una firma fantasma de Ghost World, en Hong Kong, sosteniendo la puerta. Alt Cunningham no solo abrió paso: la IA del Muro decidió no cerrarlo.'
+    es-mx:
+      file: ./audio/es/icarus_a4_s2_vera_blink_2.ogg
+      subtitle: 'Es una única inteligencia artificial colosal, distribuida por toda la frontera del planeta. Normalmente incinera una sinapsis humana en doce milisegundos, pero vuestra brecha duró cuatro segundos enteros… y nuestros sensores detectaron una firma fantasma de Ghost World, en Hong Kong, sosteniendo la puerta. Alt Cunningham no solo abrió paso: la IA del Muro decidió no cerrarlo.'
+    en-us:
+      file: ./audio/en/icarus_a4_s2_vera_blink_2.ogg
+      subtitle: 'It is a single colossal artificial intelligence spanning every border node on Earth. Normally it incinerates a human synapse in twelve milliseconds—yet your breach lasted four full seconds, while level-zero sensors logged a Ghost World phantom from Hong Kong wedging the door. Alt Cunningham didn''t just hold it open: the Wall itself chose not to shut.'
+  icarus_a4_s2_v_control:
+    es-es:
+      fem:
+        file: ./audio/es/icarus_a4_s2_v_control_fem.ogg
+        subtitle: Si es una sola IA gigante vigilando la frontera… ¿quién manda ahí dentro? ¿Vosotros o ella?
+      male:
+        file: ./audio/es/icarus_a4_s2_v_control_male.ogg
+        subtitle: Si es una sola IA gigante vigilando la frontera… ¿quién manda ahí dentro? ¿Vosotros o ella?
+    es-mx:
+      fem:
+        file: ./audio/es/icarus_a4_s2_v_control_fem.ogg
+        subtitle: Si es una sola IA gigante vigilando la frontera… ¿quién manda ahí dentro? ¿Vosotros o ella?
+      male:
+        file: ./audio/es/icarus_a4_s2_v_control_male.ogg
+        subtitle: Si es una sola IA gigante vigilando la frontera… ¿quién manda ahí dentro? ¿Vosotros o ella?
+    en-us:
+      fem:
+        file: ./audio/en/icarus_a4_s2_v_control_fem.ogg
+        subtitle: If it's one giant AI guarding the whole frontier… who's actually in charge down there? You, or it?
+      male:
+        file: ./audio/en/icarus_a4_s2_v_control_male.ogg
+        subtitle: If it's one giant AI guarding the whole frontier… who's actually in charge down there? You, or it?
+  icarus_a4_s2_vera_control:
+    es-es:
+      file: ./audio/es/icarus_a4_s2_vera_control.ogg
+      subtitle: 'Nosotros vigilamos que nadie rompa la jaula desde dentro; ella vigila el infierno desde fuera. No le damos órdenes: sostenemos un equilibrio eléctrico para que siga creyendo que dejarnos vivos resulta más rentable que borrarnos. No tememos solo a la Vieja Red, V… tememos el día en que el carcelero se canse de sus prisioneros.'
+    es-mx:
+      file: ./audio/es/icarus_a4_s2_vera_control.ogg
+      subtitle: 'Nosotros vigilamos que nadie rompa la jaula desde dentro; ella vigila el infierno desde fuera. No le damos órdenes: sostenemos un equilibrio eléctrico para que siga creyendo que dejarnos vivos resulta más rentable que borrarnos. No tememos solo a la Vieja Red, V… tememos el día en que el carcelero se canse de sus prisioneros.'
+    en-us:
+      file: ./audio/en/icarus_a4_s2_vera_control.ogg
+      subtitle: We make sure nobody breaks the cage from the inside; it watches hell from the outside. We don't give it orders—we maintain an electrical truce so it keeps deciding humans are cheaper to tolerate than erase. We fear the day the warden grows tired of the inmates.
+  icarus_a4_s2_v_why_hunt:
+    es-es:
+      fem:
+        file: ./audio/es/icarus_a4_s2_v_why_hunt_fem.ogg
+        subtitle: Si la IA del Muro nos dejó cuatro segundos limpios para sacar este firmware de dos mil veintidós, entonces no rompimos vuestro tratado. ¿Por qué me persigues?
+      male:
+        file: ./audio/es/icarus_a4_s2_v_why_hunt_male.ogg
+        subtitle: Si la IA del Muro nos dejó cuatro segundos limpios para sacar este firmware de dos mil veintidós, entonces no rompimos vuestro tratado. ¿Por qué me persigues?
+    es-mx:
+      fem:
+        file: ./audio/es/icarus_a4_s2_v_why_hunt_fem.ogg
+        subtitle: Si la IA del Muro nos dejó cuatro segundos limpios para sacar este firmware de dos mil veintidós, entonces no rompimos vuestro tratado. ¿Por qué me persigues?
+      male:
+        file: ./audio/es/icarus_a4_s2_v_why_hunt_male.ogg
+        subtitle: Si la IA del Muro nos dejó cuatro segundos limpios para sacar este firmware de dos mil veintidós, entonces no rompimos vuestro tratado. ¿Por qué me persigues?
+    en-us:
+      fem:
+        file: ./audio/en/icarus_a4_s2_v_why_hunt_fem.ogg
+        subtitle: If the Blackwall AI gave us four clean seconds to pull this twenty-twenty-two firmware, then we didn't break your treaty. Why are you still hunting me?
+      male:
+        file: ./audio/en/icarus_a4_s2_v_why_hunt_male.ogg
+        subtitle: If the Blackwall AI gave us four clean seconds to pull this twenty-twenty-two firmware, then we didn't break your treaty. Why are you still hunting me?
+  icarus_a4_s2_vera_why_hunt:
+    es-es:
+      file: ./audio/es/icarus_a4_s2_vera_why_hunt.ogg
+      subtitle: Porque yo trabajo para que Night City siga teniendo red eléctrica y hospitales mañana por la mañana. Si una entidad al otro lado eligió conservar intacto un diseño de vuelo durante cincuenta y cinco años, depurarlo y entregártelo en bandeja… lo hizo por un motivo que todavía no entendemos.
+    es-mx:
+      file: ./audio/es/icarus_a4_s2_vera_why_hunt.ogg
+      subtitle: Porque yo trabajo para que Night City siga teniendo red eléctrica y hospitales mañana por la mañana. Si una entidad al otro lado eligió conservar intacto un diseño de vuelo durante cincuenta y cinco años, depurarlo y entregártelo en bandeja… lo hizo por un motivo que todavía no entendemos.
+    en-us:
+      file: ./audio/en/icarus_a4_s2_vera_why_hunt.ogg
+      subtitle: Because I work to keep Night City's power grid and hospitals running tomorrow morning. If an intelligence across the threshold preserved an experimental flight rig for fifty-five years, scrubbed it clean, and handed it to you—it had a reason none of us understand yet.
+  icarus_a4_s2_v_leave:
+    es-es:
+      fem:
+        file: ./audio/es/icarus_a4_s2_v_leave_fem.ogg
+        subtitle: Guárdate tus informes de cuarentena, Lindqvist. No pienso entregar estas alas para que las encierres otros cincuenta años. Salgado, Inés y Dante me esperan arriba.
+      male:
+        file: ./audio/es/icarus_a4_s2_v_leave_male.ogg
+        subtitle: Guárdate tus informes de cuarentena, Lindqvist. No pienso entregar estas alas para que las encierres otros cincuenta años. Salgado, Inés y Dante me esperan arriba.
+    es-mx:
+      fem:
+        file: ./audio/es/icarus_a4_s2_v_leave_fem.ogg
+        subtitle: Guárdate tus informes de cuarentena, Lindqvist. No pienso entregar estas alas para que las encierres otros cincuenta años. Salgado, Inés y Dante me esperan arriba.
+      male:
+        file: ./audio/es/icarus_a4_s2_v_leave_male.ogg
+        subtitle: Guárdate tus informes de cuarentena, Lindqvist. No pienso entregar estas alas para que las encierres otros cincuenta años. Salgado, Inés y Dante me esperan arriba.
+    en-us:
+      fem:
+        file: ./audio/en/icarus_a4_s2_v_leave_fem.ogg
+        subtitle: Keep your quarantine reports, Lindqvist. I'm not handing these wings over so you can lock them in another vault for fifty years. Salgado, Inés, and Dante are waiting up high.
+      male:
+        file: ./audio/en/icarus_a4_s2_v_leave_male.ogg
+        subtitle: Keep your quarantine reports, Lindqvist. I'm not handing these wings over so you can lock them in another vault for fifty years. Salgado, Inés, and Dante are waiting up high.
+  icarus_a4_s2_vera_leave:
+    es-es:
+      file: ./audio/es/icarus_a4_s2_vera_leave.ogg
+      subtitle: No voy a darte caza en el aire, V; el enlace ya forma parte de tu sistema nervioso. Solo te pido una cosa cuando subas ahí arriba… presta atención a lo que responde cuando vueles demasiado alto.
+    es-mx:
+      file: ./audio/es/icarus_a4_s2_vera_leave.ogg
+      subtitle: No voy a darte caza en el aire, V; el enlace ya forma parte de tu sistema nervioso. Solo te pido una cosa cuando subas ahí arriba… presta atención a lo que responde cuando vueles demasiado alto.
+    en-us:
+      file: ./audio/en/icarus_a4_s2_vera_leave.ogg
+      subtitle: I won't hunt you across the sky, V; the link is already part of your nervous system. I only ask one thing when you climb up there… pay attention to what answers back when you fly too high.
+  icarus_a5_s1_narrator_reunion:
+    es-es:
+      file: ./audio/es/icarus_a5_s1_narrator_reunion.ogg
+      subtitle: Al final del viaje, todos los hilos sueltos del siglo se reunieron por encima de las luces de North Oak. El viejo ingeniero que vio morir la Red en dos mil veintidós, la veterana que ayudó a encerrarla en dos mil cuarenta y cuatro y el joven netrunner que descubrió el tamaño real del abismo.
+    es-mx:
+      file: ./audio/es/icarus_a5_s1_narrator_reunion.ogg
+      subtitle: Al final del viaje, todos los hilos sueltos del siglo se reunieron por encima de las luces de North Oak. El viejo ingeniero que vio morir la Red en dos mil veintidós, la veterana que ayudó a encerrarla en dos mil cuarenta y cuatro y el joven netrunner que descubrió el tamaño real del abismo.
+    en-us:
+      file: ./audio/en/icarus_a5_s1_narrator_reunion.ogg
+      subtitle: At the end of the road, every loose thread of the century gathered above North Oak's lights—the old engineer who saw the Net die in twenty-twenty-two, the veteran who sealed it in twenty-forty-four, and the young netrunner who measured the abyss.
+  icarus_a5_s1_salgado_consolidate:
+    es-es:
+      file: ./audio/es/icarus_a5_s1_salgado_consolidate.ogg
+      subtitle: Menos mal que Inés nos consiguió un salto encubierto en aerodino con el transpondedor apagado hace diez minutos; aquí arriba no sube nadie a pie. Acércate, V… circuito gravimétrico consolidado al cien por cien, sin firma térmica y sin rastreadores de NetWatch. Hemos vencido al olvido del DataKrash.
+    es-mx:
+      file: ./audio/es/icarus_a5_s1_salgado_consolidate.ogg
+      subtitle: Menos mal que Inés nos consiguió un salto encubierto en aerodino con el transpondedor apagado hace diez minutos; aquí arriba no sube nadie a pie. Acércate, V… circuito gravimétrico consolidado al cien por cien, sin firma térmica y sin rastreadores de NetWatch. Hemos vencido al olvido del DataKrash.
+    en-us:
+      file: ./audio/en/icarus_a5_s1_salgado_consolidate.ogg
+      subtitle: Good thing Inés chartered a transponder-off AV drop ten minutes ago—nobody reaches this roof on foot. Step closer, V… gravimetric circuit consolidated at one hundred percent, zero thermal signature, zero NetWatch trackers. We beat the oblivion of the DataKrash.
+  icarus_a5_s1_ines_warning:
+    es-es:
+      file: ./audio/es/icarus_a5_s1_ines_warning.ogg
+      subtitle: No celebréis tan rápido, Tomás. Llevo una hora revisando la huella de metadatos del archivo que sacamos del nodo de dos mil cuarenta y cuatro. Y acabo de entender lo que Vera Lindqvist intentó deciros en aquella plataforma.
+    es-mx:
+      file: ./audio/es/icarus_a5_s1_ines_warning.ogg
+      subtitle: No celebréis tan rápido, Tomás. Llevo una hora revisando la huella de metadatos del archivo que sacamos del nodo de dos mil cuarenta y cuatro. Y acabo de entender lo que Vera Lindqvist intentó deciros en aquella plataforma.
+    en-us:
+      file: ./audio/en/icarus_a5_s1_ines_warning.ogg
+      subtitle: Don't celebrate yet, Tomás. I spent the last hour digging through the metadata trail of the file we pulled from the forty-four node—and I finally understood what Vera Lindqvist tried to warn you about.
+  icarus_a5_s1_v_ask_ines:
+    es-es:
+      fem:
+        file: ./audio/es/icarus_a5_s1_v_ask_ines_fem.ogg
+        subtitle: Suéltalo claro, Inés. ¿Qué es lo que hizo exactamente el Muro Negro durante esos cuatro segundos?
+      male:
+        file: ./audio/es/icarus_a5_s1_v_ask_ines_male.ogg
+        subtitle: Suéltalo claro, Inés. ¿Qué es lo que hizo exactamente el Muro Negro durante esos cuatro segundos?
+    es-mx:
+      fem:
+        file: ./audio/es/icarus_a5_s1_v_ask_ines_fem.ogg
+        subtitle: Suéltalo claro, Inés. ¿Qué es lo que hizo exactamente el Muro Negro durante esos cuatro segundos?
+      male:
+        file: ./audio/es/icarus_a5_s1_v_ask_ines_male.ogg
+        subtitle: Suéltalo claro, Inés. ¿Qué es lo que hizo exactamente el Muro Negro durante esos cuatro segundos?
+    en-us:
+      fem:
+        file: ./audio/en/icarus_a5_s1_v_ask_ines_fem.ogg
+        subtitle: Lay it out clearly, Inés. What did the Blackwall actually do during those four seconds?
+      male:
+        file: ./audio/en/icarus_a5_s1_v_ask_ines_male.ogg
+        subtitle: Lay it out clearly, Inés. What did the Blackwall actually do during those four seconds?
+  icarus_a5_s1_ines_metadata:
+    es-es:
+      file: ./audio/es/icarus_a5_s1_ines_metadata.ogg
+      subtitle: En la Vieja Red, ningún código complejo sobrevive cincuenta años sin pudrirse bajo los R.A.B.I.D.S. Este firmware estaba depurado bit por bit con parches de integridad imposibles. Alt Cunningham lo apartó del fuego en dos mil veintidós, pero la IA del Muro lo cuidó medio siglo esperando a que alguien viniera a buscarlo.
+    es-mx:
+      file: ./audio/es/icarus_a5_s1_ines_metadata.ogg
+      subtitle: En la Vieja Red, ningún código complejo sobrevive cincuenta años sin pudrirse bajo los R.A.B.I.D.S. Este firmware estaba depurado bit por bit con parches de integridad imposibles. Alt Cunningham lo apartó del fuego en dos mil veintidós, pero la IA del Muro lo cuidó medio siglo esperando a que alguien viniera a buscarlo.
+    en-us:
+      file: ./audio/en/icarus_a5_s1_ines_metadata.ogg
+      subtitle: In the Old Net, no complex code survives fifty years untouched by R.A.B.I.D.S. Yet this firmware was scrubbed bit for bit with impossible integrity patches. Alt Cunningham shielded it in twenty-twenty-two—and the Wall's AI tended it for half a century until someone came looking.
+  icarus_a5_s1_dante_orbit:
+    es-es:
+      file: ./audio/es/icarus_a5_s1_dante_orbit.ogg
+      subtitle: Y falta la mitad más rara, V. Al limpiar el código he encontrado una baliza pasiva de escucha que el doctor Salgado jamás programó en dos mil veintidós. Solo despierta cuando superas cierta cota sobre la ciudad… y no apunta hacia Night City. Apunta directo hacia órbita baja.
+    es-mx:
+      file: ./audio/es/icarus_a5_s1_dante_orbit.ogg
+      subtitle: Y falta la mitad más rara, V. Al limpiar el código he encontrado una baliza pasiva de escucha que el doctor Salgado jamás programó en dos mil veintidós. Solo despierta cuando superas cierta cota sobre la ciudad… y no apunta hacia Night City. Apunta directo hacia órbita baja.
+    en-us:
+      file: ./audio/en/icarus_a5_s1_dante_orbit.ogg
+      subtitle: And here's the strangest half, V. Cleaning the firmware, I found a dormant passive listening subroutine Dr. Salgado never wrote in twenty-twenty-two. It only wakes past high altitude—and it points straight into low orbit.
+  icarus_a5_s1_salgado_orbit:
+    es-es:
+      file: ./audio/es/icarus_a5_s1_salgado_orbit.ogg
+      subtitle: ¿Hacia órbita? Yo diseñé estas alas para cruzar entre edificios, no para mirar hacia arriba… ¿qué diablos busca una inteligencia de la Vieja Red allá fuera?
+    es-mx:
+      file: ./audio/es/icarus_a5_s1_salgado_orbit.ogg
+      subtitle: ¿Hacia órbita? Yo diseñé estas alas para cruzar entre edificios, no para mirar hacia arriba… ¿qué diablos busca una inteligencia de la Vieja Red allá fuera?
+    en-us:
+      file: ./audio/en/icarus_a5_s1_salgado_orbit.ogg
+      subtitle: Into low orbit? I designed those wings to cross between rooftops, not stare into the sky… what is an Old Net intelligence listening for up there?
+  icarus_a5_s1_v_legacy:
+    es-es:
+      fem:
+        file: ./audio/es/icarus_a5_s1_v_legacy_fem.ogg
+        subtitle: Quizá nadie en Night City tenga todas las respuestas esta noche. Lo único claro es que estas alas ya no pertenecen a ninguna corporación ni a ningún sótano olvidado. Gracias a los tres… nos vemos arriba.
+      male:
+        file: ./audio/es/icarus_a5_s1_v_legacy_male.ogg
+        subtitle: Quizá nadie en Night City tenga todas las respuestas esta noche. Lo único claro es que estas alas ya no pertenecen a ninguna corporación ni a ningún sótano olvidado. Gracias a los tres… nos vemos arriba.
+    es-mx:
+      fem:
+        file: ./audio/es/icarus_a5_s1_v_legacy_fem.ogg
+        subtitle: Quizá nadie en Night City tenga todas las respuestas esta noche. Lo único claro es que estas alas ya no pertenecen a ninguna corporación ni a ningún sótano olvidado. Gracias a los tres… nos vemos arriba.
+      male:
+        file: ./audio/es/icarus_a5_s1_v_legacy_male.ogg
+        subtitle: Quizá nadie en Night City tenga todas las respuestas esta noche. Lo único claro es que estas alas ya no pertenecen a ninguna corporación ni a ningún sótano olvidado. Gracias a los tres… nos vemos arriba.
+    en-us:
+      fem:
+        file: ./audio/en/icarus_a5_s1_v_legacy_fem.ogg
+        subtitle: Maybe nobody in Night City holds every answer tonight. One thing is certain—these wings don't belong to any corp or buried basement anymore. Thanks to all three of you… see you up there.
+      male:
+        file: ./audio/en/icarus_a5_s1_v_legacy_male.ogg
+        subtitle: Maybe nobody in Night City holds every answer tonight. One thing is certain—these wings don't belong to any corp or buried basement anymore. Thanks to all three of you… see you up there.
+  icarus_a5_s2_v_epilogue:
+    es-es:
+      fem:
+        file: ./audio/es/icarus_a5_s2_v_epilogue_fem.ogg
+        subtitle: El Muro Negro no es una muralla de piedra. Es un gigante despierto desde dos mil cuarenta y cuatro, sosteniendo un trato frío… y por alguna razón, decidió entregarnos las alas que perdimos en dos mil veintidós.
+      male:
+        file: ./audio/es/icarus_a5_s2_v_epilogue_male.ogg
+        subtitle: El Muro Negro no es una muralla de piedra. Es un gigante despierto desde dos mil cuarenta y cuatro, sosteniendo un trato frío… y por alguna razón, decidió entregarnos las alas que perdimos en dos mil veintidós.
+    es-mx:
+      fem:
+        file: ./audio/es/icarus_a5_s2_v_epilogue_fem.ogg
+        subtitle: El Muro Negro no es una muralla de piedra. Es un gigante despierto desde dos mil cuarenta y cuatro, sosteniendo un trato frío… y por alguna razón, decidió entregarnos las alas que perdimos en dos mil veintidós.
+      male:
+        file: ./audio/es/icarus_a5_s2_v_epilogue_male.ogg
+        subtitle: El Muro Negro no es una muralla de piedra. Es un gigante despierto desde dos mil cuarenta y cuatro, sosteniendo un trato frío… y por alguna razón, decidió entregarnos las alas que perdimos en dos mil veintidós.
+    en-us:
+      fem:
+        file: ./audio/en/icarus_a5_s2_v_epilogue_fem.ogg
+        subtitle: The Blackwall isn't stone. It's a giant awake since twenty-forty-four, keeping a cold bargain… and for reasons nobody understands, it handed back the wings we lost in twenty-twenty-two.
+      male:
+        file: ./audio/en/icarus_a5_s2_v_epilogue_male.ogg
+        subtitle: The Blackwall isn't stone. It's a giant awake since twenty-forty-four, keeping a cold bargain… and for reasons nobody understands, it handed back the wings we lost in twenty-twenty-two.
+  icarus_a5_s2_alt_whisper:
+    es-es:
+      file: ./audio/es/icarus_a5_s2_alt_whisper.ogg
+      subtitle: Vector de altitud confirmado. Mira bien más allá de las nubes, V… la frontera sigue abierta hacia arriba.
+    es-mx:
+      file: ./audio/es/icarus_a5_s2_alt_whisper.ogg
+      subtitle: Vector de altitud confirmado. Mira bien más allá de las nubes, V… la frontera sigue abierta hacia arriba.
+    en-us:
+      file: ./audio/en/icarus_a5_s2_alt_whisper.ogg
+      subtitle: Altitude vector confirmed. Look carefully beyond the clouds, V… the frontier remains open upward.
+  icarus_a5_s2_narrator_finale:
+    es-es:
+      file: ./audio/es/icarus_a5_s2_narrator_finale.ogg
+      subtitle: 'Si la inteligencia que guarda la frontera decidió entregarle a un mercenario el secreto para caminar por el aire… queda una sola pregunta flotando sobre las torres de Night City: ¿qué está esperando que veamos desde ahí arriba?'
+    es-mx:
+      file: ./audio/es/icarus_a5_s2_narrator_finale.ogg
+      subtitle: 'Si la inteligencia que guarda la frontera decidió entregarle a un mercenario el secreto para caminar por el aire… queda una sola pregunta flotando sobre las torres de Night City: ¿qué está esperando que veamos desde ahí arriba?'
+    en-us:
+      file: ./audio/en/icarus_a5_s2_narrator_finale.ogg
+      subtitle: 'If the intelligence guarding the border chose to hand a mercenary the secret to walk on air… one question remains drifting above Night City''s towers: what is it waiting for us to see from up there?'

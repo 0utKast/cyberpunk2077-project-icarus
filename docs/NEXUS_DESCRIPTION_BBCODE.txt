@@ -1,0 +1,105 @@
+[center][size=6][b]PROJECT ICARUS: THE 2022 GHOST / PROYECTO ÍCARO: EL FANTASMA DE 2022[/b][/size]
+[size=4][b]v1.0.0 — Complete 5-Act Bilingual Campaign & Silent Antigravity Free-Flight Expansion (EN & ES)[/b][/size]
+[size=3][i]True 3D Silent Antigravity Free Flight (1st & 3rd Person) • Custom 152-Bone Animations & Full Custom V Head in 3P • 5-Act Story Campaign • 282 Studio Voice Lines (141 EN + 141 ES) + 4 Custom SFX • 30 FPS JALI Lip-Sync • Valkyrie-9 (Eagle-4 4-Level Zoom & Aether Suppressor) + Typhoon-5 EMP Arm Cannon • Free 38-Page Full-Color Graphic Novel (PDF & CBZ) • Base Game 2.x Compatible (0 Phantom Liberty / 0 ep1) • 100% Open Permissions[/i][/size]
+
+[b][url=https://youtu.be/ZGajwsbr6O8]Official 4K Trailer on YouTube[/url]  •  [url=https://github.com/0utKast/cyberpunk2077-project-icarus]GitHub Repository (Source Code, Docs & All Graphic Novel Formats)[/url][/b][/center]
+
+[line]
+
+[size=5][b]WHAT IS PROJECT ICARUS? (ENGLISH)[/b][/size]
+[i]"Fifty-five years behind Night City's skyline, something built in June 2022 still refuses to fall."[/i]
+
+[b]Project Icarus: The 2022 Ghost (v1.0.0)[/b] ([i]Proyecto Ícaro: El Fantasma de 2022[/i]) is a complete, standalone 5-Act narrative expansion and [b]Silent Antigravity Free-Flight[/b] gameplay system for [b]Cyberpunk 2077 (2.x Base Game — no Phantom Liberty DLC required)[/b].
+
+Fifty-five years ago, aerospace engineer [b]Dr. Tomás Salgado[/b] vanished during the Fourth Corporate War in June 2022. Tonight, an encrypted pre-DataKrash radio handshake wakes up across Night City—pulling V into an abandoned Faraday bunker in Arroyo, a Contractor Archive raid in Northside alongside merc [b]Dante "Trace" Morales[/b], a 4-second Blackwall threshold encounter with [b]Alt Cunningham[/b], high-altitude aerial infiltrations across Night City and Pacifica, and NetWatch's final lockdown at the [font=Courier New]253.1 m[/font] North Oak summit.
+
+[line]
+
+[size=5][b]SILENT ANTIGRAVITY FREE FLIGHT SYSTEM[/b][/size]
+[list]
+[*][b]True Zero-Gravity 3D Flight ("Icarus Mk. I" Gravimetric Field):[/b] Jump and hold [font=Courier New]A / Space[/font] mid-air (or tap [font=Courier New]A[/font] again) to engage silent antigravity hover over Night City without noisy jetpack turbines.[/*]
+[*][b]Clean Silenced Locomotion Audio:[/b] Custom two-state wrapper in [font=Courier New]player_locomotion.animgraph[/font] ([font=Courier New]IcarusFlightSilent[/font]) cleanly pauses vanilla footstep and landing triggers while airborne without disrupting weapon draw or aiming, returning seamlessly to normal footsteps on landing.[/*]
+[*][b]1st-Person & 3 Third-Person Camera Distances + Full Custom V Head:[/b] Cycle freely between FPP and 3 TPP camera distances ([font=Courier New]D-Pad Right / V[/font]) backed by custom 152-bone flight animations (idle hover, ascend, forward, cruise, descend) and full customized V head/hair/beard rendering in 3rd person via [font=Courier New]AttachmentSlots.IcarusHead[/font].[/*]
+[*][b]Fluid Gamepad & Keyboard Controls:[/b] Hold [font=Courier New]A / Space[/font] to ascend, hold [font=Courier New]B / Ctrl[/font] to descend, release both for rock-steady gyroscopic hover, press [font=Courier New]L3 / Shift + Forward[/font] for 3D camera-guided high-speed cruise, and double-tap [font=Courier New]B / Ctrl[/font] to disengage flight cleanly.[/*]
+[*][b]Mid-Air Combat & Automatic 3P -> 1P ADS:[/b] Aiming or firing in 3rd person smoothly transitions into crisp 1st-person ADS targeting while hovering cleanly, and equips 100% Fall Damage Reduction while [font=Courier New]Icarus Mk. I[/font] is slotted in your Nervous System.[/*]
+[/list]
+
+[line]
+
+[size=5][b]COMPLETE 5-ACT CAMPAIGN INCLUDED[/b][/size]
+[list]
+[*][b]Preamble & Act I — The 2022 Ghost Beacon & Contractor Archive (City Center, Arroyo & Northside):[/b] Answer Dr. Tomás Salgado's pre-DataKrash holocall, breach the sealed Faraday bunker in Arroyo, team up with [b]Dante "Trace" Morales[/b] in Northside, raid the guarded Contractor Archive warehouse, and recover the sealed 2022 optical disc.[/*]
+[*][b]Act II — Inés "Bruma" Navarro & The Blackwall Threshold (Wellsprings & Badlands):[/b] Meet ex-Netrunner [b]Inés Navarro[/b] in Wellsprings, stabilize a clandestine [font=Courier New]44 Hz[/font] black-site substation, survive a tense [font=Courier New]4-second[/font] breach across the Blackwall threshold face-to-face with [b]Alt Cunningham[/b], and calibrate your first live antigravity test flight over Night City.[/*]
+[*][b]Act III — Telemetry Tower & High-Altitude Recon (Rancho Coronado):[/b] Fly up to the [font=Courier New]84.9 m[/font] telemetry tower, lock optical telemetry, and conduct aerial sniper reconnaissance & precision takedowns with the [b]Valkyrie-9[/b] carbine, [b]Eagle-4[/b] variable scope, and [b]Aether[/b] zero-noise suppressor.[/*]
+[*][b]Act IV — Marquess Sky-Deck & Agent Vera Lindqvist (Pacifica):[/b] Approach Pacifica's Hotel Marquess Sky-Deck by air, unleash the [b]Typhoon-5 EMP Arm Cannon[/b] against NetWatch tactical squads and drones, and confront [b]Agent Vera Lindqvist[/b] above the coast.[/*]
+[*][b]Act V — North Oak Summit & Low-Orbit Secret (North Oak):[/b] Ascend to the [font=Courier New]253.1 m[/font] North Oak ridge alongside Salgado and Morales for the orbital truth and launch into an open free-flight epilogue above Night City.[/*]
+[/list]
+
+[line]
+
+[size=5][b]CUSTOM AERIAL CYBERWARE & WEAPONS[/b][/size]
+[list]
+[*][b]"Icarus Mk. I" Gravimetric Field[/b] ([i]Nervous System Cyberware[/i]): Unlocks 3D Silent Antigravity Free Flight + 100% Fall Damage Reduction.[/*]
+[*][b]Icarus "Valkyrie-9" Aerial Carbine[/b] + [b]"Eagle-4" Scope[/b] + [b]"Aether" Suppressor:[/b] Carbon-fiber tactical DMR with full mid-air gyro stabilization, zero-noise stealth suppression, 2 open weapon mod slots, and a 4-level variable telescopic optic ([font=Courier New]2.5x / 5.0x / 8.0x / 11.0x[/font] via [font=Courier New]D-Pad Up/Down[/font] or [font=Courier New]Mouse Wheel[/font] while aiming).[/*]
+[*][b]Icarus "Typhoon-5" EMP Arm Cannon[/b] ([i]Arms Cyberware[/i]): Tap [font=Courier New]RB[/font] for rapid EMP precision shots or hold & release for a 5-projectile charged EMP salvo with 3 fast-recharging charges and automatic [font=Courier New]3P -> 1P[/font] flight targeting.[/*]
+[*][b]Icarus "Valkyrie-7" Aerial Sniper:[/b] Integrally suppressed [font=Courier New]+3.5x[/font] telescopic hover-stabilized sniper variant.[/*]
+[/list]
+
+[line]
+
+[size=5][b]FREE 38-PAGE FULL-COLOR GRAPHIC NOVEL (OPTIONAL FILES)[/b][/size]
+Included as free optional downloads in the [b]Files[/b] tab (in both [b]English[/b] and [b]Spanish[/b], and both [b]PDF[/b] and [b]CBZ[/b] formats) is the complete 38-page full-color companion Graphic Novel [b]Project Icarus: The 2022 Ghost[/b] — featuring [b]140 inked comic panels[/b] across [b]14 distinct page layouts[/b] adapting every act from Salgado's first pre-DataKrash holocall to the North Oak orbital epilogue.
+
+[line]
+
+[size=5][b]HOW TO START, REQUIREMENTS & INSTALLATION[/b][/size]
+[list]
+[*][b]Automatic Start Trigger:[/b] Begins automatically via an incoming native holocall from Dr. Tomás Salgado during free roam once Watson is unlocked after [i]The Rescue[/i] (Level 2+) or at any time in Act 2+. You can also jump to any Act, equip flight gear instantly, or fine-tune flight speeds & camera distances via the optional Cyber Engine Tweaks (CET) panel.[/*]
+[*][b]100% Base Game 2.x Compatible (Zero Phantom Liberty Required):[/b] Uses zero [font=Courier New]ep1[/font] assets or DLC dependencies, zero closed third-party content mods, and zero overwritten base game files.[/*]
+[/list]
+
+[b]Required Open-Source Core Frameworks[/b] (install separately — never bundled inside this archive):
+[list]
+[*][url=https://github.com/WopsS/RED4ext]RED4ext[/url][/*]
+[*][url=https://github.com/psiberx/cp2077-archive-xl]ArchiveXL[/url][/*]
+[*][url=https://github.com/psiberx/cp2077-tweak-xl]TweakXL[/url][/*]
+[*][url=https://github.com/psiberx/cp2077-codeware]Codeware[/url][/*]
+[*][url=https://github.com/jac3km4/redscript]redscript[/url][/*]
+[*][url=https://github.com/cyb3rpsych0s1s/audioware]Audioware[/url][/*]
+[*][url=https://github.com/maximegmd/CyberEngineTweaks]Cyber Engine Tweaks (CET)[/url][/*]
+[/list]
+
+[b]Installation & Language Switching (EN / ES):[/b]
+[list=1]
+[*]Download [font=Courier New]ProjectIcarus_v1.0.0.zip[/font] from the [b]Files[/b] tab and install with [b]Vortex[/b] / [b]Mod Organizer 2[/b], or extract directly into your [font=Courier New]Cyberpunk 2077[/font] root folder ([font=Courier New]archive/[/font], [font=Courier New]bin/[/font], [font=Courier New]r6/[/font]).[/*]
+[*]Set Cyberpunk 2077 [b]Settings -> Language -> Text, Subtitles, and Voice-Over[/b] to [b]English[/b] or [b]Spanish / Español[/b] to switch automatically across all 141 voice lines per language, localized HUD hints, items, and Journal entries.[/*]
+[/list]
+
+[size=4][b]Voice Acting Transparency Note[/b][/size]
+To strictly respect copyright and CD Projekt RED's original voice cast, [b]zero vanilla game audio is extracted, sampled, or cloned[/b]. All 5 voiced characters ([b]Dr. Tomás Salgado[/b], [b]Dante Morales[/b], [b]Inés Navarro[/b], [b]Alt Cunningham[/b], and [b]Agent Vera Lindqvist[/b]) are voiced using [b]100% original synthetic voices[/b] crafted via ElevenLabs Voice Design / TTS and mastered with FFmpeg ([font=Courier New]141 EN + 141 ES + 4 SFX = 286[/font] audio files).
+
+[line]
+
+[center][size=6][b]EDICIÓN COMPLETA EN ESPAÑOL — PROYECTO ÍCARO v1.0.0[/b][/size]
+[size=4][b]Campaña de 5 Actos + Vuelo Libre Antigravedad Silencioso (Doblaje y Localización ES / EN — Juego Base 2.x)[/b][/size][/center]
+
+[size=4][b]¿Qué es Proyecto Ícaro: El Fantasma de 2022?[/b][/size]
+[b]Proyecto Ícaro (v1.0.0)[/b] ([i]Project Icarus[/i]) es una expansión narrativa independiente de 5 Actos junto con un sistema completo de [b]Vuelo Libre Antigravedad Silencioso en 1.ª y 3.ª persona[/b] para el [b]Juego Base de Cyberpunk 2077 (2.x — cero dependencias de Phantom Liberty)[/b].
+
+[list]
+[*][b]Vuelo Antigravedad 3D Real y Silencioso («Ícaro Mk. I»):[/b] Mantén [font=Courier New]A / Espacio[/font] en el aire (o vuelve a pulsar [font=Courier New]A[/font]) para flotar sobre Night City sin ruido de turbinas y con las pisadas vanilla silenciadas durante el vuelo ([font=Courier New]IcarusFlightSilent[/font]). Incluye animaciones propias de 152 huesos, 1.ª persona y 3 distancias de 3.ª persona ([font=Courier New]D-Pad Der. / V[/font]) con la cabeza personalizada completa de V, modo crucero ([font=Courier New]L3 / Shift[/font]), paso automático a 1.ª persona al apuntar y 100 % de reducción de daño por caída.[/*]
+[*][b]5 Actos Completos con 5 Personajes Doblados y Lip-Sync a 30 FPS:[/b] Recorre el búnker Faraday de Arroyo, el Archivo de Northside junto a [b]Dante Morales[/b], el encuentro en la frontera del Blackwall con [b]Inés «Bruma» Navarro[/b] y [b]Alt Cunningham[/b], la torre de telemetría de [font=Courier New]84,9 m[/font] en Rancho Coronado, la terraza aérea del Hotel Marquess frente a la [b]Agente Vera Lindqvist[/b] y el epílogo orbital en la cumbre de [font=Courier New]253,1 m[/font] de North Oak.[/*]
+[*][b]Armamento Aéreo Dedicado:[/b] Carabina táctica [b]Valquiria-9[/b] con mira telescópica variable de 4 niveles [b]Águila-4[/b] ([font=Courier New]2.5x–11.0x[/font]) y supresor [b]Éter[/b], además del Cañón de Brazo PEM [b]Tifón-5[/b] ([font=Courier New]RB[/font], ráfaga cargada de 5 proyectiles).[/*]
+[*][b]Doblaje Completo Bilingüe (ES / EN) + Cómic Gratuito de 38 Páginas:[/b] Incluye [b]141 líneas de estudio en español + 141 en inglés + 4 SFX propios[/b] (voces 100 % originales creadas en ElevenLabs Voice Design, sin clonar ni extraer audio de CDPR), y en la pestaña [b]Files[/b] tienes gratis la [b]Novela Gráfica a todo color de 38 páginas (140 viñetas)[/b] en Español e Inglés ([font=Courier New]PDF[/font] y [font=Courier New]CBZ[/font]).[/*]
+[/list]
+
+[size=4][b]Inicio e Instalación en Español[/b][/size]
+[list=1]
+[*]Instala por separado los frameworks open-source requeridos ([b]RED4ext, ArchiveXL, TweakXL, Codeware, redscript, Audioware y Cyber Engine Tweaks[/b]; nunca van incluidos en el ZIP).[/*]
+[*]Extrae [font=Courier New]ProjectIcarus_v1.0.0.zip[/font] en la raíz de [b]Cyberpunk 2077[/b]. La misión salta automáticamente con una holollamada del [b]Dr. Tomás Salgado[/b] tras desbloquear Watson (o desde el panel CET cuando quieras).[/*]
+[/list]
+
+[line]
+
+[size=5][b]OPEN PERMISSIONS & CREDITS / PERMISOS ABIERTOS Y CRÉDITOS[/b][/size]
+Released under [b]100% Open Modding Permissions[/b]: you are completely free to modify, study, reuse assets, translate, and redistribute this mod with attribution to [b]0utKast[/b]. Built with open-source community tools by [b]WolvenKit Team & REDModding[/b], [b]WopsS[/b] (RED4ext), [b]psiberx[/b] (ArchiveXL / TweakXL / Codeware), [b]jac3km4[/b] (redscript), [b]yamashi & maximegmd[/b] (Cyber Engine Tweaks), [b]cyb3rpsych0s1s / Roms1383[/b] (Audioware), ElevenLabs + FFmpeg (original EN/ES voice acting & SFX), local open-source Python / Playwright / PyMuPDF / SDXL 1.0 + ControlNet Canny comic tooling, and [b]CD Projekt RED[/b] (Cyberpunk 2077 2.x Base Game).

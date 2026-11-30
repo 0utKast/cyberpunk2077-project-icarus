@@ -1,0 +1,18 @@
+# Proyecto Ícaro (Project Icarus) — ArchiveXL manifest
+journal:
+  - project_icarus\journal\project_icarus.journal
+factories:
+  - project_icarus\factories\icarus_items.csv
+localization:
+  onscreens:
+    en-us: project_icarus\localization\en-us.json
+    es-es: project_icarus\localization\es-es.json
+    es-mx: project_icarus\localization\es-es.json
+resource:
+  patch:
+    project_icarus\entities\icarus_flight_patch_ma.ent:
+      - base\characters\entities\player\player_ma_fpp.ent
+      - ep1\characters\entities\player\player_ma_fpp_ep1.ent
+    project_icarus\entities\icarus_flight_patch_wa.ent:
+      - base\characters\entities\player\player_wa_fpp.ent
+      - ep1\characters\entities\player\player_wa_fpp_ep1.ent

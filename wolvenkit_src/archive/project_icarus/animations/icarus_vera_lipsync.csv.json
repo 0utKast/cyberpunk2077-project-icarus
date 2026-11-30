@@ -1,0 +1,121 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.1.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-11-29T13:54:08.0735543Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "project_icarus\\animations\\icarus_vera_lipsync.csv"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "C2dArray",
+      "compiledData": [
+        [
+          "1",
+          "1",
+          "icarus_a4_s2_vera_open",
+          "undefined",
+          "icarus_a4_s2_vera_open"
+        ],
+        [
+          "1",
+          "2",
+          "icarus_a4_s2_vera_blink_1",
+          "undefined",
+          "icarus_a4_s2_vera_blink_1"
+        ],
+        [
+          "1",
+          "3",
+          "icarus_a4_s2_vera_blink_2",
+          "undefined",
+          "icarus_a4_s2_vera_blink_2"
+        ],
+        [
+          "1",
+          "4",
+          "icarus_a4_s2_vera_control",
+          "undefined",
+          "icarus_a4_s2_vera_control"
+        ],
+        [
+          "1",
+          "5",
+          "icarus_a4_s2_vera_why_hunt",
+          "undefined",
+          "icarus_a4_s2_vera_why_hunt"
+        ],
+        [
+          "1",
+          "6",
+          "icarus_a4_s2_vera_leave",
+          "undefined",
+          "icarus_a4_s2_vera_leave"
+        ]
+      ],
+      "compiledHeaders": [
+        "Bank",
+        "Clip",
+        "AnimationName",
+        "streamingContext",
+        "FallbackAnimationName"
+      ],
+      "cookingPlatform": "PLATFORM_PC",
+      "data": [
+        [
+          "1",
+          "1",
+          "icarus_a4_s2_vera_open",
+          "undefined",
+          "icarus_a4_s2_vera_open"
+        ],
+        [
+          "1",
+          "2",
+          "icarus_a4_s2_vera_blink_1",
+          "undefined",
+          "icarus_a4_s2_vera_blink_1"
+        ],
+        [
+          "1",
+          "3",
+          "icarus_a4_s2_vera_blink_2",
+          "undefined",
+          "icarus_a4_s2_vera_blink_2"
+        ],
+        [
+          "1",
+          "4",
+          "icarus_a4_s2_vera_control",
+          "undefined",
+          "icarus_a4_s2_vera_control"
+        ],
+        [
+          "1",
+          "5",
+          "icarus_a4_s2_vera_why_hunt",
+          "undefined",
+          "icarus_a4_s2_vera_why_hunt"
+        ],
+        [
+          "1",
+          "6",
+          "icarus_a4_s2_vera_leave",
+          "undefined",
+          "icarus_a4_s2_vera_leave"
+        ]
+      ],
+      "headers": [
+        "Bank",
+        "Clip",
+        "AnimationName",
+        "streamingContext",
+        "FallbackAnimationName"
+      ]
+    },
+    "EmbeddedFiles": []
+  }
+}

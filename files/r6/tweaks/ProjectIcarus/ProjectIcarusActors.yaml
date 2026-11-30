@@ -1,0 +1,198 @@
+# Proyecto Ícaro (Project Icarus) — TweakXL Core Mappin & Actors (100% Juego Base 2.x, 0 ep1)
+
+Mappins.IcarusQuestMappin:
+  $base: Mappins.QuestStaticMappinDefinition
+  showInWorld: true
+  showOnMap: true
+  showOnMinimap: true
+  visibilityRange: 100000.0
+  possibleVariants:
+    - Mappins.DefaultQuestVariant
+
+NPCEquipmentGroup.Icarus_Unarmed:
+  $type: gamedataNPCEquipmentGroup_Record
+  equipmentItems: []
+
+# ---------------------------------------------------------------------------
+# Preámbulo / Actos I, II y V: Dr. Tomás Salgado
+# Aspecto único bloqueado ("default") + JALI 30 FPS + animgraph propio
+# ---------------------------------------------------------------------------
+
+Character.Icarus_Salgado:
+  $base: Character.q005_arasaka_agent_male
+  entityTemplatePath: "project_icarus\\characters\\icarus_salgado.ent"
+  appearanceName: default
+  displayName: LocKey#icarus_npc_salgado_name
+  fullDisplayName: LocKey#icarus_npc_salgado_name
+  affiliation: Factions.Civilian
+  reactionPreset: ReactionPresets.Civilian_Passive
+  rarity: NPCRarity.Normal
+  isCrowd: false
+  enableSensesOnStart: false
+
+# ---------------------------------------------------------------------------
+# Acto II Escena 2.2B: Alt Cunningham (Cyberspace Visual + Shader + JALI 30 FPS)
+# Aspecto unico bloqueado ("default") + contralto atemporal con eco de frontera
+# ---------------------------------------------------------------------------
+
+Character.Icarus_Alt:
+  $base: Character.afterlife_merc_netrunner_w_hard
+  entityTemplatePath: "project_icarus\\characters\\icarus_alt.ent"
+  appearanceName: default
+  displayName: LocKey#icarus_npc_alt_name
+  fullDisplayName: LocKey#icarus_npc_alt_name
+  affiliation: Factions.Civilian
+  reactionPreset: ReactionPresets.Civilian_Passive
+  rarity: NPCRarity.Normal
+  primaryEquipment: NPCEquipmentGroup.Icarus_Unarmed
+  secondaryEquipment: NPCEquipmentGroup.Icarus_Unarmed
+  voiceTag: ""
+  forceCanHaveGenericTalk: false
+  skipDisplayArchetype: true
+  isCrowd: false
+  enableSensesOnStart: false
+
+# ---------------------------------------------------------------------------
+# Acto I Escena 1.3: Archivo de Contratistas de 2022 (Saqueadores + Drones)
+# Todos bajo Factions.Scavengers (100% Juego Base 2.x, 0 ep1)
+# ---------------------------------------------------------------------------
+
+Character.Icarus_Archive_Scav_Rifle:
+  $base: Character.arr_scavenger_grunt2_ranged2_copperhead_ma
+  displayName: LocKey#icarus_npc_scav_guard
+  fullDisplayName: LocKey#icarus_npc_scav_guard
+  affiliation: Factions.Scavengers
+  isCrowd: false
+
+Character.Icarus_Archive_Scav_Smg:
+  $base: Character.arr_scavenger_grunt1_ranged1_pulsar_ma
+  displayName: LocKey#icarus_npc_scav_guard
+  fullDisplayName: LocKey#icarus_npc_scav_guard
+  affiliation: Factions.Scavengers
+  isCrowd: false
+
+Character.Icarus_Archive_Scav_Melee:
+  $base: Character.arr_scavenger_grunt2_melee2_knife_wa
+  displayName: LocKey#icarus_npc_scav_guard
+  fullDisplayName: LocKey#icarus_npc_scav_guard
+  affiliation: Factions.Scavengers
+  isCrowd: false
+
+Character.Icarus_Archive_Drone_Wyvern:
+  $base: Character.militech_drone_wyvern_easy
+  displayName: LocKey#icarus_npc_archive_drone
+  fullDisplayName: LocKey#icarus_npc_archive_drone
+  affiliation: Factions.Scavengers
+  isCrowd: false
+
+Character.Icarus_Archive_Drone_Bombus:
+  $base: Character.militech_drone_bombus_easy
+  displayName: LocKey#icarus_npc_archive_drone
+  fullDisplayName: LocKey#icarus_npc_archive_drone
+  affiliation: Factions.Scavengers
+  isCrowd: false
+
+# ---------------------------------------------------------------------------
+# Actos I, II y V: Dante «Rastro» Morales
+# Aspecto único bloqueado ("default") + JALI 30 FPS + animgraph propio
+# ---------------------------------------------------------------------------
+
+Character.Icarus_Dante:
+  $base: Character.q005_arasaka_agent_male
+  entityTemplatePath: "project_icarus\\characters\\icarus_dante.ent"
+  appearanceName: default
+  displayName: LocKey#icarus_npc_dante_name
+  fullDisplayName: LocKey#icarus_npc_dante_name
+  affiliation: Factions.Civilian
+  reactionPreset: ReactionPresets.Civilian_Passive
+  rarity: NPCRarity.Normal
+  isCrowd: false
+  enableSensesOnStart: false
+
+Character.Icarus_DanteCombat:
+  $base: Character.kab_tyger_claws_biker2_ranged2_shingen_ma
+  entityTemplatePath: "project_icarus\\characters\\icarus_dante.ent"
+  appearanceName: default
+  displayName: LocKey#icarus_npc_dante_name
+  fullDisplayName: LocKey#icarus_npc_dante_name
+  affiliation: Factions.AfterlifeMercs
+  reactionPreset: ReactionPresets.Corpo_Aggressive
+  rarity: NPCRarity.Elite
+  voiceTag: ""
+  forceCanHaveGenericTalk: false
+  skipDisplayArchetype: true
+  isCrowd: false
+  enableSensesOnStart: true
+
+# ---------------------------------------------------------------------------
+# Acto II y V: Ines «Bruma» Navarro (Ex-agente retirada de NetWatch, ~64 anos)
+# Aspecto unico bloqueado ("default") + JALI 30 FPS femenino + animgraph propio
+# ---------------------------------------------------------------------------
+
+Character.Icarus_Ines:
+  $base: Character.afterlife_merc_netrunner_w_hard
+  entityTemplatePath: "project_icarus\\characters\\icarus_ines.ent"
+  appearanceName: default
+  displayName: LocKey#icarus_npc_ines_name
+  fullDisplayName: LocKey#icarus_npc_ines_name
+  affiliation: Factions.Civilian
+  reactionPreset: ReactionPresets.Civilian_Passive
+  rarity: NPCRarity.Normal
+  isCrowd: false
+  enableSensesOnStart: false
+
+# ---------------------------------------------------------------------------
+# Acto III y IV: Agente Especial Vera Lindqvist (NetWatch) + Tecnico NetWatch
+# Aspecto unico bloqueado ("default"), 100% Juego Base 2.x, 0 ep1
+# ---------------------------------------------------------------------------
+
+Character.Icarus_Vera:
+  $base: Character.afterlife_merc_netrunner_w_hard
+  entityTemplatePath: "project_icarus\\characters\\icarus_vera.ent"
+  appearanceName: default
+  displayName: LocKey#icarus_npc_vera_name
+  fullDisplayName: LocKey#icarus_npc_vera_name
+  affiliation: Factions.Civilian
+  reactionPreset: ReactionPresets.Civilian_Passive
+  rarity: NPCRarity.Normal
+  primaryEquipment: NPCEquipmentGroup.Icarus_Unarmed
+  secondaryEquipment: NPCEquipmentGroup.Icarus_Unarmed
+  voiceTag: ""
+  forceCanHaveGenericTalk: false
+  skipDisplayArchetype: true
+  isCrowd: false
+  enableSensesOnStart: false
+
+Character.Icarus_NetWatch_Tech:
+  $base: Character.q005_arasaka_agent_male
+  displayName: LocKey#icarus_npc_nw_tech_name
+  fullDisplayName: LocKey#icarus_npc_nw_tech_name
+  affiliation: Factions.Civilian
+  reactionPreset: ReactionPresets.Civilian_Passive
+  rarity: NPCRarity.Normal
+  primaryEquipment: NPCEquipmentGroup.Icarus_Unarmed
+  secondaryEquipment: NPCEquipmentGroup.Icarus_Unarmed
+  voiceTag: ""
+  forceCanHaveGenericTalk: false
+  skipDisplayArchetype: true
+  isCrowd: false
+  enableSensesOnStart: false
+
+# ---------------------------------------------------------------------------
+# Acto IV Escena 4.1: Drones tacticos de NetWatch (Hotel Marquess)
+# Todos Juego Base 2.x (0 ep1), hostiles mediante Factions.Scavengers
+# ---------------------------------------------------------------------------
+
+Character.Icarus_NetWatch_Drone_Wyvern:
+  $base: Character.militech_drone_wyvern_easy
+  displayName: LocKey#icarus_npc_nw_drone
+  fullDisplayName: LocKey#icarus_npc_nw_drone
+  affiliation: Factions.Scavengers
+  isCrowd: false
+
+Character.Icarus_NetWatch_Drone_Bombus:
+  $base: Character.militech_drone_bombus_easy
+  displayName: LocKey#icarus_npc_nw_drone
+  fullDisplayName: LocKey#icarus_npc_nw_drone
+  affiliation: Factions.Scavengers
+  isCrowd: false

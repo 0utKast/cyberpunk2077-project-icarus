@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+Thumbs.db
+*.cbz
+comic/raw_frames/
+comic/panels/
+comic/pages_en/
+comic/pages_es/

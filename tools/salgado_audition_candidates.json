@@ -1,0 +1,42 @@
+{
+  "es": [
+    {
+      "index": 1,
+      "generated_voice_id": "FFQXDDpABWpIt72rm6Gg",
+      "f0_hz": 122.1,
+      "wav_file": "C:\\Users\\educa\\Desktop\\Audicion_Voces_Proyecto_Icaro\\Salgado_ES_Candidata_01_122Hz.wav"
+    },
+    {
+      "index": 2,
+      "generated_voice_id": "F8Cw15ORG3sZCfrJcHJb",
+      "f0_hz": 107.4,
+      "wav_file": "C:\\Users\\educa\\Desktop\\Audicion_Voces_Proyecto_Icaro\\Salgado_ES_Candidata_02_107Hz.wav"
+    },
+    {
+      "index": 3,
+      "generated_voice_id": "S79Cx4lJl7Jwn2OtmHb9",
+      "f0_hz": 119.4,
+      "wav_file": "C:\\Users\\educa\\Desktop\\Audicion_Voces_Proyecto_Icaro\\Salgado_ES_Candidata_03_119Hz.wav"
+    }
+  ],
+  "en": [
+    {
+      "index": 1,
+      "generated_voice_id": "DQDHRe05w4JvaDP4Kos3",
+      "f0_hz": 108.1,
+      "wav_file": "C:\\Users\\educa\\Desktop\\Audicion_Voces_Proyecto_Icaro\\Salgado_EN_Candidata_01_108Hz.wav"
+    },
+    {
+      "index": 2,
+      "generated_voice_id": "U2t1mWOWUsvkxQFZcn4h",
+      "f0_hz": 100.6,
+      "wav_file": "C:\\Users\\educa\\Desktop\\Audicion_Voces_Proyecto_Icaro\\Salgado_EN_Candidata_02_101Hz.wav"
+    },
+    {
+      "index": 3,
+      "generated_voice_id": "zbDdFikxq6Mq5kWc4ZzK",
+      "f0_hz": 105.3,
+      "wav_file": "C:\\Users\\educa\\Desktop\\Audicion_Voces_Proyecto_Icaro\\Salgado_EN_Candidata_03_105Hz.wav"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+Proyecto Ícaro: El Fantasma de 2022 / Project Icarus: The 2022 Ghost (v1.0.0)
+Autor: 0utKast
+Compatibilidad: Cyberpunk 2077 2.x — 100 % Juego Base (no requiere Phantom Liberty / cero dependencias ep1)
+Frameworks base requeridos: RED4ext, ArchiveXL, TweakXL, Codeware, redscript, Audioware, Cyber Engine Tweaks
+
+DESCRIPCION GENERAL:
+Proyecto Ícaro: El Fantasma de 2022 es una campaña narrativa completa de 5 Actos y un sistema de Vuelo Libre Antigravedad Silencioso para el Juego Base de Cyberpunk 2077 (2.x).
+Hace cincuenta y cinco años, el ingeniero aeroespacial Dr. Tomás Salgado desapareció en junio de 2022 durante la Cuarta Guerra Corporativa. Esta noche, una señal cifrada anterior al DataKrash despierta sobre Night City y arrastra a V tras un prototipo orbital de 2022, un búnker Faraday olvidado en Arroyo, el umbral del Blackwall junto a Alt Cunningham, infiltraciones aéreas en altura y el cerco de NetWatch en la cima de North Oak.
+
+SISTEMA DE VUELO LIBRE ANTIGRAVEDAD SILENCIOSO («ÍCARO MK. I»):
+- Vuelo 3D antigravedad real: Salta y mantén [A] / [Espacio] en el aire (o pulsa [A] de nuevo) para activar la flotación silenciosa, sin turbinas ruidosas ni pisadas vanilla en el aire (estado IcarusFlightSilent en player_locomotion.animgraph).
+- Controles de vuelo (Mando y Teclado):
+  * [A] / [Espacio] (mantener): Ascender
+  * [B] / [Ctrl] (mantener): Descender (suelta ambos para flotar estable en el aire)
+  * [L3] / [Shift] + Adelante: Crucero 3D guiado por cámara
+  * Doble toque [B] / [Ctrl]: Cortar el vuelo limpiamente en pleno aire
+  * [D-Pad Derecha] / [V]: Alternar entre 1.ª persona y 3 distancias de cámara en 3.ª persona (con cabeza personalizada de V completa en 3P)
+- Combate aéreo fluido: Paso automático 3P -> 1P al apuntar o disparar en el aire, estabilización giroscópica y 100 % de reducción de daño por caída mientras el implante esté equipado en Sistema Nervioso.
+
+CAMPAÑA COMPLETA DE 5 ACTOS (5 PERSONAJES DOBLADOS + LIP-SYNC A 30 FPS):
+- Preámbulo y Acto I — La Baliza de 2022 y el Archivo del Contratista: Intercepta la señal pre-DataKrash del Dr. Tomás Salgado en Centro Urbano, abre el búnker Faraday en Arroyo, alíate con Dante «Rastro» Morales en el Archivo de Northside y recupera el disco óptico sellado de 2022.
+- Acto II — El Umbral del Blackwall: Reúnete con Inés «Bruma» Navarro en Wellsprings, sintoniza la subestación clandestina de 44 Hz, resiste la ventana de 4 segundos en el Blackwall cara a cara con Alt Cunningham y completa el primer vuelo antigravedad calibrado sobre Night City.
+- Acto III — Torre de Telemetría (84,9 m) y Reconocimiento Águila-4: Vuela hasta la torre de Rancho Coronado (cota 84,9 m), enlaza la telemetría óptica y realiza reconocimiento y neutralización de precisión a gran altura con la carabina Valquiria-9 + mira Águila-4 + supresor Éter.
+- Acto IV — Terraza Aérea Marquess y Agente Vera Lindqvist: Infiltra desde el aire la terraza del Hotel Marquess en Pacifica, pon a prueba el Cañón PEM Tifón-5 contra los drones y escuadras de NetWatch y confronta a la Agente Vera Lindqvist sobre la costa.
+- Acto V — Cumbre de North Oak (253,1 m) y el Secreto Orbital: Asciende a la cumbre más alta de North Oak junto a Salgado y Morales para el desenlace orbital y el vuelo final sobre Night City.
+
+CIBERIMPLANTE Y ARMAMENTO AÉREO ICÓNICO:
+- Campo Antigravedad «Ícaro Mk. I» (Sistema Nervioso): Activa el vuelo libre silencioso + 100 % reducción de daño por caída.
+- Carabina Aérea Ícaro «Valquiria-9»: DMR táctica de fibra de carbono con giroestabilización en vuelo, 2 ranuras abiertas de mods, óptica telescópica variable «Águila-4» de 4 niveles (2.5x / 5.0x / 8.0x / 11.0x con Cruceta Arriba/Abajo o Rueda del ratón al apuntar) y supresor aeroespacial de ruido cero «Éter».
+- Cañón de Brazo PEM Ícaro «Tifón-5»: Pulsa [RB] para disparo rápido PEM o mantén pulsado y suelta para ráfaga cargada de 5 proyectiles (3 cargas rápidas, transición automática 3P -> 1P en vuelo).
+- Rifle Aéreo «Valquiria-7»: Opción de francotirador aéreo con silenciador integrado y zoom telescópico estabilizado.
+
+DOBLAJE BILINGÜE Y TRANSPARENCIA DE VOCES:
+- Incluye doblaje y textos 100 % nativos en español (141 líneas de estudio) e inglés (141 líneas de estudio) más 4 efectos de sonido propios (286 archivos .ogg vía Audioware), con cambio automático según el idioma del juego.
+- CERO audio extraído o clonado del juego base de CD Projekt RED. Los 5 personajes con voz (Dr. Tomás Salgado, Dante Morales, Inés Navarro, Alt Cunningham y Agente Vera Lindqvist) cuentan con voces sintéticas 100 % originales diseñadas en ElevenLabs Voice Design y masterizadas con FFmpeg.
+
+NOVELA GRÁFICA / CÓMIC DE 38 PÁGINAS (DESCARGA OPCIONAL EN FILES):
+- Disponible gratis en descargas opcionales de Nexus Mods (en PDF y CBZ, ediciones Español e Inglés): «Proyecto Ícaro: El Fantasma de 2022», novela gráfica a todo color de 38 páginas y 140 viñetas en 14 composiciones variadas.
+
+COMO EMPEZAR:
+- Se activa automáticamente mediante holollamada entrante del Dr. Tomás Salgado al explorar en mundo libre tras desbloquear Watson en Acto 1 («El Rescate» / Nivel 2+) o desde el Acto 2 en adelante.
+- También puedes saltar a cualquier Acto, equipar al instante el equipo aéreo o ajustar velocidades de vuelo y distancias de cámara 3P desde el panel opcional de Cyber Engine Tweaks (CET).
+
+INSTALACION:
+1. Instala por separado los frameworks open-source requeridos (RED4ext, ArchiveXL, TweakXL, Codeware, redscript, Audioware y Cyber Engine Tweaks — nunca van incluidos dentro de este ZIP).
+2. Descarga ProjectIcarus_v1.0.0.zip e instálalo con Vortex / Mod Organizer 2 o extráelo en la carpeta raíz de Cyberpunk 2077.
+
+PERMISOS Y CREDITOS:
+Permisos 100 % Abiertos (Open Permissions): libre para modificar, reutilizar activos, traducir y redistribuir manteniendo los créditos a 0utKast.
+Construido con herramientas open-source de la comunidad:
+- WolvenKit & WolvenKit CLI (WolvenKit Team & REDModding Community)
+- RED4ext (WopsS & Contributors)
+- ArchiveXL, TweakXL & Codeware (psiberx)
+- redscript & redscript-cli (jac3km4)
+- Cyber Engine Tweaks (yamashi, maximegmd & Contributors)
+- Audioware (cyb3rpsych0s1s / Roms1383)
+- Voces originales sintéticas EN/ES y efectos SFX creados con ElevenLabs Voice Design / TTS y masterizados con FFmpeg.
+- Novela Gráfica producida 100 % en local con Python / Playwright / PyMuPDF / SDXL 1.0 + ControlNet Canny.

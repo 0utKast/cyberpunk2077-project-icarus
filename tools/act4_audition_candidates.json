@@ -1,0 +1,24 @@
+{
+  "vera": {
+    "es": [
+      {
+        "index": 1,
+        "generated_voice_id": "ydB5m2DK4GLfl1oISU1w",
+        "f0_hz": 188.2,
+        "wav_file": "C:\\Users\\educa\\Desktop\\Audicion_Voces_Proyecto_Icaro\\Vera_ES\\Vera_ES_Candidata_01_188Hz.wav"
+      },
+      {
+        "index": 2,
+        "generated_voice_id": "rtYaLUqUktzROOqUwopq",
+        "f0_hz": 160.0,
+        "wav_file": "C:\\Users\\educa\\Desktop\\Audicion_Voces_Proyecto_Icaro\\Vera_ES\\Vera_ES_Candidata_02_160Hz.wav"
+      },
+      {
+        "index": 3,
+        "generated_voice_id": "Afw2K92PGxjMW50rEpID",
+        "f0_hz": 173.9,
+        "wav_file": "C:\\Users\\educa\\Desktop\\Audicion_Voces_Proyecto_Icaro\\Vera_ES\\Vera_ES_Candidata_03_174Hz.wav"
+      }
+    ]
+  }
+}

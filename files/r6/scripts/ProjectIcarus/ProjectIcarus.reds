@@ -39,6 +39,9 @@ public class ProjectIcarusSystem extends ScriptableSystem {
     private let m_currentCamDist: Float;
     private let m_camSideOffset: Float;
     private let m_tppHeadActive: Bool;
+    private let m_hadTppFlightThisSession: Bool;
+    private let m_headVisualsHiddenByIcarus: Bool;
+    private let m_nativeTppActive: Bool;
     private let m_pendingHeadAttach: Bool;
     private let m_headAttachReqTime: Float;
     private let m_pendingHeadRestore: Bool;
@@ -169,6 +172,9 @@ public class ProjectIcarusSystem extends ScriptableSystem {
         this.m_currentCamDist = 0.0;
         this.m_camSideOffset = 0.0;
         this.m_tppHeadActive = false;
+        this.m_hadTppFlightThisSession = false;
+        this.m_headVisualsHiddenByIcarus = false;
+        this.m_nativeTppActive = false;
         this.m_pendingHeadAttach = false;
         this.m_headAttachReqTime = 0.0;
         this.m_pendingHeadRestore = false;
@@ -919,7 +925,7 @@ public class ProjectIcarusSystem extends ScriptableSystem {
     // Motor físico de vuelo 3D (mando primero + teclado automático)
     // -------------------------------------------------------------------------
 
-    public final func UpdateFlightPhysics(timeDelta: Float, stateContext: ref<StateContext>, scriptInterface: ref<StateGameScriptInterface>, player: ref<PlayerPuppet>, curVel: Vector4) -> Void {
+    public final func UpdateFlightPhysics(timeDelta: Float, stateContext: ref<StateContext>, scriptInterface: ref<StateGameScriptInterface>, player: ref<PlayerPuppet>, curVel: Vector4, opt baseLocoParams: ref<LocomotionParameters>) -> Void {
         if !IsDefined(player) || !IsDefined(stateContext) || !IsDefined(scriptInterface) {
             return;
         }
@@ -1143,19 +1149,38 @@ public class ProjectIcarusSystem extends ScriptableSystem {
             this.m_flightPhase = 2;
         }
 
-        // 9. Gravedad cero e inyección física por impulso diferencial
-        let locoParams: ref<LocomotionParameters> = new LocomotionParameters();
+        // 9. Gravedad cero e inyección física por impulso críticamente amortiguado (< 0.50 para evitar oscilación -v/+v de subpaso PhysX)
+        let locoParams: ref<LocomotionParameters> = IsDefined(baseLocoParams) ? baseLocoParams : new LocomotionParameters();
+        if !IsDefined(baseLocoParams) {
+            locoParams.SetCapsuleHeight(1.80);
+            locoParams.SetCapsuleRadius(0.40);
+            locoParams.SetImperfectTurn(false);
+            locoParams.SetUseCameraHeadingForMovement(false);
+        }
         locoParams.SetUpwardsGravity(0.0);
         locoParams.SetDownwardsGravity(0.0);
         locoParams.SetIgnoreSlope(true);
         stateContext.SetTemporaryScriptableParameter(n"locomotionParameters", locoParams, true);
 
-        let deltaVel: Vector4 = this.m_currentVel - curVel;
-        let deltaLen: Float = Vector4.Length(deltaVel);
-        if deltaLen > 45.0 {
-            deltaVel = (deltaVel / deltaLen) * 45.0;
+        let curVelLen: Float = Vector4.Length(curVel);
+        let desiredVelLen: Float = Vector4.Length(this.m_currentVel);
+        let stationaryDeadzone: Bool = (targetLen < 0.01) && (desiredVelLen < 0.02) && (curVelLen < 0.015);
+        if !stationaryDeadzone {
+            let deltaVel: Vector4 = this.m_currentVel - curVel;
+            let deltaLen: Float = Vector4.Length(deltaVel);
+            if deltaLen > 0.002 {
+                let impulseGain: Float = isPrecisionAiming
+                    ? ClampF(dt * 16.0, 0.18, 0.35)
+                    : ClampF(dt * 24.0, 0.22, 0.48);
+                deltaVel = deltaVel * impulseGain;
+                let maxImpulse: Float = 28.0;
+                let scaledLen: Float = Vector4.Length(deltaVel);
+                if scaledLen > maxImpulse {
+                    deltaVel = (deltaVel / scaledLen) * maxImpulse;
+                }
+                stateContext.SetTemporaryVectorParameter(n"impulse", deltaVel, true);
+            }
         }
-        stateContext.SetTemporaryVectorParameter(n"impulse", deltaVel, true);
 
         // 10. Neutralizar parámetros de caída libre, animaciones 1P/3P, audio y cámara
         stateContext.SetPermanentIntParameter(n"LandingType", EnumInt(LandingType.Off), true);
@@ -1644,7 +1669,7 @@ public class ProjectIcarusSystem extends ScriptableSystem {
         return false;
     }
 
-    private final func SetPlayerHeadVisualsVisible(player: ref<PlayerPuppet>, visible: Bool) -> Int32 {
+    private final func SetPlayerHeadVisualsState(player: ref<PlayerPuppet>, visible: Bool, hideControllerInFpp: Bool) -> Int32 {
         if !IsDefined(player) {
             return 0;
         }
@@ -1654,7 +1679,7 @@ public class ProjectIcarusSystem extends ScriptableSystem {
         while i < ArraySize(comps) {
             let headCtrl: ref<gameuiCharacterCustomizationHeadPartsController> = comps[i] as gameuiCharacterCustomizationHeadPartsController;
             if IsDefined(headCtrl) {
-                headCtrl.isHiddenInFpp = !visible;
+                headCtrl.isHiddenInFpp = hideControllerInFpp;
             }
             let vc: ref<IVisualComponent> = comps[i] as IVisualComponent;
             if IsDefined(vc) {
@@ -1673,6 +1698,83 @@ public class ProjectIcarusSystem extends ScriptableSystem {
             i += 1;
         }
         return count;
+    }
+
+    private final func SetPlayerHeadVisualsVisible(player: ref<PlayerPuppet>, visible: Bool) -> Int32 {
+        return this.SetPlayerHeadVisualsState(player, visible, !visible);
+    }
+
+    private final func IsAnyNativeTppActive(player: ref<PlayerPuppet>) -> Bool {
+        if this.m_nativeTppActive {
+            return true;
+        }
+        if !IsDefined(player) {
+            return false;
+        }
+        let game: GameInstance = player.GetGame();
+        let psmBB: ref<IBlackboard> = player.GetPlayerStateMachineBlackboard();
+        if IsDefined(psmBB) && psmBB.GetBool(GetAllBlackboardDefs().PlayerStateMachine.IsVehicleInTPP) {
+            return true;
+        }
+        let bbSys: ref<BlackboardSystem> = GameInstance.GetBlackboardSystem(game);
+        if IsDefined(bbSys) {
+            let uiVehBB: ref<IBlackboard> = bbSys.Get(GetAllBlackboardDefs().UI_ActiveVehicleData);
+            if IsDefined(uiVehBB) && uiVehBB.GetBool(GetAllBlackboardDefs().UI_ActiveVehicleData.IsTPPCameraOn) {
+                return true;
+            }
+        }
+        let photoSys: ref<PhotoModeSystem> = GameInstance.GetPhotoModeSystem(game);
+        if IsDefined(photoSys) && photoSys.IsPhotoModeActive() {
+            return true;
+        }
+        let veh: wref<VehicleObject>;
+        if VehicleComponent.GetVehicle(game, player, veh) && IsDefined(veh) {
+            let camMgr: ref<VehicleCameraManager> = veh.GetCameraManager();
+            if IsDefined(camMgr) && camMgr.IsTPPActive() {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    private final func RestorePlayerHeadForNativeTpp(player: ref<PlayerPuppet>) -> Void {
+        if !IsDefined(player) || this.m_isFlying {
+            return;
+        }
+        this.SetPlayerHeadVisualsState(player, true, true);
+        this.m_headVisualsHiddenByIcarus = false;
+    }
+
+    public final func OnNativeTppChanged(player: ref<PlayerPuppet>, isNativeTpp: Bool) -> Void {
+        if !IsDefined(player) {
+            return;
+        }
+        this.m_nativeTppActive = isNativeTpp;
+        if isNativeTpp {
+            if !this.m_isFlying {
+                this.m_pendingHeadRestore = false;
+                let ts: ref<TransactionSystem> = GameInstance.GetTransactionSystem(this.GetGameInstance());
+                if IsDefined(ts) {
+                    let slotID: TweakDBID = t"AttachmentSlots.IcarusHead";
+                    let headObj: ref<ItemObject> = ts.GetItemInSlot(player, slotID);
+                    if IsDefined(headObj) {
+                        let curTDBID: TweakDBID = ItemID.GetTDBID(headObj.GetItemID());
+                        if Equals(curTDBID, t"Items.IcarusFppHead") || Equals(curTDBID, t"Items.IcarusTppHead") {
+                            this.ToggleEntityVisuals(headObj, false);
+                            ts.RemoveItemFromSlot(player, slotID, true);
+                        }
+                    }
+                }
+                if this.m_headVisualsHiddenByIcarus || this.m_hadTppFlightThisSession {
+                    this.RestorePlayerHeadForNativeTpp(player);
+                }
+            }
+        } else {
+            if this.m_hadTppFlightThisSession && !this.m_isFlying && !this.IsAnyNativeTppActive(player) {
+                this.SetPlayerHeadVisualsVisible(player, false);
+                this.m_headVisualsHiddenByIcarus = true;
+            }
+        }
     }
 
     public final func RestoreFPPCamera(player: ref<PlayerPuppet>) -> Void {
@@ -1838,6 +1940,8 @@ public class ProjectIcarusSystem extends ScriptableSystem {
                     ts.RemoveItemFromSlot(player, slotID, true);
                 }
                 let shownPlayer: Int32 = this.SetPlayerHeadVisualsVisible(player, true);
+                this.m_hadTppFlightThisSession = true;
+                this.m_headVisualsHiddenByIcarus = false;
                 if !ts.HasItem(player, tppID) {
                     ts.GiveItem(player, tppID, 1);
                     this.m_gaveTempTppHead = true;
@@ -1871,7 +1975,10 @@ public class ProjectIcarusSystem extends ScriptableSystem {
                 if !fppOk {
                     ts.ChangeItemToSlot(player, slotID, fppID);
                 }
-                this.SetPlayerHeadVisualsVisible(player, false);
+                if !this.IsAnyNativeTppActive(player) {
+                    this.SetPlayerHeadVisualsVisible(player, false);
+                    this.m_headVisualsHiddenByIcarus = true;
+                }
                 this.m_tppHeadActive = false;
                 this.m_pendingHeadRestore = true;
                 this.m_headRestoreReqTime = this.GetSimSeconds();
@@ -1889,7 +1996,12 @@ public class ProjectIcarusSystem extends ScriptableSystem {
             return;
         }
         let ts: ref<TransactionSystem> = GameInstance.GetTransactionSystem(this.GetGameInstance());
-        this.SetPlayerHeadVisualsVisible(player, false);
+        if !this.IsAnyNativeTppActive(player) {
+            this.SetPlayerHeadVisualsVisible(player, false);
+            this.m_headVisualsHiddenByIcarus = true;
+        } else {
+            this.RestorePlayerHeadForNativeTpp(player);
+        }
         if IsDefined(ts) {
             let slotID: TweakDBID = t"AttachmentSlots.IcarusHead";
             if !ts.IsSlotEmpty(player, slotID) {
@@ -2133,7 +2245,9 @@ protected func OnUpdate(timeDelta: Float, stateContext: ref<StateContext>, scrip
         return;
     }
     let curVel: Vector4 = DefaultTransition.GetLinearVelocity(scriptInterface);
-    sys.UpdateFlightPhysics(timeDelta, stateContext, scriptInterface, player, curVel);
+    let baseLocoParams: ref<LocomotionParameters> = new LocomotionParameters();
+    this.GetStateDefaultLocomotionParameters(baseLocoParams);
+    sys.UpdateFlightPhysics(timeDelta, stateContext, scriptInterface, player, curVel, baseLocoParams);
     if sys.IsFlightActive() {
         this.StopEffect(scriptInterface, n"falling");
         GameObject.StopSoundEvent(player, n"lcm_falling_wind_loop");
@@ -2398,6 +2512,9 @@ protected final const func EnterCondition(const stateContext: ref<StateContext>,
     return false;
 }
 
+@addField(PlayerPuppet) private let m_icarusVehTppCbId: ref<CallbackHandle>;
+@addField(PlayerPuppet) private let m_icarusUiVehTppCbId: ref<CallbackHandle>;
+
 @wrapMethod(PlayerPuppet)
 protected cb func OnGameAttached() -> Bool {
     let res: Bool = wrappedMethod();
@@ -2412,6 +2529,123 @@ protected cb func OnGameAttached() -> Bool {
     this.RegisterInputListener(this, n"HolsterWeapon");
     this.RegisterInputListener(this, n"NextWeapon");
     this.RegisterInputListener(this, n"PreviousWeapon");
+    let psmBB: ref<IBlackboard> = this.GetPlayerStateMachineBlackboard();
+    if IsDefined(psmBB) {
+        this.m_icarusVehTppCbId = psmBB.RegisterListenerBool(GetAllBlackboardDefs().PlayerStateMachine.IsVehicleInTPP, this, n"OnIcarusVehicleInTPPChanged", true);
+    }
+    let bbSys: ref<BlackboardSystem> = GameInstance.GetBlackboardSystem(this.GetGame());
+    if IsDefined(bbSys) {
+        let uiVehBB: ref<IBlackboard> = bbSys.Get(GetAllBlackboardDefs().UI_ActiveVehicleData);
+        if IsDefined(uiVehBB) {
+            this.m_icarusUiVehTppCbId = uiVehBB.RegisterListenerBool(GetAllBlackboardDefs().UI_ActiveVehicleData.IsTPPCameraOn, this, n"OnIcarusActiveVehicleCameraChanged", true);
+        }
+    }
+    return res;
+}
+
+@addMethod(PlayerPuppet)
+protected cb func OnIcarusVehicleInTPPChanged(value: Bool) -> Bool {
+    let sys: ref<ProjectIcarusSystem> = ProjectIcarusSystem.GetInstance(this.GetGame());
+    if IsDefined(sys) {
+        sys.OnNativeTppChanged(this, value);
+    }
+    return true;
+}
+
+@addMethod(PlayerPuppet)
+protected cb func OnIcarusActiveVehicleCameraChanged(value: Bool) -> Bool {
+    let sys: ref<ProjectIcarusSystem> = ProjectIcarusSystem.GetInstance(this.GetGame());
+    if IsDefined(sys) {
+        sys.OnNativeTppChanged(this, value);
+    }
+    return true;
+}
+
+// Dedicated ScriptableComponent + Codeware Entity/Assemble service so Project Icarus
+// NEVER uses @addMethod(PlayerPuppet) on vanilla TPP event callbacks (zero collision
+// with TrueFirstPersonCamera, Immersive First Person, or any other camera/TPP mod).
+public class IcarusTppEventListenerComponent extends ScriptableComponent {
+    protected cb func OnActivateTPPRepresentationEvent(evt: ref<ActivateTPPRepresentationEvent>) -> Bool {
+        let player: ref<PlayerPuppet> = this.GetOwner() as PlayerPuppet;
+        if IsDefined(player) {
+            let sys: ref<ProjectIcarusSystem> = ProjectIcarusSystem.GetInstance(player.GetGame());
+            if IsDefined(sys) {
+                sys.OnNativeTppChanged(player, true);
+            }
+        }
+        return false;
+    }
+
+    protected cb func OnFinalizeActivationTPPRepresentationEvent(evt: ref<FinalizeActivationTPPRepresentationEvent>) -> Bool {
+        let player: ref<PlayerPuppet> = this.GetOwner() as PlayerPuppet;
+        if IsDefined(player) {
+            let sys: ref<ProjectIcarusSystem> = ProjectIcarusSystem.GetInstance(player.GetGame());
+            if IsDefined(sys) {
+                sys.OnNativeTppChanged(player, true);
+            }
+        }
+        return false;
+    }
+
+    protected cb func OnDeactivateTPPRepresentationEvent(evt: ref<DeactivateTPPRepresentationEvent>) -> Bool {
+        let player: ref<PlayerPuppet> = this.GetOwner() as PlayerPuppet;
+        if IsDefined(player) {
+            let sys: ref<ProjectIcarusSystem> = ProjectIcarusSystem.GetInstance(player.GetGame());
+            if IsDefined(sys) {
+                sys.OnNativeTppChanged(player, false);
+            }
+        }
+        return false;
+    }
+}
+
+public class IcarusTppBridgeService extends ScriptableService {
+    private cb func OnLoad() -> Void {
+        let cbSys: ref<CallbackSystem> = GameInstance.GetCallbackSystem();
+        if IsDefined(cbSys) {
+            cbSys.RegisterCallback(n"Entity/Assemble", this, n"OnPlayerAssemble")
+                .AddTarget(EntityTarget.Type(n"PlayerPuppet"));
+        }
+    }
+
+    private cb func OnPlayerAssemble(event: ref<EntityLifecycleEvent>) -> Void {
+        let entity: ref<Entity> = event.GetEntity();
+        if !IsDefined(entity) {
+            return;
+        }
+        let comps: array<ref<IComponent>> = entity.GetComponents();
+        let i: Int32 = 0;
+        while i < ArraySize(comps) {
+            if IsDefined(comps[i] as IcarusTppEventListenerComponent) {
+                return;
+            }
+            i += 1;
+        }
+        let comp: ref<IcarusTppEventListenerComponent> = new IcarusTppEventListenerComponent();
+        entity.AddComponent(comp);
+    }
+}
+
+@wrapMethod(PlayerPuppet)
+protected cb func OnMountingEvent(evt: ref<MountingEvent>) -> Bool {
+    let res: Bool = wrappedMethod(evt);
+    let sys: ref<ProjectIcarusSystem> = ProjectIcarusSystem.GetInstance(this.GetGame());
+    if IsDefined(sys) && IsDefined(this.m_mountedVehicle) {
+        let camMgr: ref<VehicleCameraManager> = this.m_mountedVehicle.GetCameraManager();
+        if IsDefined(camMgr) && camMgr.IsTPPActive() {
+            sys.OnNativeTppChanged(this, true);
+        }
+    }
+    return res;
+}
+
+@wrapMethod(PlayerPuppet)
+protected cb func OnUnmountingEvent(evt: ref<UnmountingEvent>) -> Bool {
+    let res: Bool = wrappedMethod(evt);
+    let sys: ref<ProjectIcarusSystem> = ProjectIcarusSystem.GetInstance(this.GetGame());
+    if IsDefined(sys) {
+        sys.OnNativeTppChanged(this, false);
+    }
     return res;
 }
 
@@ -2540,6 +2774,17 @@ private final func WeaponManipulation(request: ref<EquipmentSystemWeaponManipula
 
 @wrapMethod(PlayerPuppet)
 protected cb func OnDetach() -> Bool {
+    let psmBB: ref<IBlackboard> = this.GetPlayerStateMachineBlackboard();
+    if IsDefined(psmBB) && IsDefined(this.m_icarusVehTppCbId) {
+        psmBB.UnregisterListenerBool(GetAllBlackboardDefs().PlayerStateMachine.IsVehicleInTPP, this.m_icarusVehTppCbId);
+    }
+    let bbSys: ref<BlackboardSystem> = GameInstance.GetBlackboardSystem(this.GetGame());
+    if IsDefined(bbSys) && IsDefined(this.m_icarusUiVehTppCbId) {
+        let uiVehBB: ref<IBlackboard> = bbSys.Get(GetAllBlackboardDefs().UI_ActiveVehicleData);
+        if IsDefined(uiVehBB) {
+            uiVehBB.UnregisterListenerBool(GetAllBlackboardDefs().UI_ActiveVehicleData.IsTPPCameraOn, this.m_icarusUiVehTppCbId);
+        }
+    }
     let sys: ref<ProjectIcarusSystem> = ProjectIcarusSystem.GetInstance(this.GetGame());
     if IsDefined(sys) {
         sys.StopFlight(this, false);

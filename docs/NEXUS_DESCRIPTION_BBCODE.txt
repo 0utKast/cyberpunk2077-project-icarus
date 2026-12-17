@@ -1,8 +1,8 @@
 [center][size=6][b]PROJECT ICARUS: THE 2022 GHOST / PROYECTO ÍCARO: EL FANTASMA DE 2022[/b][/size]
-[size=4][b]v1.0.0 — Complete 5-Act Bilingual Campaign & Silent Antigravity Free-Flight Expansion (EN & ES)[/b][/size]
+[size=4][b]v1.0.4 — Complete 5-Act Bilingual Campaign & Silent Antigravity Free-Flight Expansion (EN & ES)[/b][/size]
 [size=3][i]True 3D Silent Antigravity Free Flight (1st & 3rd Person) • Custom 152-Bone Animations & Full Custom V Head in 3P • 5-Act Story Campaign • 282 Studio Voice Lines (141 EN + 141 ES) + 4 Custom SFX • 30 FPS JALI Lip-Sync • Valkyrie-9 (Eagle-4 4-Level Zoom & Aether Suppressor) + Typhoon-5 EMP Arm Cannon • Free 38-Page Full-Color Graphic Novel (PDF & CBZ) • Base Game 2.x Compatible (0 Phantom Liberty / 0 ep1) • 100% Open Permissions[/i][/size]
 
-[b][url=https://youtu.be/ZGajwsbr6O8]Official 4K Trailer on YouTube[/url]  •  [url=https://github.com/0utKast/cyberpunk2077-project-icarus]GitHub Repository (Source Code, Docs & All Graphic Novel Formats)[/url][/b]
+[b][url=https://youtu.be/ZGajwsbr6O8]Official 4K Trailer[/url]  •  [url=https://videotutoriales.com/comics/#read/project-icarus/en/1]Read Free 38p Graphic Novel Online (EN & ES)[/url]  •  [url=https://youtu.be/pNofPhQKQyY]Full 4K Animated Short Film (20 min)[/url]  •  [url=https://github.com/0utKast/cyberpunk2077-project-icarus]GitHub Repository (Source, Docs & Comic)[/url]  •  [url=https://videotutoriales.com/]videotutoriales.com[/url][/b]
 
 [youtube]ZGajwsbr6O8[/youtube][/center]
 
@@ -11,7 +11,7 @@
 [size=5][b]WHAT IS PROJECT ICARUS? (ENGLISH)[/b][/size]
 [i]"Fifty-five years behind Night City's skyline, something built in June 2022 still refuses to fall."[/i]
 
-[b]Project Icarus: The 2022 Ghost (v1.0.0)[/b] ([i]Proyecto Ícaro: El Fantasma de 2022[/i]) is a complete, standalone 5-Act narrative expansion and [b]Silent Antigravity Free-Flight[/b] gameplay system for [b]Cyberpunk 2077 (2.x Base Game — no Phantom Liberty DLC required)[/b].
+[b]Project Icarus: The 2022 Ghost (v1.0.4)[/b] ([i]Proyecto Ícaro: El Fantasma de 2022[/i]) is a complete, standalone 5-Act narrative expansion and [b]Silent Antigravity Free-Flight[/b] gameplay system for [b]Cyberpunk 2077 (2.x Base Game — no Phantom Liberty DLC required)[/b].
 
 Fifty-five years ago, aerospace engineer [b]Dr. Tomás Salgado[/b] vanished during the Fourth Corporate War in June 2022. Tonight, an encrypted pre-DataKrash radio handshake wakes up across Night City—pulling V into an abandoned Faraday bunker in Arroyo, a Contractor Archive raid in Northside alongside merc [b]Dante "Trace" Morales[/b], a 4-second Blackwall threshold encounter with [b]Alt Cunningham[/b], high-altitude aerial infiltrations across Night City and Pacifica, and NetWatch's final lockdown at the [font=Courier New]253.1 m[/font] North Oak summit.
 
@@ -49,8 +49,16 @@ Fifty-five years ago, aerospace engineer [b]Dr. Tomás Salgado[/b] vanished duri
 
 [line]
 
-[size=5][b]FREE 38-PAGE FULL-COLOR GRAPHIC NOVEL (OPTIONAL FILES)[/b][/size]
-Included as free optional downloads in the [b]Files[/b] tab (in both [b]English[/b] and [b]Spanish[/b], and both [b]PDF[/b] and [b]CBZ[/b] formats) is the complete 38-page full-color companion Graphic Novel [b]Project Icarus: The 2022 Ghost[/b] — featuring [b]140 inked comic panels[/b] across [b]14 distinct page layouts[/b] adapting every act from Salgado's first pre-DataKrash holocall to the North Oak orbital epilogue.
+[size=5][b]FREE 38-PAGE FULL-COLOR GRAPHIC NOVEL (READ ONLINE OR OPTIONAL FILES)[/b][/size]
+Read the complete 38-page full-color companion Graphic Novel [b]Project Icarus: The 2022 Ghost[/b] free directly in your browser (Single Page, Dual Spread, or Vertical Scroll): [b][url=https://videotutoriales.com/comics/#read/project-icarus/en/1]Read Online in English[/url][/b]  •  [b][url=https://videotutoriales.com/comics/#read/project-icarus/es/1]Leer Online en Español[/url][/b]  •  [url=https://videotutoriales.com/comics/]0utKast Comics Portal (All Series)[/url]. Also available as free optional downloads in the [b]Files[/b] tab (in both [b]English[/b] and [b]Spanish[/b], and both [b]PDF[/b] and [b]CBZ[/b] formats) — featuring [b]140 inked comic panels[/b] across [b]14 distinct page layouts[/b] adapting every act from Salgado's first pre-DataKrash holocall to the North Oak orbital epilogue.
+
+[line]
+
+[size=5][b]FULL 4K ANIMATED SHORT FILM — PROJECT ICARUS: THE GHOST OF 2022 (20 MIN)[/b][/size]
+Watch the complete 5-Act, 20-minute 4K UHD animated short film adapting the entire narrative arc of [b]Project Icarus[/b]—from Dr. Tomás Salgado's pre-DataKrash holocall and Alt Cunningham at the Blackwall threshold to Night City's first silent flight, Agent Vera Lindqvist atop the Hotel Marquess, and the North Oak epilogue—featuring the full English ElevenLabs voice cast and original soundtrack:
+
+[center][youtube]pNofPhQKQyY[/youtube]
+[b][url=https://youtu.be/pNofPhQKQyY]Watch the Full 4K Animated Short Film on YouTube (3840x2160)[/url][/b][/center]
 
 [line]
 
@@ -73,7 +81,7 @@ Included as free optional downloads in the [b]Files[/b] tab (in both [b]English[
 
 [b]Installation & Language Switching (EN / ES):[/b]
 [list=1]
-[*]Download [font=Courier New]ProjectIcarus_v1.0.0.zip[/font] from the [b]Files[/b] tab and install with [b]Vortex[/b] / [b]Mod Organizer 2[/b], or extract directly into your [font=Courier New]Cyberpunk 2077[/font] root folder ([font=Courier New]archive/[/font], [font=Courier New]bin/[/font], [font=Courier New]r6/[/font]).[/*]
+[*]Download [font=Courier New]ProjectIcarus_v1.0.4.zip[/font] from the [b]Files[/b] tab and install with [b]Vortex[/b] / [b]Mod Organizer 2[/b], or extract directly into your [font=Courier New]Cyberpunk 2077[/font] root folder ([font=Courier New]archive/[/font], [font=Courier New]bin/[/font], [font=Courier New]r6/[/font]).[/*]
 [*]Set Cyberpunk 2077 [b]Settings -> Language -> Text, Subtitles, and Voice-Over[/b] to [b]English[/b] or [b]Spanish / Español[/b] to switch automatically across all 141 voice lines per language, localized HUD hints, items, and Journal entries.[/*]
 [/list]
 
@@ -84,28 +92,30 @@ To strictly respect copyright and CD Projekt RED's original voice cast, [b]zero 
 [list]
 [*][b]Flight Controls:[/b] Jump + hold [font=Courier New]A / Space[/font] to engage & ascend • Hold [font=Courier New]B / Ctrl[/font] to descend • Release both for gyro auto-hover • [font=Courier New]L3 / Shift + Forward[/font] for 3D cruise • Double-tap [font=Courier New]B / Ctrl[/font] to cut flight • [font=Courier New]D-Pad Right / V[/font] to cycle FPP / 3 TPP cameras.[/*]
 [*][b]Optional Graphic Novel Files:[/b] The 4 Graphic Novel ZIPs ([font=Courier New]EN/ES[/font], [font=Courier New]PDF/CBZ[/font]) are standalone reading downloads—do not install them via Vortex or Mod Organizer 2.[/*]
+[*][b]Immersive Third Person & AnimGraph Compatibility:[/b] [font=Courier New]ProjectIcarus.archive[/font] modifies zero vanilla files. The two optional flight animation-graph overrides ([font=Courier New]player_base.animgraph[/font] and [font=Courier New]player_locomotion.animgraph[/font]) live separately in [font=Courier New]archive/pc/mod/z_ProjectIcarus_FlightAnimGraph.archive[/font] so third-person/animation overhauls automatically keep load-order priority (or you can safely delete that optional archive while keeping the full 5-act campaign and flight active).[/*]
 [*][b]Clean Uninstall:[/b] Land safely, unequip [font=Courier New]Icarus Mk. I[/font] from your Nervous System slot, save your game, and remove the mod via your mod manager (or delete its folders under [font=Courier New]archive/pc/mod/[/font], [font=Courier New]bin/x64/plugins/cyber_engine_tweaks/mods/ProjectIcarus/[/font], and [font=Courier New]r6/[/font]).[/*]
 [/list]
 
 [line]
 
-[center][size=6][b]EDICIÓN COMPLETA EN ESPAÑOL — PROYECTO ÍCARO v1.0.0[/b][/size]
+[center][size=6][b]EDICIÓN COMPLETA EN ESPAÑOL — PROYECTO ÍCARO v1.0.4[/b][/size]
 [size=4][b]Campaña de 5 Actos + Vuelo Libre Antigravedad Silencioso (Doblaje y Localización ES / EN — Juego Base 2.x)[/b][/size][/center]
 
 [size=4][b]¿Qué es Proyecto Ícaro: El Fantasma de 2022?[/b][/size]
-[b]Proyecto Ícaro (v1.0.0)[/b] ([i]Project Icarus[/i]) es una expansión narrativa independiente de 5 Actos junto con un sistema completo de [b]Vuelo Libre Antigravedad Silencioso en 1.ª y 3.ª persona[/b] para el [b]Juego Base de Cyberpunk 2077 (2.x — cero dependencias de Phantom Liberty)[/b].
+[b]Proyecto Ícaro (v1.0.4)[/b] ([i]Project Icarus[/i]) es una expansión narrativa independiente de 5 Actos junto con un sistema completo de [b]Vuelo Libre Antigravedad Silencioso en 1.ª y 3.ª persona[/b] para el [b]Juego Base de Cyberpunk 2077 (2.x — cero dependencias de Phantom Liberty)[/b].
 
 [list]
 [*][b]Vuelo Antigravedad 3D Real y Silencioso («Ícaro Mk. I»):[/b] Mantén [font=Courier New]A / Espacio[/font] en el aire (o vuelve a pulsar [font=Courier New]A[/font]) para flotar sobre Night City sin ruido de turbinas y con las pisadas vanilla silenciadas durante el vuelo ([font=Courier New]IcarusFlightSilent[/font]). Incluye animaciones propias de 152 huesos, 1.ª persona y 3 distancias de 3.ª persona ([font=Courier New]D-Pad Der. / V[/font]) con la cabeza personalizada completa de V, modo crucero ([font=Courier New]L3 / Shift[/font]), paso automático a 1.ª persona al apuntar y 100 % de reducción de daño por caída.[/*]
 [*][b]5 Actos Completos con 5 Personajes Doblados y Lip-Sync a 30 FPS:[/b] Recorre el búnker Faraday de Arroyo, el Archivo de Northside junto a [b]Dante Morales[/b], el encuentro en la frontera del Blackwall con [b]Inés «Bruma» Navarro[/b] y [b]Alt Cunningham[/b], la torre de telemetría de [font=Courier New]84,9 m[/font] en Rancho Coronado, la terraza aérea del Hotel Marquess frente a la [b]Agente Vera Lindqvist[/b] y el epílogo orbital en la cumbre de [font=Courier New]253,1 m[/font] de North Oak.[/*]
 [*][b]Armamento Aéreo Dedicado:[/b] Carabina táctica [b]Valquiria-9[/b] con mira telescópica variable de 4 niveles [b]Águila-4[/b] ([font=Courier New]2.5x–11.0x[/font]) y supresor [b]Éter[/b], además del Cañón de Brazo PEM [b]Tifón-5[/b] ([font=Courier New]RB[/font], ráfaga cargada de 5 proyectiles).[/*]
-[*][b]Doblaje Completo Bilingüe (ES / EN) + Cómic Gratuito de 38 Páginas:[/b] Incluye [b]141 líneas de estudio en español + 141 en inglés + 4 SFX propios[/b] (voces 100 % originales creadas en ElevenLabs Voice Design, sin clonar ni extraer audio de CDPR), y en la pestaña [b]Files[/b] tienes gratis la [b]Novela Gráfica a todo color de 38 páginas (140 viñetas)[/b] en Español e Inglés ([font=Courier New]PDF[/font] y [font=Courier New]CBZ[/font]).[/*]
+[*][b]Doblaje Completo Bilingüe (ES / EN) + Cómic Gratuito de 38 Páginas:[/b] Incluye [b]141 líneas de estudio en español + 141 en inglés + 4 SFX propios[/b] (voces 100 % originales creadas en ElevenLabs Voice Design, sin clonar ni extraer audio de CDPR). [url=https://videotutoriales.com/comics/#read/project-icarus/es/1]Lee la Novela Gráfica a todo color de 38 páginas gratis online aquí[/url] ([url=https://videotutoriales.com/comics/]Portal 0utKast Comics[/url]) o descárgala gratis en la pestaña [b]Files[/b] en Español e Inglés ([font=Courier New]PDF[/font] y [font=Courier New]CBZ[/font]).[/*]
+[*][b]Cortometraje Animado Completo en 4K UHD (20 min):[/b] Disfruta también de la adaptación animada completa de los 5 Actos y el Epílogo en [url=https://youtu.be/pNofPhQKQyY]YouTube (4K UHD, edición EN)[/url] con voces de estudio y banda sonora original.[/*]
 [/list]
 
 [size=4][b]Inicio e Instalación en Español[/b][/size]
 [list=1]
 [*]Instala por separado los frameworks open-source requeridos ([b]RED4ext, ArchiveXL, TweakXL, Codeware, redscript, Audioware y Cyber Engine Tweaks[/b]; nunca van incluidos en el ZIP).[/*]
-[*]Extrae [font=Courier New]ProjectIcarus_v1.0.0.zip[/font] en la raíz de [b]Cyberpunk 2077[/b]. La misión salta automáticamente con una holollamada del [b]Dr. Tomás Salgado[/b] tras desbloquear Watson (o desde el panel CET cuando quieras).[/*]
+[*]Extrae [font=Courier New]ProjectIcarus_v1.0.4.zip[/font] en la raíz de [b]Cyberpunk 2077[/b]. La misión salta automáticamente con una holollamada del [b]Dr. Tomás Salgado[/b] tras desbloquear Watson (o desde el panel CET cuando quieras). El archivo principal [font=Courier New]ProjectIcarus.archive[/font] no toca archivos vanilla y separa los grafos opcionales en [font=Courier New]z_ProjectIcarus_FlightAnimGraph.archive[/font] para convivir con [i]Immersive Third Person[/i] y otros mods de animación.[/*]
 [/list]
 
 [line]

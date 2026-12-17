@@ -1,4 +1,4 @@
-Project Icarus: The 2022 Ghost / Proyecto Ícaro: El Fantasma de 2022 (v1.0.0)
+Project Icarus: The 2022 Ghost / Proyecto Ícaro: El Fantasma de 2022 (v1.0.2)
 Author: 0utKast
 Compatibility: Cyberpunk 2077 2.x — 100% Base Game Compatible (No Phantom Liberty / Zero ep1 dependencies)
 Required Core Frameworks: RED4ext, ArchiveXL, TweakXL, Codeware, redscript, Audioware, Cyber Engine Tweaks
@@ -43,7 +43,11 @@ HOW TO START:
 
 INSTALLATION:
 1. Install required open-source core frameworks separately (RED4ext, ArchiveXL, TweakXL, Codeware, redscript, Audioware, and Cyber Engine Tweaks — NEVER bundled inside this archive).
-2. Download ProjectIcarus_v1.0.0.zip and install via Vortex / Mod Organizer 2, or extract directly into your Cyberpunk 2077 root folder.
+2. Download ProjectIcarus_v1.0.2.zip and install via Vortex / Mod Organizer 2, or extract directly into your Cyberpunk 2077 root folder.
+
+COMPATIBILITY NOTE (IMMERSIVE THIRD PERSON & ANIMGRAPH MODS):
+- ProjectIcarus.archive touches zero vanilla files.
+- The two optional flight animation-graph overrides (player_base.animgraph and player_locomotion.animgraph) are isolated in archive/pc/mod/z_ProjectIcarus_FlightAnimGraph.archive so third-person/animation overhauls such as Immersive Third Person automatically take load-order priority (or delete z_ProjectIcarus_FlightAnimGraph.archive to force fallback air poses while keeping the full 5-act campaign and free flight).
 
 PERMISSIONS & CREDITS:
 100% Open Permissions: Free to modify, study, reuse assets, translate, and redistribute with credit to 0utKast.

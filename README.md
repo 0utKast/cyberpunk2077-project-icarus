@@ -1,11 +1,11 @@
-# Cyberpunk 2077 — Project Icarus: The 2022 Ghost / Proyecto Ícaro: El Fantasma de 2022 (`v1.0.4`)
+# Cyberpunk 2077 — Project Icarus: The 2022 Ghost / Proyecto Ícaro: El Fantasma de 2022 (`v1.0.5`)
 
 ### *Silent Antigravity Free Flight (1P & 3P), Dedicated Aerial Arsenal & Complete 5-Act Bilingual Campaign* — **282 Studio Voice Lines (`141 EN + 141 ES`) + 4 Custom SFX** · **38-Page Full-Color Graphic Novel (`EN & ES` · `PDF & CBZ`)** · **100% Base Game `2.x` (`0 ep1`)**
 
 [![License: MIT & Open Permissions](https://img.shields.io/badge/License-MIT%20%28100%25%20Open%20Permissions%29-brightgreen.svg)](LICENSE)
 [![Nexus Mods #40116](https://img.shields.io/badge/Nexus%20Mods-%2340116-da8e35.svg)](https://www.nexusmods.com/cyberpunk2077/mods/40116)
 [![YouTube 4K Official Trailer](https://img.shields.io/badge/YouTube-Official%204K%20Trailer-ff0000.svg)](https://youtu.be/ZGajwsbr6O8)
-[![Release v1.0.4](https://img.shields.io/badge/Release-v1.0.4%20Complete%20Edition-00c8ff.svg)](https://github.com/0utKast/cyberpunk2077-project-icarus/releases/tag/v1.0.4)
+[![Release v1.0.5](https://img.shields.io/badge/Release-v1.0.5%20Complete%20Edition-00c8ff.svg)](https://github.com/0utKast/cyberpunk2077-project-icarus/releases/tag/v1.0.5)
 [![Cyberpunk 2077 2.x](https://img.shields.io/badge/Cyberpunk%202077-2.x%20Base%20Game%20%280%20ep1%29-00f0ff.svg)](#installation--language-switching)
 [![Languages EN & ES](https://img.shields.io/badge/Languages-English%20%26%20Spanish%20%28282%20Lines%29-00e676.svg)](#language--voice-acting-transparency)
 [![Graphic Novel 38 Pages](https://img.shields.io/badge/Graphic%20Novel-38%20Pages%20EN%20%26%20ES%20%28PDF%20%26%20CBZ%29-fcee0a.svg)](comic/README.md)
@@ -19,7 +19,7 @@
 > - **Nexus Mods Page (`cyberpunk2077/mods/40116`):** [nexusmods.com/cyberpunk2077/mods/40116](https://www.nexusmods.com/cyberpunk2077/mods/40116)
 > - **Watch the Official 4K Trailer on YouTube:** [youtu.be/ZGajwsbr6O8](https://youtu.be/ZGajwsbr6O8)
 > - **Watch the Full 4K Animated Short Film (20 min, EN):** [youtu.be/pNofPhQKQyY](https://youtu.be/pNofPhQKQyY)
-> - **Download Mod Package (`ProjectIcarus_v1.0.4.zip`):** [GitHub Release `v1.0.4`](https://github.com/0utKast/cyberpunk2077-project-icarus/releases/download/v1.0.4/ProjectIcarus_v1.0.4.zip) — *Unified Bilingual Edition (Full English & Spanish Voice-Over + Text Included)*
+> - **Download Mod Package (`ProjectIcarus_v1.0.5.zip`):** [GitHub Release `v1.0.5`](https://github.com/0utKast/cyberpunk2077-project-icarus/releases/download/v1.0.5/ProjectIcarus_v1.0.5.zip) — *Unified Bilingual Edition (Full English & Spanish Voice-Over + Text Included)*
 > - **Download the Free 38-Page Full-Color Graphic Novel (All Languages & Formats):**
 >   - English PDF (`40.4 MB`): [View in Repo (`comic/Project_Icarus_Full_Comic_EN.pdf`)](comic/Project_Icarus_Full_Comic_EN.pdf) · [Direct Release Download](https://github.com/0utKast/cyberpunk2077-project-icarus/releases/download/v1.0.0/Project_Icarus_Full_Comic_EN.pdf)
 >   - English CBZ (`119.5 MB`): [Direct Release Download (`Project_Icarus_Full_Comic_EN.cbz`)](https://github.com/0utKast/cyberpunk2077-project-icarus/releases/download/v1.0.0/Project_Icarus_Full_Comic_EN.cbz)
@@ -121,7 +121,7 @@ See [`comic/README.md`](comic/README.md) for sample spreads and the reproducible
   - [Cyber Engine Tweaks (CET)](https://github.com/maximegmd/CyberEngineTweaks)
 
 **Install Steps:**
-1. Download [`ProjectIcarus_v1.0.4.zip`](https://github.com/0utKast/cyberpunk2077-project-icarus/releases/download/v1.0.4/ProjectIcarus_v1.0.4.zip) and install via **Vortex** / **Mod Organizer 2**, or extract directly into your `Cyberpunk 2077` root folder (`archive/`, `bin/`, `r6/`).
+1. Download [`ProjectIcarus_v1.0.5.zip`](https://github.com/0utKast/cyberpunk2077-project-icarus/releases/download/v1.0.5/ProjectIcarus_v1.0.5.zip) and install via **Vortex** / **Mod Organizer 2**, or extract directly into your `Cyberpunk 2077` root folder (`archive/`, `bin/`, `r6/`).
 2. The mission starts automatically via Dr. Salgado's incoming holocall during free roam after Watson unlocks (*The Rescue*, Level 2+) or at any point in Act 2+. You can also jump to any Act, equip flight gear instantly, or adjust flight speeds & camera distances from the optional CET panel.
 3. Switch Cyberpunk 2077 **Settings -> Language -> Text, Subtitles, and Voice-Over** between **English** and **Spanish / Español** to switch all `141` voice lines per language, UI prompts, items, and Journal entries automatically.
 
@@ -134,8 +134,9 @@ To strictly respect copyright and CD Projekt RED's original cast, **zero vanilla
 
 ---
 
-## 9. Changelog (`v1.0.1` – `v1.0.4`)
+## 9. Changelog (`v1.0.1` – `v1.0.5`)
 
+- **`v1.0.5` (19-Locale Compatibility Patch):** Expanded `ProjectIcarus.yaml` (all 106 Audioware voices) and `ProjectIcarus.xl` (ArchiveXL, zero tabs) to all 19 official Cyberpunk 2077 locales with clean English fallback for non-EN/ES game languages (`es-es`/`es-mx` unchanged).
 - **`v1.0.4` (Hover & Scope Physics Stabilization + `2.51` Compatibility Check):**
   - Fixed intermittent vertical frame-to-frame tremor/blurring while hovering stationary in mid-air (especially noticeable through sniper scopes with Motion Blur / DLSS) by replacing raw 100% `impulse` injection with a critically damped, framerate-aware controller (`< 0.50` gain) + stationary hover deadzone, and initializing `LocomotionParameters` via `GetStateDefaultLocomotionParameters` before zeroing gravity.
   - Re-validated cleanly against Cyberpunk 2077 `2.51` + `Audioware 1.12.0`.

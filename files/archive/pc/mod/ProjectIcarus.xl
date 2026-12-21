@@ -1,18 +1,34 @@
 # Proyecto Ícaro (Project Icarus) — ArchiveXL manifest
 journal:
-  - project_icarus\journal\project_icarus.journal
+- project_icarus\journal\project_icarus.journal
 factories:
-  - project_icarus\factories\icarus_items.csv
+- project_icarus\factories\icarus_items.csv
 localization:
   onscreens:
     en-us: project_icarus\localization\en-us.json
     es-es: project_icarus\localization\es-es.json
     es-mx: project_icarus\localization\es-es.json
+    de-de: project_icarus\localization\en-us.json
+    fr-fr: project_icarus\localization\en-us.json
+    pl-pl: project_icarus\localization\en-us.json
+    pt-br: project_icarus\localization\en-us.json
+    it-it: project_icarus\localization\en-us.json
+    ru-ru: project_icarus\localization\en-us.json
+    jp-jp: project_icarus\localization\en-us.json
+    kr-kr: project_icarus\localization\en-us.json
+    zh-cn: project_icarus\localization\en-us.json
+    zh-tw: project_icarus\localization\en-us.json
+    cz-cz: project_icarus\localization\en-us.json
+    hu-hu: project_icarus\localization\en-us.json
+    tr-tr: project_icarus\localization\en-us.json
+    ar-ar: project_icarus\localization\en-us.json
+    th-th: project_icarus\localization\en-us.json
+    ua-ua: project_icarus\localization\en-us.json
 resource:
   patch:
     project_icarus\entities\icarus_flight_patch_ma.ent:
-      - base\characters\entities\player\player_ma_fpp.ent
-      - ep1\characters\entities\player\player_ma_fpp_ep1.ent
+    - base\characters\entities\player\player_ma_fpp.ent
+    - ep1\characters\entities\player\player_ma_fpp_ep1.ent
     project_icarus\entities\icarus_flight_patch_wa.ent:
-      - base\characters\entities\player\player_wa_fpp.ent
-      - ep1\characters\entities\player\player_wa_fpp_ep1.ent
+    - base\characters\entities\player\player_wa_fpp.ent
+    - ep1\characters\entities\player\player_wa_fpp_ep1.ent

@@ -33,6 +33,17 @@ public class ProjectIcarusSystem extends ScriptableSystem {
     private let m_cruiseToggleQueued: Bool;
     private let m_hudHintsVisible: Bool;
 
+    // Ajustes configurables desde CET (v1.0.6: tecla dedicada, doble salto e inmunidad a caídas)
+    private let m_settingsInit: Bool;
+    private let m_activationMode: Int32; // 0=Clasico, 1=Mantener Salto (Doble Salto OK), 2=Solo Tecla CET
+    private let m_fallImmunityAlways: Bool;
+    private let m_configSyncedFromCET: Bool;
+    private let m_hotkeyLaunchQueued: Bool;
+    private let m_hotkeyLaunchUntil: Float;
+    private let m_liftoffGraceUntil: Float;
+    private let m_lastDescendPressTime: Float;
+    private let m_descendCutQueued: Bool;
+
     // Cámara 1P / 3P estilo vehículo (D-Pad Derecha / V)
     private let m_cameraMode: Int32; // 0=FPP, 1=TPP Close, 2=TPP Mid, 3=TPP Far
     private let m_preferredAirCamMode: Int32;
@@ -141,6 +152,11 @@ public class ProjectIcarusSystem extends ScriptableSystem {
             this.m_scopeZoomStep = 1;
             this.m_scopeZoomInit = true;
         }
+        if !this.m_settingsInit {
+            this.m_activationMode = 0;
+            this.m_fallImmunityAlways = true;
+            this.m_settingsInit = true;
+        }
         this.ResetTransientState();
     }
 
@@ -168,6 +184,12 @@ public class ProjectIcarusSystem extends ScriptableSystem {
         this.m_blockCallVehicleUntil = -10.0;
         this.m_cruiseToggleQueued = false;
         this.m_hudHintsVisible = false;
+        this.m_configSyncedFromCET = false;
+        this.m_hotkeyLaunchQueued = false;
+        this.m_hotkeyLaunchUntil = -10.0;
+        this.m_liftoffGraceUntil = -10.0;
+        this.m_lastDescendPressTime = -10.0;
+        this.m_descendCutQueued = false;
         this.m_cameraMode = 0;
         this.m_currentCamDist = 0.0;
         this.m_camSideOffset = 0.0;
@@ -685,12 +707,97 @@ public class ProjectIcarusSystem extends ScriptableSystem {
     }
 
     public final func ShouldAutoLand() -> Bool {
+        if this.GetSimSeconds() < this.m_liftoffGraceUntil {
+            return false;
+        }
         // Aterrizaje inmediato al descender intencionalmente; sobre rasantes horizontales exige contacto sostenido
         return this.m_isFlying && (this.m_flightPhase == 4 || this.m_currentVel.Z < -0.50 || (this.m_flightPhase != 1 && this.m_groundContactTime >= 0.22));
     }
 
-    public final func IsLandingProtected() -> Bool {
+    public final func IsPostFlightProtected() -> Bool {
         return this.m_isFlying || (this.GetSimSeconds() <= this.m_landingProtectUntil);
+    }
+
+    public final func IsLandingProtectedFor(player: ref<PlayerPuppet>) -> Bool {
+        if this.IsPostFlightProtected() {
+            return true;
+        }
+        return this.m_fallImmunityAlways && IsDefined(player) && this.IsImplantEquipped(player);
+    }
+
+    public final func IsLandingProtected() -> Bool {
+        return this.IsLandingProtectedFor(this.GetLocalPlayer());
+    }
+
+    public final func ClampSafeLandingState(stateContext: ref<StateContext>, scriptInterface: ref<StateGameScriptInterface>, player: ref<PlayerPuppet>) -> Void {
+        if !this.IsLandingProtectedFor(player) {
+            return;
+        }
+        let curLand: Int32 = stateContext.GetIntParameter(n"LandingType", true);
+        let isSuperhero: Bool = (curLand == EnumInt(LandingType.Superhero));
+        if curLand > EnumInt(LandingType.Regular) && (!isSuperhero || this.IsPostFlightProtected()) {
+            stateContext.SetPermanentIntParameter(n"LandingType", EnumInt(LandingType.Regular), true);
+            let psmBB: ref<IBlackboard> = player.GetPlayerStateMachineBlackboard();
+            if IsDefined(psmBB) {
+                let fallState: Int32 = psmBB.GetInt(GetAllBlackboardDefs().PlayerStateMachine.Fall);
+                if fallState >= EnumInt(gamePSMFallStates.FastFall) {
+                    psmBB.SetInt(GetAllBlackboardDefs().PlayerStateMachine.Fall, EnumInt(gamePSMFallStates.RegularFall));
+                }
+            }
+            let landingAnim: ref<AnimFeature_Landing> = new AnimFeature_Landing();
+            landingAnim.impactSpeed = 0.0;
+            landingAnim.type = EnumInt(LandingType.Regular);
+            scriptInterface.SetAnimationParameterFeature(n"Landing", landingAnim);
+        }
+    }
+
+    public final func ToggleFlightFromHotkey() -> Bool {
+        let player: ref<PlayerPuppet> = this.GetLocalPlayer();
+        if !IsDefined(player) || this.IsMenuOrPaused() {
+            return false;
+        }
+        if this.m_isFlying {
+            this.StopFlight(player, false);
+            return true;
+        }
+        if !this.CanEngageFlight(player) {
+            return false;
+        }
+        this.m_hotkeyLaunchQueued = true;
+        this.m_hotkeyLaunchUntil = this.GetSimSeconds() + 0.85;
+        return true;
+    }
+
+    public final func IsHotkeyLaunchQueued() -> Bool {
+        if this.m_hotkeyLaunchQueued && this.GetSimSeconds() <= this.m_hotkeyLaunchUntil {
+            return true;
+        }
+        this.m_hotkeyLaunchQueued = false;
+        return false;
+    }
+
+    public final func GetActivationMode() -> Int32 {
+        return this.m_activationMode;
+    }
+
+    public final func SetActivationMode(mode: Int32) -> Void {
+        this.m_activationMode = Clamp(mode, 0, 2);
+    }
+
+    public final func GetFallImmunityAlways() -> Bool {
+        return this.m_fallImmunityAlways;
+    }
+
+    public final func SetFallImmunityAlways(enabled: Bool) -> Void {
+        this.m_fallImmunityAlways = enabled;
+    }
+
+    public final func IsConfigSyncedFromCET() -> Bool {
+        return this.m_configSyncedFromCET;
+    }
+
+    public final func MarkConfigSyncedFromCET() -> Void {
+        this.m_configSyncedFromCET = true;
     }
 
     public final func GetFlightPhase() -> Int32 {
@@ -715,6 +822,22 @@ public class ProjectIcarusSystem extends ScriptableSystem {
         this.m_descendHoldTime = 0.0;
         this.m_descendWasPressed = false;
         this.m_lastDescendTapTime = -10.0;
+        this.m_lastDescendPressTime = -10.0;
+        this.m_descendCutQueued = false;
+    }
+
+    public final func NotifyDescendJustPressed() -> Void {
+        if !this.m_isFlying || this.IsMenuOrPaused() {
+            return;
+        }
+        let now: Float = this.GetSimSeconds();
+        let dtPress: Float = now - this.m_lastDescendPressTime;
+        if dtPress >= 0.08 && dtPress <= 0.42 {
+            this.m_descendCutQueued = true;
+            this.m_lastDescendPressTime = -10.0;
+        } else if this.m_lastDescendPressTime < 0.0 || dtPress >= 0.08 {
+            this.m_lastDescendPressTime = now;
+        }
     }
 
     public final func IsDescendHeld() -> Bool {
@@ -935,22 +1058,50 @@ public class ProjectIcarusSystem extends ScriptableSystem {
         let playerPos: Vector4 = player.GetWorldPosition();
         this.m_lastAltitudeZ = playerPos.Z;
 
-        // 1. Detección de activación en aire (mantener A o volver a pulsar A en aire)
+        // 1. Detección de activación (tecla dedicada CET o salto según modo configurado)
         if !this.m_isFlying {
             if this.IsMenuOrPaused() || !this.CanEngageFlight(player) {
                 this.m_jumpAirHoldTime = 0.0;
                 this.m_jumpReleasedInAir = false;
+                this.m_hotkeyLaunchQueued = false;
                 return;
             }
-            let jumpHeld: Bool = scriptInterface.GetActionValue(n"Jump") > 0.0;
-            if !jumpHeld {
-                this.m_jumpReleasedInAir = true;
-                this.m_jumpAirHoldTime = 0.0;
-            } else {
-                this.m_jumpAirHoldTime += dt;
-                if this.m_jumpReleasedInAir || this.m_jumpAirHoldTime >= 0.20 {
+            if this.IsHotkeyLaunchQueued() {
+                this.m_hotkeyLaunchQueued = false;
+                if scriptInterface.IsOnGround() {
+                    this.m_liftoffGraceUntil = now + 0.45;
+                    this.StartFlight(player, new Vector4(curVel.X, curVel.Y, MaxF(curVel.Z, 4.5), 0.0));
+                } else {
                     this.StartFlight(player, curVel);
                 }
+            } else if this.m_activationMode == 0 {
+                // Clásico (por defecto): soltar y volver a pulsar Saltar en el aire, o mantener >= 0.20s
+                let jumpHeld: Bool = scriptInterface.GetActionValue(n"Jump") > 0.0;
+                if !jumpHeld {
+                    this.m_jumpReleasedInAir = true;
+                    this.m_jumpAirHoldTime = 0.0;
+                } else {
+                    this.m_jumpAirHoldTime += dt;
+                    if this.m_jumpReleasedInAir || this.m_jumpAirHoldTime >= 0.20 {
+                        this.StartFlight(player, curVel);
+                    }
+                }
+            } else if this.m_activationMode == 1 {
+                // Mantener Saltar (respeta Doble Salto en combate): solo activa si se mantiene >= 0.28s
+                let jumpHeld: Bool = scriptInterface.GetActionValue(n"Jump") > 0.0;
+                if !jumpHeld {
+                    this.m_jumpReleasedInAir = true;
+                    this.m_jumpAirHoldTime = 0.0;
+                } else {
+                    this.m_jumpAirHoldTime += dt;
+                    if this.m_jumpAirHoldTime >= 0.28 {
+                        this.StartFlight(player, curVel);
+                    }
+                }
+            } else {
+                // Modo 2: Solo tecla dedicada CET (salto y doble salto 100% vanilla)
+                this.m_jumpAirHoldTime = 0.0;
+                this.m_jumpReleasedInAir = false;
             }
             if !this.m_isFlying {
                 return;
@@ -1042,16 +1193,21 @@ public class ProjectIcarusSystem extends ScriptableSystem {
         let toggleSprintJustPressed: Bool = this.m_cruiseToggleQueued || scriptInterface.IsActionJustPressed(n"ToggleSprint");
         this.m_cruiseToggleQueued = false;
 
-        // 4. Doble toque rápido en B (Crouch/ToggleCrouch) para cortar vuelo en el aire
+        // 4. Doble toque rápido en B (Crouch/ToggleCrouch/Ctrl/C) para cortar vuelo en el aire
+        if this.m_descendCutQueued {
+            this.m_descendCutQueued = false;
+            this.StopFlight(player, false);
+            return;
+        }
         if descendHeld && !this.m_descendWasPressed {
-            if (now - this.m_lastDescendTapTime) <= 0.32 {
+            if (now - this.m_lastDescendTapTime) <= 0.42 {
                 this.StopFlight(player, false);
                 return;
             }
             this.m_descendHoldTime = 0.0;
         }
         if !descendHeld && this.m_descendWasPressed {
-            if this.m_descendHoldTime <= 0.25 {
+            if this.m_descendHoldTime <= 0.35 {
                 this.m_lastDescendTapTime = now;
             } else {
                 this.m_lastDescendTapTime = -10.0;
@@ -1119,6 +1275,9 @@ public class ProjectIcarusSystem extends ScriptableSystem {
             } else {
                 targetVel.Z = 0.0;
             }
+        }
+        if now < (this.m_liftoffGraceUntil - 0.20) && !descendHeld {
+            targetVel.Z = MaxF(targetVel.Z, 3.8);
         }
 
         // 7. Suavizado exponencial de inercia (aceleración vs frenado antigravedad giroscópico en ADS)
@@ -2248,6 +2407,7 @@ protected func OnUpdate(timeDelta: Float, stateContext: ref<StateContext>, scrip
     let baseLocoParams: ref<LocomotionParameters> = new LocomotionParameters();
     this.GetStateDefaultLocomotionParameters(baseLocoParams);
     sys.UpdateFlightPhysics(timeDelta, stateContext, scriptInterface, player, curVel, baseLocoParams);
+    sys.ClampSafeLandingState(stateContext, scriptInterface, player);
     if sys.IsFlightActive() {
         this.StopEffect(scriptInterface, n"falling");
         GameObject.StopSoundEvent(player, n"lcm_falling_wind_loop");
@@ -2266,17 +2426,38 @@ public func OnExit(stateContext: ref<StateContext>, scriptInterface: ref<StateGa
     wrappedMethod(stateContext, scriptInterface);
 }
 
+@wrapMethod(FallDecisions)
+protected const func EnterCondition(const stateContext: ref<StateContext>, const scriptInterface: ref<StateGameScriptInterface>) -> Bool {
+    let player: ref<PlayerPuppet> = scriptInterface.executionOwner as PlayerPuppet;
+    if IsDefined(player) {
+        let sys: ref<ProjectIcarusSystem> = ProjectIcarusSystem.GetInstance(player.GetGame());
+        if IsDefined(sys) && sys.IsHotkeyLaunchQueued() && sys.CanEngageFlight(player) {
+            return true;
+        }
+    }
+    return wrappedMethod(stateContext, scriptInterface);
+}
+
 @wrapMethod(LocomotionAirDecisions)
 protected const func ToRegularLand(const stateContext: ref<StateContext>, const scriptInterface: ref<StateGameScriptInterface>) -> Bool {
     let player: ref<PlayerPuppet> = scriptInterface.executionOwner as PlayerPuppet;
     if IsDefined(player) {
         let sys: ref<ProjectIcarusSystem> = ProjectIcarusSystem.GetInstance(player.GetGame());
-        if IsDefined(sys) && sys.IsFlightActive() {
-            if !this.IsTouchingGround(scriptInterface) || !sys.ShouldAutoLand() {
-                return false;
+        if IsDefined(sys) {
+            if sys.IsFlightActive() {
+                if !this.IsTouchingGround(scriptInterface) || !sys.ShouldAutoLand() {
+                    return false;
+                }
+                sys.StopFlight(player, true);
+                return true;
             }
-            sys.StopFlight(player, true);
-            return true;
+            if sys.IsLandingProtectedFor(player) {
+                if this.IsTouchingGround(scriptInterface) && (this.GetVerticalSpeed(scriptInterface) <= 0.0) {
+                    if stateContext.GetIntParameter(n"LandingType", true) != EnumInt(LandingType.Superhero) {
+                        return true;
+                    }
+                }
+            }
         }
     }
     return wrappedMethod(stateContext, scriptInterface);
@@ -2287,7 +2468,7 @@ protected const func ToHardLand(const stateContext: ref<StateContext>, const scr
     let player: ref<PlayerPuppet> = scriptInterface.executionOwner as PlayerPuppet;
     if IsDefined(player) {
         let sys: ref<ProjectIcarusSystem> = ProjectIcarusSystem.GetInstance(player.GetGame());
-        if IsDefined(sys) && sys.IsLandingProtected() {
+        if IsDefined(sys) && sys.IsLandingProtectedFor(player) {
             return false;
         }
     }
@@ -2299,7 +2480,7 @@ protected const func ToVeryHardLand(const stateContext: ref<StateContext>, const
     let player: ref<PlayerPuppet> = scriptInterface.executionOwner as PlayerPuppet;
     if IsDefined(player) {
         let sys: ref<ProjectIcarusSystem> = ProjectIcarusSystem.GetInstance(player.GetGame());
-        if IsDefined(sys) && sys.IsLandingProtected() {
+        if IsDefined(sys) && sys.IsLandingProtectedFor(player) {
             return false;
         }
     }
@@ -2311,7 +2492,7 @@ protected const func ToDeathLand(const stateContext: ref<StateContext>, const sc
     let player: ref<PlayerPuppet> = scriptInterface.executionOwner as PlayerPuppet;
     if IsDefined(player) {
         let sys: ref<ProjectIcarusSystem> = ProjectIcarusSystem.GetInstance(player.GetGame());
-        if IsDefined(sys) && sys.IsLandingProtected() {
+        if IsDefined(sys) && sys.IsLandingProtectedFor(player) {
             return false;
         }
     }
@@ -2323,7 +2504,19 @@ protected final const func ToSuperheroLand(const stateContext: ref<StateContext>
     let player: ref<PlayerPuppet> = scriptInterface.executionOwner as PlayerPuppet;
     if IsDefined(player) {
         let sys: ref<ProjectIcarusSystem> = ProjectIcarusSystem.GetInstance(player.GetGame());
-        if IsDefined(sys) && sys.IsLandingProtected() {
+        if IsDefined(sys) && sys.IsPostFlightProtected() {
+            return false;
+        }
+    }
+    return wrappedMethod(stateContext, scriptInterface);
+}
+
+@wrapMethod(SuperheroFallDecisions)
+protected const func ToDeathLand(const stateContext: ref<StateContext>, const scriptInterface: ref<StateGameScriptInterface>) -> Bool {
+    let player: ref<PlayerPuppet> = scriptInterface.executionOwner as PlayerPuppet;
+    if IsDefined(player) {
+        let sys: ref<ProjectIcarusSystem> = ProjectIcarusSystem.GetInstance(player.GetGame());
+        if IsDefined(sys) && sys.IsLandingProtectedFor(player) {
             return false;
         }
     }
@@ -2672,20 +2865,38 @@ protected cb func OnAction(action: ListenerAction, consumer: ListenerActionConsu
 
         if Equals(actionName, n"Dive") {
             sys.SetDescendKeyState(0, isDown);
+            if ListenerAction.IsButtonJustPressed(action) {
+                sys.NotifyDescendJustPressed();
+            }
         } else if Equals(actionName, n"Dodge") {
             sys.SetDescendKeyState(1, isDown);
+            if ListenerAction.IsButtonJustPressed(action) {
+                sys.NotifyDescendJustPressed();
+            }
         } else if Equals(actionName, n"Crouch") {
             sys.SetDescendKeyState(2, isDown);
+            if ListenerAction.IsButtonJustPressed(action) {
+                sys.NotifyDescendJustPressed();
+            }
         } else if Equals(actionName, n"ToggleCrouch") {
             sys.SetDescendKeyState(3, isDown);
+            if ListenerAction.IsButtonJustPressed(action) {
+                sys.NotifyDescendJustPressed();
+            }
         } else if Equals(actionName, n"FastForward_Hold") {
             sys.SetDescendKeyState(4, isDown);
+            if ListenerAction.IsButtonJustPressed(action) {
+                sys.NotifyDescendJustPressed();
+            }
             if sys.IsFlightActive() {
                 ListenerActionConsumer.Consume(consumer);
                 return true;
             }
         } else if Equals(actionName, n"SceneFastForward") {
             sys.SetDescendKeyState(5, isDown);
+            if ListenerAction.IsButtonJustPressed(action) {
+                sys.NotifyDescendJustPressed();
+            }
             if sys.IsFlightActive() {
                 ListenerActionConsumer.Consume(consumer);
                 return true;

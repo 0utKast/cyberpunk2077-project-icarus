@@ -1,11 +1,11 @@
-# Cyberpunk 2077 — Project Icarus: The 2022 Ghost / Proyecto Ícaro: El Fantasma de 2022 (`v1.0.5`)
+# Cyberpunk 2077 — Project Icarus: The 2022 Ghost / Proyecto Ícaro: El Fantasma de 2022 (`v1.0.6`)
 
 ### *Silent Antigravity Free Flight (1P & 3P), Dedicated Aerial Arsenal & Complete 5-Act Bilingual Campaign* — **282 Studio Voice Lines (`141 EN + 141 ES`) + 4 Custom SFX** · **38-Page Full-Color Graphic Novel (`EN & ES` · `PDF & CBZ`)** · **100% Base Game `2.x` (`0 ep1`)**
 
 [![License: MIT & Open Permissions](https://img.shields.io/badge/License-MIT%20%28100%25%20Open%20Permissions%29-brightgreen.svg)](LICENSE)
 [![Nexus Mods #40116](https://img.shields.io/badge/Nexus%20Mods-%2340116-da8e35.svg)](https://www.nexusmods.com/cyberpunk2077/mods/40116)
 [![YouTube 4K Official Trailer](https://img.shields.io/badge/YouTube-Official%204K%20Trailer-ff0000.svg)](https://youtu.be/ZGajwsbr6O8)
-[![Release v1.0.5](https://img.shields.io/badge/Release-v1.0.5%20Complete%20Edition-00c8ff.svg)](https://github.com/0utKast/cyberpunk2077-project-icarus/releases/tag/v1.0.5)
+[![Release v1.0.6](https://img.shields.io/badge/Release-v1.0.6%20Complete%20Edition-00c8ff.svg)](https://github.com/0utKast/cyberpunk2077-project-icarus/releases/tag/v1.0.6)
 [![Cyberpunk 2077 2.x](https://img.shields.io/badge/Cyberpunk%202077-2.x%20Base%20Game%20%280%20ep1%29-00f0ff.svg)](#installation--language-switching)
 [![Languages EN & ES](https://img.shields.io/badge/Languages-English%20%26%20Spanish%20%28282%20Lines%29-00e676.svg)](#language--voice-acting-transparency)
 [![Graphic Novel 38 Pages](https://img.shields.io/badge/Graphic%20Novel-38%20Pages%20EN%20%26%20ES%20%28PDF%20%26%20CBZ%29-fcee0a.svg)](comic/README.md)
@@ -14,12 +14,12 @@
   <img src="media/00_HEADER_NEXUS_1920x1080_EN.jpg" alt="Project Icarus: The 2022 Ghost Header" width="820" />
 </p>
 
-> **Navigation & Direct Downloads / Navegación y Descarga Directa (`v1.0.4`):**
+> **Navigation & Direct Downloads / Navegación y Descarga Directa (`v1.0.6`):**
 > - **Central Portal / Portal Central:** [videotutoriales.com](https://videotutoriales.com/)
 > - **Nexus Mods Page (`cyberpunk2077/mods/40116`):** [nexusmods.com/cyberpunk2077/mods/40116](https://www.nexusmods.com/cyberpunk2077/mods/40116)
 > - **Watch the Official 4K Trailer on YouTube:** [youtu.be/ZGajwsbr6O8](https://youtu.be/ZGajwsbr6O8)
 > - **Watch the Full 4K Animated Short Film (20 min, EN):** [youtu.be/pNofPhQKQyY](https://youtu.be/pNofPhQKQyY)
-> - **Download Mod Package (`ProjectIcarus_v1.0.5.zip`):** [GitHub Release `v1.0.5`](https://github.com/0utKast/cyberpunk2077-project-icarus/releases/download/v1.0.5/ProjectIcarus_v1.0.5.zip) — *Unified Bilingual Edition (Full English & Spanish Voice-Over + Text Included)*
+> - **Download Mod Package (`ProjectIcarus_v1.0.6.zip`):** [GitHub Release `v1.0.6`](https://github.com/0utKast/cyberpunk2077-project-icarus/releases/download/v1.0.6/ProjectIcarus_v1.0.6.zip) — *Unified Bilingual Edition (Full English & Spanish Voice-Over + Text Included + 19-Locale Fallback)*
 > - **Download the Free 38-Page Full-Color Graphic Novel (All Languages & Formats):**
 >   - English PDF (`40.4 MB`): [View in Repo (`comic/Project_Icarus_Full_Comic_EN.pdf`)](comic/Project_Icarus_Full_Comic_EN.pdf) · [Direct Release Download](https://github.com/0utKast/cyberpunk2077-project-icarus/releases/download/v1.0.0/Project_Icarus_Full_Comic_EN.pdf)
 >   - English CBZ (`119.5 MB`): [Direct Release Download (`Project_Icarus_Full_Comic_EN.cbz`)](https://github.com/0utKast/cyberpunk2077-project-icarus/releases/download/v1.0.0/Project_Icarus_Full_Comic_EN.cbz)
@@ -36,7 +36,7 @@
 ## 1. Premise & Overview
 > *"Fifty-five years behind Night City's skyline, something built in June 2022 still refuses to fall."*
 
-**Project Icarus: The 2022 Ghost (`v1.0.4`)** is a standalone, fully voiced 5-Act narrative expansion and **Silent Antigravity Free-Flight** gameplay system for **Cyberpunk 2077 (`2.x` Base Game — zero *Phantom Liberty* / `ep1` required)**.
+**Project Icarus: The 2022 Ghost (`v1.0.6`)** is a standalone, fully voiced 5-Act narrative expansion and **Silent Antigravity Free-Flight** gameplay system for **Cyberpunk 2077 (`2.x` Base Game — zero *Phantom Liberty* / `ep1` required)**.
 
 Fifty-five years ago, aerospace engineer **Dr. Tomás Salgado** vanished during the Fourth Corporate War in June 2022. Tonight, an encrypted pre-DataKrash radio handshake wakes up across Night City—pulling V into a sealed Faraday bunker in Arroyo, a Contractor Archive raid in Northside alongside netrunner **Dante "Trace" Morales**, a 4-second Blackwall threshold encounter with **Alt Cunningham**, high-altitude aerial infiltrations above Rancho Coronado and Pacifica, and NetWatch's final lockdown at the `253.1 m` North Oak summit.
 
@@ -71,7 +71,8 @@ Fifty-five years ago, aerospace engineer **Dr. Tomás Salgado** vanished during 
 | **Descend / Land** | Hold `B` | Hold `Ctrl` |
 | **Gyroscopic Auto-Hover** | Release `A` and `B` | Release `Space` and `Ctrl` |
 | **3D Camera-Guided Cruise** | `L3` + Push Forward | `Shift` + `W` |
-| **Disengage Flight Mid-Air** | Double-tap `B` | Double-tap `Ctrl` |
+| **Disengage Flight Mid-Air** | Double-tap `B` | Double-tap `Ctrl` / `C` or CET Toggle Hotkey |
+| **Dedicated Toggle Flight (`v1.0.6`)** | — | `CET -> Bindings -> Activar / Cortar Vuelo (Toggle Flight)` |
 | **Cycle FPP / 3 TPP Cameras** | `D-Pad Right` | `V` |
 
 ---
@@ -121,7 +122,7 @@ See [`comic/README.md`](comic/README.md) for sample spreads and the reproducible
   - [Cyber Engine Tweaks (CET)](https://github.com/maximegmd/CyberEngineTweaks)
 
 **Install Steps:**
-1. Download [`ProjectIcarus_v1.0.5.zip`](https://github.com/0utKast/cyberpunk2077-project-icarus/releases/download/v1.0.5/ProjectIcarus_v1.0.5.zip) and install via **Vortex** / **Mod Organizer 2**, or extract directly into your `Cyberpunk 2077` root folder (`archive/`, `bin/`, `r6/`).
+1. Download [`ProjectIcarus_v1.0.6.zip`](https://github.com/0utKast/cyberpunk2077-project-icarus/releases/download/v1.0.6/ProjectIcarus_v1.0.6.zip) and install via **Vortex** / **Mod Organizer 2**, or extract directly into your `Cyberpunk 2077` root folder (`archive/`, `bin/`, `r6/`).
 2. The mission starts automatically via Dr. Salgado's incoming holocall during free roam after Watson unlocks (*The Rescue*, Level 2+) or at any point in Act 2+. You can also jump to any Act, equip flight gear instantly, or adjust flight speeds & camera distances from the optional CET panel.
 3. Switch Cyberpunk 2077 **Settings -> Language -> Text, Subtitles, and Voice-Over** between **English** and **Spanish / Español** to switch all `141` voice lines per language, UI prompts, items, and Journal entries automatically.
 
@@ -134,8 +135,13 @@ To strictly respect copyright and CD Projekt RED's original cast, **zero vanilla
 
 ---
 
-## 9. Changelog (`v1.0.1` – `v1.0.5`)
+## 9. Changelog (`v1.0.1` – `v1.0.6`)
 
+- **`v1.0.6` (Fall Immunity Fix, Reliable Double-Tap Cut, Dedicated CET Hotkey & Double-Jump Modes):**
+  - Fixed high-altitude fall death: replaced the `1.80 s` post-flight timer with full fall-damage & fall-death immunity while *Icarus Mk. I* is equipped (clamping `LandingType` to `Regular` and blocking `ToHardLand`/`ToVeryHardLand`/`ToDeathLand`, including `SuperheroFallDecisions`, while preserving on-foot Berserk superhero landings; toggleable in CET).
+  - Improved mid-air double-tap disengage reliability on keyboard and modded keybinds via press-edge detection with anti-bounce (`0.08–0.42 s`) and widened fallback window (`0.35 s` / `0.42 s`).
+  - Added a dedicated customizable CET hotkey (`CET -> Bindings -> Activar / Cortar Vuelo (Toggle Flight)`) that takes off from flat ground or mid-air and disengages in one tap.
+  - Added a persistent Activation Mode selector in the CET panel (`settings.json`): **Classic** (default), **Hold Jump >= 0.28s** (preserves Reinforced Tendons Double Jump in combat), or **Dedicated CET Hotkey Only** (100% vanilla jump/double-jump).
 - **`v1.0.5` (19-Locale Compatibility Patch):** Expanded `ProjectIcarus.yaml` (all 106 Audioware voices) and `ProjectIcarus.xl` (ArchiveXL, zero tabs) to all 19 official Cyberpunk 2077 locales with clean English fallback for non-EN/ES game languages (`es-es`/`es-mx` unchanged).
 - **`v1.0.4` (Hover & Scope Physics Stabilization + `2.51` Compatibility Check):**
   - Fixed intermittent vertical frame-to-frame tremor/blurring while hovering stationary in mid-air (especially noticeable through sniper scopes with Motion Blur / DLSS) by replacing raw 100% `impulse` injection with a critically damped, framerate-aware controller (`< 0.50` gain) + stationary hover deadzone, and initializing `LocomotionParameters` via `GetStateDefaultLocomotionParameters` before zeroing gravity.
@@ -150,10 +156,10 @@ To strictly respect copyright and CD Projekt RED's original cast, **zero vanilla
 <a name="documentacion-en-espanol"></a>
 # Documentación en Español
 
-## 1. ¿Qué es Proyecto Ícaro: El Fantasma de 2022? (`v1.0.4`)
+## 1. ¿Qué es Proyecto Ícaro: El Fantasma de 2022? (`v1.0.6`)
 > *«Cincuenta y cinco años detrás del horizonte de Night City, algo construido en junio de 2022 sigue negándose a caer.»*
 
-**Proyecto Ícaro (`v1.0.4`)** es una expansión narrativa completa de **5 Actos** junto con un sistema de **Vuelo Libre Antigravedad Silencioso en 1.ª y 3.ª persona** para el **Juego Base de Cyberpunk 2077 (`2.x` — cero dependencias de *Phantom Liberty* / `ep1`)**.
+**Proyecto Ícaro (`v1.0.6`)** es una expansión narrativa completa de **5 Actos** junto con un sistema de **Vuelo Libre Antigravedad Silencioso en 1.ª y 3.ª persona** para el **Juego Base de Cyberpunk 2077 (`2.x` — cero dependencias de *Phantom Liberty* / `ep1`)**.
 
 - **Vuelo Antigravedad 3D Real y Silencioso («Ícaro Mk. I»):** Mantén `A` / `Espacio` en el aire (o vuelve a pulsar `A`) para flotar sobre Night City sin ruido de turbinas y con las pisadas vanilla silenciadas durante el vuelo (`IcarusFlightSilent` en `player_locomotion.animgraph`). Incluye **animaciones propias de 152 huesos**, vista en **1.ª persona y 3 distancias de 3.ª persona** (`D-Pad Derecha` / `V`) con la cabeza personalizada completa de V (`AttachmentSlots.IcarusHead`), modo crucero 3D (`L3` / `Shift` + avanzar), paso automático a 1.ª persona al apuntar y `100 %` de reducción de daño por caída.
 - **Campaña de 5 Actos con 5 Personajes Doblados (`141` ES + `141` EN + `4` SFX) y Lip-Sync 30 FPS:** Recorre la llamada pre-DataKrash del **Dr. Tomás Salgado**, su taller Faraday en Arroyo, la alianza con **Dante «Rastro» Morales** en Northside, el encuentro en el umbral del Blackwall junto a **Inés «Bruma» Navarro** y **Alt Cunningham**, la torre de telemetría de `84,9 m` en Rancho Coronado, el asalto aéreo al Hotel Marquess frente a la **Agente Vera Lindqvist** y la verdad orbital en la cumbre de `253,1 m` de North Oak.
@@ -168,7 +174,7 @@ To strictly respect copyright and CD Projekt RED's original cast, **zero vanilla
 
 ```text
 cyberpunk2077-project-icarus/
-├── mod.json                # Metadatos del mod (v1.0.4, 0 ep1, Open Permissions)
+├── mod.json                # Metadatos del mod (v1.0.6, 0 ep1, Open Permissions)
 ├── files/                  # Scripts redscript, TweakXL, CET Lua, ArchiveXL y 286 audios Audioware (EN/ES + SFX)
 ├── wolvenkit_src/          # Fuentes CR2W/JSON: animgraphs, anims 152 huesos, entidades, mallas, vídeo .bk2
 ├── tools/                  # Utilidades de generación de entidades, lip-sync y empaquetado
@@ -182,6 +188,6 @@ cyberpunk2077-project-icarus/
 ## 3. Instalación en Español y Permisos Abiertos
 
 1. Instala por separado los frameworks open-source obligatorios (`RED4ext`, `ArchiveXL`, `TweakXL`, `Codeware`, `redscript`, `Audioware` y `Cyber Engine Tweaks`; nunca se incluyen sus `.dll` en el ZIP).
-2. Descarga [`ProjectIcarus_v1.0.4.zip`](https://github.com/0utKast/cyberpunk2077-project-icarus/releases/download/v1.0.4/ProjectIcarus_v1.0.4.zip) e instálalo con **Vortex** / **MO2** o extráelo en la carpeta raíz de **Cyberpunk 2077**.
+2. Descarga [`ProjectIcarus_v1.0.6.zip`](https://github.com/0utKast/cyberpunk2077-project-icarus/releases/download/v1.0.6/ProjectIcarus_v1.0.6.zip) e instálalo con **Vortex** / **MO2** o extráelo en la carpeta raíz de **Cyberpunk 2077**.
 3. En modo libre (tras desbloquear Watson o en Acto 2+), recibirás automáticamente la videollamada del **Dr. Tomás Salgado** (o puedes lanzar cualquier fase / equipar el vuelo desde el panel CET).
 4. **Permisos 100 % Abiertos (*Open Permissions* / MIT):** Eres libre de modificar, estudiar, reutilizar activos, traducir y redistribuir este proyecto citando a **0utKast** y a los autores de las herramientas open-source listados en [`CREDITS.md`](CREDITS.md).

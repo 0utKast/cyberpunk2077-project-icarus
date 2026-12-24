@@ -20,6 +20,56 @@ local IcarusUI = {
     statusText = "Todas las localizaciones (Actos I-V) confirmadas.",
 }
 
+local IcarusSettings = {
+    activationMode = 0, -- 0=Clasico, 1=Mantener Salto (Doble Salto OK), 2=Solo Tecla CET
+    fallImmunityAlways = true,
+    syncTimer = 0.0,
+}
+
+local function loadSettings()
+    local ok, data = pcall(function()
+        local f = io.open("settings.json", "r")
+        if not f then return nil end
+        local raw = f:read("*a")
+        f:close()
+        if not raw or raw == "" then return nil end
+        return json.decode(raw)
+    end)
+    if ok and type(data) == "table" then
+        if type(data.activationMode) == "number" then
+            local m = math.floor(data.activationMode)
+            if m < 0 then m = 0 elseif m > 2 then m = 2 end
+            IcarusSettings.activationMode = m
+        end
+        if type(data.fallImmunityAlways) == "boolean" then
+            IcarusSettings.fallImmunityAlways = data.fallImmunityAlways
+        end
+    end
+end
+
+local function saveSettings()
+    pcall(function()
+        local payload = json.encode({
+            activationMode = IcarusSettings.activationMode,
+            fallImmunityAlways = IcarusSettings.fallImmunityAlways,
+        })
+        local f = io.open("settings.json", "w")
+        if f then
+            f:write(payload)
+            f:close()
+        end
+    end)
+end
+
+local function applySettingsToSystem(sys)
+    if not sys then return end
+    pcall(function()
+        sys:SetActivationMode(IcarusSettings.activationMode)
+        sys:SetFallImmunityAlways(IcarusSettings.fallImmunityAlways)
+        sys:MarkConfigSyncedFromCET()
+    end)
+end
+
 -- Localizaciones ocupadas de docs/REGISTRO_LOCALIZACIONES_MODS.md (norma >= 250 m)
 local OCCUPIED_LOCATIONS = {
     { x = -1338.7, y = 1264.5,  label = "chispa_nc Ep00 (Little China)" },
@@ -379,6 +429,22 @@ registerHotkey("icarus_capture_pos", "Capturar Posicion Aqui (Proyecto Icaro)", 
     saveNumberedPosition("Hotkey")
 end)
 
+registerHotkey("icarus_toggle_flight", "Activar / Cortar Vuelo (Toggle Flight)", function()
+    local sys = getSystem()
+    if not sys then
+        IcarusUI.statusText = "Error: ProjectIcarusSystem no cargado."
+        return
+    end
+    local ok, toggled = pcall(function()
+        return sys:ToggleFlightFromHotkey()
+    end)
+    if ok and toggled then
+        local flying = false
+        pcall(function() flying = sys:IsFlightActive() end)
+        IcarusUI.statusText = flying and "Vuelo activado (tecla dedicada)." or "Vuelo desactivado / despegue solicitado."
+    end
+end)
+
 registerHotkey("icarus_studio_take", "Estudio Salgado: Lanzar Toma (Hablando + Callado)", function()
     withStudio(function(studio)
         studio:EnsureStudioUnblurredAndLive()
@@ -395,7 +461,25 @@ registerHotkey("icarus_studio_idle", "Estudio Salgado: Pasar a Callado (Idle)", 
 end)
 
 registerForEvent("onInit", function()
-    print("[ProjectIcarus] CET Panel loaded (Captura Numerada + Campana + Vuelo).")
+    loadSettings()
+    print("[ProjectIcarus] CET Panel loaded (Captura Numerada + Campana + Vuelo + Config).")
+end)
+
+registerForEvent("onUpdate", function(dt)
+    IcarusSettings.syncTimer = IcarusSettings.syncTimer + (dt or 0.0)
+    if IcarusSettings.syncTimer < 0.5 then
+        return
+    end
+    IcarusSettings.syncTimer = 0.0
+    local sys = getSystem()
+    if sys then
+        local ok, synced = pcall(function()
+            return sys:IsConfigSyncedFromCET()
+        end)
+        if ok and not synced then
+            applySettingsToSystem(sys)
+        end
+    end
 end)
 
 registerForEvent("onOverlayOpen", function()
@@ -710,6 +794,39 @@ registerForEvent("onDraw", function()
                 if ImGui.Button("Cortar Vuelo / FPP") then
                     sys:EmergencyStopFromUI()
                 end
+
+                ImGui.Separator()
+                ImGui.TextColored(0.98, 0.82, 0.25, 1.0, "Activacion y proteccion de vuelo (settings.json):")
+                local curMode = IcarusSettings.activationMode
+                local modeChanged = false
+                if ImGui.RadioButton("Clasico (Salto)", curMode == 0) then
+                    IcarusSettings.activationMode = 0
+                    modeChanged = true
+                end
+                ImGui.SameLine()
+                if ImGui.RadioButton("Mantener Salto (Doble Salto OK)", curMode == 1) then
+                    IcarusSettings.activationMode = 1
+                    modeChanged = true
+                end
+                ImGui.SameLine()
+                if ImGui.RadioButton("Solo Tecla CET", curMode == 2) then
+                    IcarusSettings.activationMode = 2
+                    modeChanged = true
+                end
+                if modeChanged then
+                    saveSettings()
+                    applySettingsToSystem(sys)
+                    local labels = { [0] = "Clasico", [1] = "Mantener Salto (Doble Salto OK)", [2] = "Solo Tecla CET" }
+                    IcarusUI.statusText = "Modo de activacion guardado: " .. (labels[IcarusSettings.activationMode] or "Clasico")
+                end
+
+                local immVal, immChanged = ImGui.Checkbox("Inmunidad total a caidas (con Icaro equipado)", IcarusSettings.fallImmunityAlways)
+                if immChanged then
+                    IcarusSettings.fallImmunityAlways = immVal
+                    saveSettings()
+                    applySettingsToSystem(sys)
+                    IcarusUI.statusText = immVal and "Inmunidad total a caidas ACTIVADA." or "Inmunidad total a caidas solo durante/tras volar."
+                end
             end
 
             -- 5. ESTUDIO Y FISICAS (Colapsados)
@@ -794,10 +911,12 @@ registerForEvent("onDraw", function()
             end
 
             if ImGui.CollapsingHeader("Guia de Controles (Mando / Teclado)") then
-                ImGui.TextWrapped("- Activar vuelo: Salta y manten [A] / [Espacio] en el aire (o vuelve a pulsar [A]).")
+                ImGui.TextWrapped("- Tecla dedicada de vuelo (suelo o aire): CET -> Bindings -> Activar / Cortar Vuelo (Toggle Flight).")
+                ImGui.TextWrapped("- Modo de activacion (en Vuelo, Implante Icaro y Arsenal): Clasico, Mantener Salto (>= 0.28s, conserva Doble Salto) o Solo Tecla CET.")
+                ImGui.TextWrapped("- Activar vuelo (Clasico): Salta y manten [A] / [Espacio] en el aire (o vuelve a pulsar [A]).")
                 ImGui.TextWrapped("- Subir / Bajar: Manten [A]/[Espacio] para subir, [B]/[RS]/[Ctrl]/[C] para bajar; suelta para flotar.")
                 ImGui.TextWrapped("- Crucero 3D: Empuja Stick Izq. adelante + [L3] / [Shift] (apunta con Stick Der.).")
-                ImGui.TextWrapped("- Cortar vuelo en el aire: Doble toque rapido en [B] / [RS] / [Ctrl] / [C].")
+                ImGui.TextWrapped("- Cortar vuelo en el aire: Doble toque rapido en [B] / [RS] / [Ctrl] / [C] o pulsa la tecla dedicada CET.")
                 ImGui.TextWrapped("- Camara 1P / 3P: Pulsa [Cruceta Derecha] / [V] mientras vuelas.")
                 ImGui.TextWrapped("- Zoom telescopico: Manteniendo [LT] / Clic Der. pulsa [Cruceta Arriba/Abajo] o [Rueda del raton].")
                 ImGui.TextWrapped("- Canon de Brazo PEM (Tifon-5): [RB] / Clic Central (rapido o mantenido 0.7s para rafaga).")

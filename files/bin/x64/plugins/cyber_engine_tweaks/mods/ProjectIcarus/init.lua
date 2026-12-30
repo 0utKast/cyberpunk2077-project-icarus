@@ -3,6 +3,7 @@
 local IcarusUI = {
     overlayOpen = false,
     showPanel = true,
+    forceFocus = false,
     pendingStudioShoot = false,
     savedPoints = {},
     lastCapture = "",
@@ -421,15 +422,19 @@ local function cameraLabel(mode)
     return "1.a Persona (FPP)"
 end
 
-registerHotkey("icarus_toggle_panel", "Mostrar/Ocultar panel de Proyecto Icaro", function()
+registerHotkey("icarus_toggle_panel", "Show/Hide Project Icarus Panel (Mostrar/Ocultar panel)", function()
     IcarusUI.showPanel = not IcarusUI.showPanel
+    if IcarusUI.showPanel then
+        IcarusUI.forceFocus = true
+    end
+    print("[ProjectIcarus] Panel visible: " .. tostring(IcarusUI.showPanel) .. " (open CET overlay to view)")
 end)
 
 registerHotkey("icarus_capture_pos", "Capturar Posicion Aqui (Proyecto Icaro)", function()
     saveNumberedPosition("Hotkey")
 end)
 
-registerHotkey("icarus_toggle_flight", "Activar / Cortar Vuelo (Toggle Flight)", function()
+registerHotkey("icarus_toggle_flight", "Toggle Flight (Activar / Cortar Vuelo)", function()
     local sys = getSystem()
     if not sys then
         IcarusUI.statusText = "Error: ProjectIcarusSystem no cargado."
@@ -503,89 +508,133 @@ registerForEvent("onDraw", function()
     end
 
     local cond = ImGuiCond and ImGuiCond.FirstUseEver or 4
-    ImGui.SetNextWindowSize(560, 520, cond)
-    local open, keepOpen = ImGui.Begin("Proyecto Icaro - Captura y Campana", IcarusUI.showPanel)
-    if keepOpen == false then
-        IcarusUI.showPanel = false
+    ImGui.SetNextWindowPos(80, 80, cond)
+    ImGui.SetNextWindowSize(620, 560, cond)
+    if IcarusUI.forceFocus then
+        IcarusUI.forceFocus = false
+        pcall(function() ImGui.SetNextWindowCollapsed(false, ImGuiCond and ImGuiCond.Always or 1) end)
+        pcall(function() ImGui.SetNextWindowFocus() end)
     end
 
-    if open then
+    if ImGui.Begin("Project Icarus / Proyecto Icaro - Flight & Settings") then
         local player = Game and Game.GetPlayer and Game.GetPlayer() or nil
         local sys = getSystem()
         local qsys = getQuestSystem()
 
         if not player or not sys then
-            ImGui.TextWrapped("Carga una partida en Night City para acceder a los controles de Proyecto Icaro.")
+            ImGui.TextWrapped("Load a save in Night City to access Project Icarus controls. / Carga una partida en Night City para acceder a los controles de Proyecto Icaro.")
         else
-            local capPos = player:GetWorldPosition()
-            local capYaw = player:GetWorldYaw()
-            local capFlying = sys:IsFlightActive()
-            local nearestDist, nearestLabel = getNearestOccupied(capPos.x, capPos.y)
+            -- 0. FLIGHT SETTINGS (Always expanded at top, bilingual EN/ES)
+            ImGui.TextColored(0.98, 0.82, 0.25, 1.0, "Flight Settings / Ajustes de Vuelo (saved in settings.json):")
+            local curMode = IcarusSettings.activationMode
+            local modeChanged = false
+            if ImGui.RadioButton("Classic (Jump) / Clasico", curMode == 0) then
+                IcarusSettings.activationMode = 0
+                modeChanged = true
+            end
+            if ImGui.RadioButton("Hold Jump >= 0.28s (Double Jump OK) / Mantener Salto", curMode == 1) then
+                IcarusSettings.activationMode = 1
+                modeChanged = true
+            end
+            if ImGui.RadioButton("CET Hotkey Only (Double Jump OK) / Solo Tecla CET", curMode == 2) then
+                IcarusSettings.activationMode = 2
+                modeChanged = true
+            end
+            if modeChanged then
+                saveSettings()
+                applySettingsToSystem(sys)
+                local labels = {
+                    [0] = "Classic (Jump) / Clasico",
+                    [1] = "Hold Jump >= 0.28s (Double Jump OK) / Mantener Salto",
+                    [2] = "CET Hotkey Only (Double Jump OK) / Solo Tecla CET",
+                }
+                IcarusUI.statusText = "Saved mode / Modo guardado: " .. (labels[IcarusSettings.activationMode] or "Classic")
+            end
 
-            -- 0. MAPA DE VUELO CONFIRMADO (Actos III-V)
-            ImGui.TextColored(0.35, 0.95, 0.55, 1.0, "Localizaciones de Vuelo Actos III-V CONFIRMADAS:")
-            ImGui.TextColored(0.55, 0.95, 0.72, 1.0, "3.1 Torre: 84.9m | 3.2 Vigilancia: 121.4/91.7m | 4.1 Marquess: 198.1m | 5.1 North Oak: 253.1m")
+            local immVal, immChanged = ImGui.Checkbox("Full Fall Immunity (Icarus Mk. I) / Inmunidad total a caidas", IcarusSettings.fallImmunityAlways)
+            if immChanged then
+                IcarusSettings.fallImmunityAlways = immVal
+                saveSettings()
+                applySettingsToSystem(sys)
+                IcarusUI.statusText = immVal and "Fall immunity ON / Inmunidad a caidas ACTIVADA." or "Fall immunity only during/after flight."
+            end
+
+            ImGui.TextDisabled("Dedicated key: CET -> Bindings -> ProjectIcarus -> Toggle Flight (Activar / Cortar Vuelo)")
+            if ImGui.Button("Hide Panel / Ocultar") then
+                IcarusUI.showPanel = false
+            end
+            ImGui.SameLine()
+            ImGui.TextColored(0.55, 0.95, 0.72, 1.0, IcarusUI.statusText)
 
             ImGui.Separator()
 
-            -- 1. CAPTURA NUMERADA SIMPLE
-            ImGui.TextColored(0.98, 0.82, 0.25, 1.0, "Guardar Localizaciones (Numeradas):")
-            ImGui.Text(string.format("Posicion actual: (%.2f, %.2f, %.2f) | Yaw: %.1f | %s", capPos.x, capPos.y, capPos.z, capYaw, capFlying and "VUELO" or "TIERRA"))
+            -- 1. CAMPAIGN & SCOUTING TOOLS (Collapsible so players see Flight Settings first)
+            if ImGui.CollapsingHeader("Campaign & Scouting Tools / Campana y Captura") then
+                local capPos = player:GetWorldPosition()
+                local capYaw = player:GetWorldYaw()
+                local capFlying = sys:IsFlightActive()
+                local nearestDist, nearestLabel = getNearestOccupied(capPos.x, capPos.y)
 
-            if nearestDist >= 250.0 then
-                ImGui.TextColored(0.25, 0.92, 0.45, 1.0, string.format("Radar >= 250 m: OK (%.1f m libre de %s)", nearestDist, nearestLabel))
-            else
-                ImGui.TextColored(1.0, 0.35, 0.25, 1.0, string.format("Radar < 250 m: ALERTA (a %.1f m de %s)", nearestDist, nearestLabel))
-            end
+                ImGui.TextColored(0.35, 0.95, 0.55, 1.0, "Localizaciones de Vuelo Actos III-V CONFIRMADAS:")
+                ImGui.TextColored(0.55, 0.95, 0.72, 1.0, "3.1 Torre: 84.9m | 3.2 Vigilancia: 121.4/91.7m | 4.1 Marquess: 198.1m | 5.1 North Oak: 253.1m")
 
-            local nextIdx = #IcarusUI.savedPoints + 1
-            if ImGui.Button(string.format("Guardar Localizacion #%d", nextIdx)) then
-                saveNumberedPosition("Boton")
-            end
-            ImGui.SameLine()
-            if ImGui.Button("Limpiar Lista") then
-                clearSavedPoints()
-            end
+                ImGui.Separator()
 
-            if #IcarusUI.savedPoints == 0 then
-                ImGui.TextColored(0.75, 0.78, 0.82, 1.0, "Lista vacia (la primera captura sera #1). Archivo: captured_coords.txt")
-            else
-                for _, pt in ipairs(IcarusUI.savedPoints) do
-                    if pt.radarOk then
-                        ImGui.TextColored(0.55, 0.95, 0.72, 1.0, pt.summary)
-                    else
-                        ImGui.TextColored(1.0, 0.55, 0.45, 1.0, pt.summary)
+                ImGui.TextColored(0.98, 0.82, 0.25, 1.0, "Guardar Localizaciones (Numeradas):")
+                ImGui.Text(string.format("Posicion actual: (%.2f, %.2f, %.2f) | Yaw: %.1f | %s", capPos.x, capPos.y, capPos.z, capYaw, capFlying and "VUELO" or "TIERRA"))
+
+                if nearestDist >= 250.0 then
+                    ImGui.TextColored(0.25, 0.92, 0.45, 1.0, string.format("Radar >= 250 m: OK (%.1f m libre de %s)", nearestDist, nearestLabel))
+                else
+                    ImGui.TextColored(1.0, 0.35, 0.25, 1.0, string.format("Radar < 250 m: ALERTA (a %.1f m de %s)", nearestDist, nearestLabel))
+                end
+
+                local nextIdx = #IcarusUI.savedPoints + 1
+                if ImGui.Button(string.format("Guardar Localizacion #%d", nextIdx)) then
+                    saveNumberedPosition("Boton")
+                end
+                ImGui.SameLine()
+                if ImGui.Button("Limpiar Lista") then
+                    clearSavedPoints()
+                end
+
+                if #IcarusUI.savedPoints == 0 then
+                    ImGui.TextColored(0.75, 0.78, 0.82, 1.0, "Lista vacia (la primera captura sera #1). Archivo: captured_coords.txt")
+                else
+                    for _, pt in ipairs(IcarusUI.savedPoints) do
+                        if pt.radarOk then
+                            ImGui.TextColored(0.55, 0.95, 0.72, 1.0, pt.summary)
+                        else
+                            ImGui.TextColored(1.0, 0.55, 0.45, 1.0, pt.summary)
+                        end
                     end
                 end
-            end
 
-            ImGui.Separator()
+                ImGui.Separator()
 
-            -- 2. ESCENAS ACTUALES (Acto V y Epilogo — North Oak: 5.1 Reunion Final + 5.2 Vuelo Final)
-            local a5Txt = qsys and tostring(qsys:GetAct5StatusText()) or "IcarusQuestSystem no cargado"
-            ImGui.TextColored(0.28, 0.96, 0.72, 1.0, "Estado Acto V: " .. a5Txt)
-            if ImGui.Button("TP a Azotea North Oak (5.1)") then
-                withQuest(function(qs)
-                    qs:DebugTeleportToAct5S1()
-                    IcarusUI.statusText = "Teletransportado a North Oak para Reunion Final (5.1)."
-                end)
+                local a5Txt = qsys and tostring(qsys:GetAct5StatusText()) or "IcarusQuestSystem no cargado"
+                ImGui.TextColored(0.28, 0.96, 0.72, 1.0, "Estado Acto V: " .. a5Txt)
+                if ImGui.Button("TP a Azotea North Oak (5.1)") then
+                    withQuest(function(qs)
+                        qs:DebugTeleportToAct5S1()
+                        IcarusUI.statusText = "Teletransportado a North Oak para Reunion Final (5.1)."
+                    end)
+                end
+                ImGui.SameLine()
+                if ImGui.Button("TP a Epilogo Vuelo (5.2)") then
+                    withQuest(function(qs)
+                        qs:DebugTeleportToAct5Epilogue()
+                        IcarusUI.statusText = "Listo en el borde de North Oak para el Epilogo (5.2)."
+                    end)
+                end
+                ImGui.SameLine()
+                if ImGui.Button("Resetear Acto V") then
+                    withQuest(function(qs)
+                        qs:DebugResetAct5()
+                        IcarusUI.statusText = "Acto V reiniciado."
+                    end)
+                end
             end
-            ImGui.SameLine()
-            if ImGui.Button("TP a Epilogo Vuelo (5.2)") then
-                withQuest(function(qs)
-                    qs:DebugTeleportToAct5Epilogue()
-                    IcarusUI.statusText = "Listo en el borde de North Oak para el Epilogo (5.2)."
-                end)
-            end
-            ImGui.SameLine()
-            if ImGui.Button("Resetear Acto V") then
-                withQuest(function(qs)
-                    qs:DebugResetAct5()
-                    IcarusUI.statusText = "Acto V reiniciado."
-                end)
-            end
-
-            ImGui.Separator()
 
             -- 3. ESCENAS ANTERIORES (Colapsadas para evitar desorden)
             if ImGui.CollapsingHeader("Escenas Anteriores (Preambulo / Actos I - IV)") then
@@ -794,39 +843,6 @@ registerForEvent("onDraw", function()
                 if ImGui.Button("Cortar Vuelo / FPP") then
                     sys:EmergencyStopFromUI()
                 end
-
-                ImGui.Separator()
-                ImGui.TextColored(0.98, 0.82, 0.25, 1.0, "Activacion y proteccion de vuelo (settings.json):")
-                local curMode = IcarusSettings.activationMode
-                local modeChanged = false
-                if ImGui.RadioButton("Clasico (Salto)", curMode == 0) then
-                    IcarusSettings.activationMode = 0
-                    modeChanged = true
-                end
-                ImGui.SameLine()
-                if ImGui.RadioButton("Mantener Salto (Doble Salto OK)", curMode == 1) then
-                    IcarusSettings.activationMode = 1
-                    modeChanged = true
-                end
-                ImGui.SameLine()
-                if ImGui.RadioButton("Solo Tecla CET", curMode == 2) then
-                    IcarusSettings.activationMode = 2
-                    modeChanged = true
-                end
-                if modeChanged then
-                    saveSettings()
-                    applySettingsToSystem(sys)
-                    local labels = { [0] = "Clasico", [1] = "Mantener Salto (Doble Salto OK)", [2] = "Solo Tecla CET" }
-                    IcarusUI.statusText = "Modo de activacion guardado: " .. (labels[IcarusSettings.activationMode] or "Clasico")
-                end
-
-                local immVal, immChanged = ImGui.Checkbox("Inmunidad total a caidas (con Icaro equipado)", IcarusSettings.fallImmunityAlways)
-                if immChanged then
-                    IcarusSettings.fallImmunityAlways = immVal
-                    saveSettings()
-                    applySettingsToSystem(sys)
-                    IcarusUI.statusText = immVal and "Inmunidad total a caidas ACTIVADA." or "Inmunidad total a caidas solo durante/tras volar."
-                end
             end
 
             -- 5. ESTUDIO Y FISICAS (Colapsados)
@@ -910,16 +926,16 @@ registerForEvent("onDraw", function()
                 if cd3 then sys:SetTppDistFar(d3) end
             end
 
-            if ImGui.CollapsingHeader("Guia de Controles (Mando / Teclado)") then
-                ImGui.TextWrapped("- Tecla dedicada de vuelo (suelo o aire): CET -> Bindings -> Activar / Cortar Vuelo (Toggle Flight).")
-                ImGui.TextWrapped("- Modo de activacion (en Vuelo, Implante Icaro y Arsenal): Clasico, Mantener Salto (>= 0.28s, conserva Doble Salto) o Solo Tecla CET.")
-                ImGui.TextWrapped("- Activar vuelo (Clasico): Salta y manten [A] / [Espacio] en el aire (o vuelve a pulsar [A]).")
-                ImGui.TextWrapped("- Subir / Bajar: Manten [A]/[Espacio] para subir, [B]/[RS]/[Ctrl]/[C] para bajar; suelta para flotar.")
-                ImGui.TextWrapped("- Crucero 3D: Empuja Stick Izq. adelante + [L3] / [Shift] (apunta con Stick Der.).")
-                ImGui.TextWrapped("- Cortar vuelo en el aire: Doble toque rapido en [B] / [RS] / [Ctrl] / [C] o pulsa la tecla dedicada CET.")
-                ImGui.TextWrapped("- Camara 1P / 3P: Pulsa [Cruceta Derecha] / [V] mientras vuelas.")
-                ImGui.TextWrapped("- Zoom telescopico: Manteniendo [LT] / Clic Der. pulsa [Cruceta Arriba/Abajo] o [Rueda del raton].")
-                ImGui.TextWrapped("- Canon de Brazo PEM (Tifon-5): [RB] / Clic Central (rapido o mantenido 0.7s para rafaga).")
+            if ImGui.CollapsingHeader("Guia de Controles (EN / ES)") then
+                ImGui.TextWrapped("- Dedicated Flight Hotkey / Tecla dedicada: CET -> Bindings -> ProjectIcarus -> Toggle Flight (Activar / Cortar Vuelo).")
+                ImGui.TextWrapped("- Activation Mode (top of panel): Classic (Jump), Hold Jump >= 0.28s (Double Jump OK), or CET Hotkey Only (Double Jump OK).")
+                ImGui.TextWrapped("- Engage / Ascend (Classic): Jump and hold [A] / [Space] mid-air (or tap again).")
+                ImGui.TextWrapped("- Descend / Hover: Hold [B] / [RS] / [Ctrl] / [C] to descend; release to hover.")
+                ImGui.TextWrapped("- 3D Cruise: Push Left Stick forward + [L3] / [Shift].")
+                ImGui.TextWrapped("- Disengage mid-air: Double-tap [B] / [RS] / [Ctrl] / [C] or press Toggle Flight hotkey.")
+                ImGui.TextWrapped("- Camera 1P / 3P: [D-Pad Right] / [V] while flying.")
+                ImGui.TextWrapped("- Eagle-4 Zoom: Hold [LT] / RMB + [D-Pad Up/Down] or Mouse Wheel.")
+                ImGui.TextWrapped("- Typhoon-5 EMP Arm Cannon: [RB] / Middle Click (hold 0.7s for burst).")
             end
 
             ImGui.Separator()
@@ -928,3 +944,18 @@ registerForEvent("onDraw", function()
     end
     ImGui.End()
 end)
+
+return {
+    ShowPanel = function()
+        IcarusUI.showPanel = true
+        IcarusUI.forceFocus = true
+    end,
+    SetActivationMode = function(mode)
+        local m = math.floor(tonumber(mode) or 0)
+        if m < 0 then m = 0 elseif m > 2 then m = 2 end
+        IcarusSettings.activationMode = m
+        saveSettings()
+        applySettingsToSystem(getSystem())
+        return m
+    end,
+}
